@@ -1,9 +1,10 @@
 import type { ComponentType, LazyExoticComponent } from 'react';
 
 import type { Recordable } from './helper';
+import type { JsonPageConfig } from './json-page';
 
 /**
- * آیکون: نام iconify (مثل `lucide:user`)، آدرس تصویر، یا کامپوننت React
+ * آیکون: نام Font Awesome (مثل `fa-solid:user`)، آدرس تصویر، یا کامپوننت React
  */
 type IconType = ComponentType<any> | string;
 
@@ -86,6 +87,7 @@ interface RouteRecordRaw {
   component?: RouteComponent;
   meta?: RouteMeta;
   name?: string;
+  page?: JsonPageConfig;
   path: string;
   redirect?: string;
 }

@@ -14,7 +14,7 @@ export default function KeepAliveDemo() {
   return (
     <Page
       description="این صفحه meta.keepAlive دارد؛ به زبانه‌ی دیگری بروید و برگردید — شمارنده و متن حفظ می‌شوند. (با «بارگذاری مجدد» زبانه، وضعیت از نو ساخته می‌شود.)"
-      title="نگه‌داری صفحه (Keep-Alive)"
+      title="نگه‌داری صفحه"
     >
       <Card>
         <Space className="w-full" orientation="vertical" size="large">

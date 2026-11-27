@@ -1,13 +1,13 @@
 import { Button, Divider, Tooltip } from 'antd';
 
 import { $t } from '@vben/locales';
-import { IconifyIcon } from '@vben-core/icons';
+import { FontAwesomeIcon } from '@vben-core/icons';
 
 const providers = [
-  { icon: 'logos:google-icon', key: 'google', label: 'authentication.google' },
-  { icon: 'mdi:github', key: 'github', label: 'authentication.gitHub' },
-  { icon: 'logos:microsoft-icon', key: 'microsoft', label: 'Microsoft' },
-  { icon: 'logos:telegram', key: 'telegram', label: 'Telegram' },
+  { icon: 'fa-brands:google', key: 'google', label: 'authentication.google' },
+  { icon: 'fa-brands:github', key: 'github', label: 'authentication.gitHub' },
+  { icon: 'fa-brands:microsoft', key: 'microsoft', label: 'مایکروسافت' },
+  { icon: 'fa-brands:telegram', key: 'telegram', label: 'تلگرام' },
 ];
 
 /**
@@ -23,7 +23,7 @@ function ThirdPartyLogin({ onSelect }: { onSelect?: (provider: string) => void }
         {providers.map((item) => (
           <Tooltip key={item.key} title={$t(item.label)}>
             <Button
-              icon={<IconifyIcon icon={item.icon} size={18} />}
+              icon={<FontAwesomeIcon icon={item.icon} size={18} />}
               onClick={() => onSelect?.(item.key)}
               shape="circle"
             />

@@ -1,11 +1,10 @@
 import { useEffect, useState } from 'react';
 
-import { App, Dropdown, Modal, Radio } from 'antd';
+import { App, Modal, Radio } from 'antd';
 
 import { useFullscreen, useRefresh } from '@vben/hooks';
-import { Globe, Languages, Maximize, Minimize, RotateCw } from '@vben/icons';
-import { $t, SUPPORT_LANGUAGES, loadLocalesMap } from '@vben/locales';
-import { updatePreferences, usePreferences } from '@vben/preferences';
+import { Globe, Maximize, Minimize, RotateCw } from '@vben/icons';
+import { $t } from '@vben/locales';
 import { useTimezoneStore } from '@vben/stores';
 import { VbenIconButton } from '@vben-core/base-ui';
 
@@ -41,33 +40,6 @@ function RefreshButton() {
     >
       <RotateCw className={spinning ? 'size-4 animate-spin' : 'size-4'} />
     </VbenIconButton>
-  );
-}
-
-/**
- * انتخاب زبان (فقط در صورت وجود بیش از یک زبان نمایش داده می‌شود)
- */
-function LanguageToggle() {
-  const { preferences } = usePreferences();
-  if (SUPPORT_LANGUAGES.length <= 1) return null;
-  return (
-    <Dropdown
-      menu={{
-        items: SUPPORT_LANGUAGES.map((item) => ({ key: item.value, label: item.label })),
-        onClick: async ({ key }) => {
-          updatePreferences({ app: { locale: key } });
-          await loadLocalesMap(key);
-        },
-        selectable: true,
-        selectedKeys: [preferences.app.locale],
-      }}
-    >
-      <span>
-        <VbenIconButton tooltip={$t('preferences.language')}>
-          <Languages className="size-4" />
-        </VbenIconButton>
-      </span>
-    </Dropdown>
   );
 }
 
@@ -123,4 +95,4 @@ function TimezoneButton() {
   );
 }
 
-export { FullscreenButton, LanguageToggle, RefreshButton, TimezoneButton };
+export { FullscreenButton, RefreshButton, TimezoneButton };

@@ -1,4 +1,5 @@
 import type { ErrorInfo, ReactNode } from 'react';
+import type { RouteRecordNormalized } from '@vben/types';
 
 import { Activity, Component, Suspense, useRef } from 'react';
 import { useOutlet } from 'react-router';
@@ -26,7 +27,7 @@ class PageErrorBoundary extends Component<{ children: ReactNode }, { error: Erro
 
   override render() {
     if (this.state.error) {
-      return <Fallback description={this.state.error.message} status="500" />;
+      return <Fallback status="500" />;
     }
     return this.props.children;
   }
@@ -53,15 +54,19 @@ function LayoutContent() {
   const { keepAlive, preferences } = usePreferences();
   const cachedTabs = useTabbarStore((s) => s.cachedTabs);
   const refreshKeys = useTabbarStore((s) => s.refreshKeys);
-  const cacheRef = useRef(new Map<string, ReactNode>());
+  const cacheRef = useRef(new Map<string, { element: ReactNode; record?: RouteRecordNormalized }>());
 
   const key = getTabKey(route);
   const transitionName = preferences.transition.enable ? preferences.transition.name : undefined;
   const shouldCache = keepAlive && !!route.meta?.keepAlive;
-
+  const record = route.matched.at(-1);
   const cache = cacheRef.current;
-  if (shouldCache && outlet && !cache.has(key)) {
-    cache.set(key, outlet);
+  const cached = cache.get(key);
+  if (shouldCache && outlet && (
+    !cached || cached.record?.component !== record?.component ||
+    (record?.page && (cached.record?.page !== record.page || cached.record?.meta.title !== record.meta.title))
+  )) {
+    cache.set(key, { element: outlet, record });
   }
   // حذف صفحه‌هایی که زبانه‌شان بسته شده یا کش غیرفعال شده
   for (const cachedKey of [...cache.keys()]) {
@@ -71,7 +76,7 @@ function LayoutContent() {
 
   return (
     <>
-      {[...cache.entries()].map(([cachedKey, element]) => (
+      {[...cache.entries()].map(([cachedKey, { element }]) => (
         <Activity key={`${cachedKey}#${refreshKeys[cachedKey] ?? 0}`} mode={cachedKey === key ? 'visible' : 'hidden'}>
           <PageContainer transitionName={transitionName}>{element}</PageContainer>
         </Activity>

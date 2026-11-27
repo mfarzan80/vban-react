@@ -15,7 +15,7 @@ export default function TabsDemo() {
   const [title, setTitle] = useState('عنوان سفارشی');
 
   return (
-    <Page description="با هوک useTabs زبانه‌ها را کنترل کنید." title="API زبانه‌ها">
+    <Page description="عملیات باز کردن، بستن و تنظیم زبانه‌ها را امتحان کنید." title="کنترل زبانه‌ها">
       <Card className="mb-5" title="باز کردن/بستن">
         <Space wrap>
           <Button onClick={() => navigate('/dashboard/workspace')} type="primary">

@@ -38,7 +38,7 @@ function renderLink(href: string, text?: string) {
 /**
  * صفحه‌ی درباره‌ی پروژه: اطلاعات پایه و وابستگی‌ها
  */
-function About({ description, metadata, name = 'Vben Admin', title = 'درباره‌ی پروژه' }: AboutProps) {
+function About({ description, metadata, name = 'مدیریت وبن', title = 'درباره‌ی پروژه' }: AboutProps) {
   const {
     buildTime,
     dependencies = {},
@@ -54,7 +54,7 @@ function About({ description, metadata, name = 'Vben Admin', title = 'دربار
     { children: buildTime, key: 'buildTime', label: 'زمان ساخت' },
     { children: renderLink(homepage ?? VBEN_DOC_URL), key: 'homepage', label: 'وب‌سایت' },
     { children: renderLink(VBEN_DOC_URL), key: 'doc', label: 'مستندات' },
-    { children: renderLink(VBEN_GITHUB_URL, 'GitHub'), key: 'github', label: 'مخزن نسخه‌ی اصلی' },
+    { children: renderLink(VBEN_GITHUB_URL, 'گیت‌هاب'), key: 'github', label: 'مخزن نسخه‌ی اصلی' },
   ];
 
   const toItems = (deps: Record<string, string>) =>
@@ -68,8 +68,8 @@ function About({ description, metadata, name = 'Vben Admin', title = 'دربار
             <a className="vben-link" href={VBEN_GITHUB_URL} rel="noreferrer" target="_blank">
               {name}
             </a>{' '}
-            یک قالب مدیریتی فرانت‌اند مدرن است که این نسخه‌ی آن با React، Ant Design و TypeScript
-            بازنویسی شده است. معماری monorepo، تم‌پذیری کامل، کنترل دسترسی پویا، زبانه‌ها و چیدمان‌های
+            یک قالب مدیریتی فرانت‌اند مدرن است که این نسخه‌ی آن با ری‌اکت، اَنت دیزاین و تایپ‌اسکریپت
+            بازنویسی شده است. ساختار مخزن مشترک، تنظیم ظاهر، کنترل دسترسی پویا، زبانه‌ها و چیدمان‌های
             متنوع را ارائه می‌دهد.
           </>
         )

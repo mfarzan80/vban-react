@@ -12,7 +12,6 @@ import { VbenIconButton, VbenLogo } from '@vben-core/base-ui';
 import { cn, isRtl } from '@vben-core/shared';
 
 import { Copyright } from '../widgets/copyright';
-import { LanguageToggle } from '../widgets/simple-widgets';
 import { ThemeToggle } from '../widgets/theme-toggle';
 import { SloganIllustration } from './slogan';
 
@@ -76,7 +75,6 @@ function AuthToolbar() {
           </VbenIconButton>
         </span>
       </Dropdown>
-      <LanguageToggle />
       <ThemeToggle />
     </div>
   );

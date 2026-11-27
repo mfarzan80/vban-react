@@ -1,5 +1,9 @@
 import { Hono } from 'hono';
 
+import type { MockEnv } from '../types';
+
+import { getMenuCodes, toMenuRoutes } from '../../../../packages/utils/src/helpers/menu-config';
+
 import {
   clearRefreshTokenCookie,
   generateAccessToken,
@@ -9,7 +13,7 @@ import {
   verifyAccessToken,
   verifyRefreshToken,
 } from '../utils/jwt';
-import { MOCK_CODES, MOCK_MENUS, MOCK_USERS } from '../utils/mock-data';
+import { MOCK_USERS } from '../utils/mock-data';
 import {
   forbiddenResponse,
   unAuthorizedResponse,
@@ -17,7 +21,7 @@ import {
   useResponseSuccess,
 } from '../utils/response';
 
-const auth = new Hono();
+const auth = new Hono<MockEnv>();
 
 /** ورود */
 auth.post('/auth/login', async (c) => {
@@ -62,7 +66,7 @@ auth.post('/auth/refresh', async (c) => {
 auth.get('/auth/codes', async (c) => {
   const userinfo = await verifyAccessToken(c);
   if (!userinfo) return unAuthorizedResponse(c);
-  const codes = MOCK_CODES.find((item) => item.username === userinfo.username)?.codes ?? [];
+  const codes = getMenuCodes(c.env.getMenuConfig(), userinfo.roles);
   return c.json(useResponseSuccess(codes));
 });
 
@@ -84,7 +88,7 @@ auth.get('/user/info', async (c) => {
 auth.get('/menu/all', async (c) => {
   const userinfo = await verifyAccessToken(c);
   if (!userinfo) return unAuthorizedResponse(c);
-  const menus = MOCK_MENUS.find((item) => item.username === userinfo.username)?.menus ?? [];
+  const menus = toMenuRoutes(c.env.getMenuConfig(), userinfo.roles);
   return c.json(useResponseSuccess(menus));
 });
 

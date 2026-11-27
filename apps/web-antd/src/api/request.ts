@@ -83,8 +83,10 @@ function createRequestClient(baseURL: string, options?: RequestClientOptions) {
   client.addResponseInterceptor(
     errorMessageResponseInterceptor((msg: string, error) => {
       const responseData = error?.response?.data ?? {};
-      const errorMessage = responseData?.error ?? responseData?.message ?? '';
-      message.error(errorMessage || msg);
+      const detail = [responseData.error, responseData.message].find(
+        (value): value is string => typeof value === 'string' && /\p{Script=Arabic}/u.test(value),
+      );
+      message.error(detail ?? msg);
     }),
   );
 

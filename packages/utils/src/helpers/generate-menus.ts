@@ -40,6 +40,7 @@ function generateMenus(routes: RouteRecordNormalized[]): MenuRecordRaw[] {
         badgeType,
         badgeVariants,
         children,
+        disabled: !route.component && !route.redirect && !link && !children.some((child) => child.show),
         icon,
         name: title || route.name,
         order,

@@ -1,18 +1,20 @@
 import { fakerFA as faker } from '@faker-js/faker';
 import { Hono } from 'hono';
 
+import type { MockEnv } from '../types';
+
+import { getMenuIds } from '../../../../packages/utils/src/helpers/menu-config';
+
 import { verifyAccessToken } from '../utils/jwt';
-import { getMenuIds, MOCK_MENU_LIST } from '../utils/mock-data';
 import {
   queryInt,
   sleep,
   unAuthorizedResponse,
   usePageResponseSuccess,
-  useResponseError,
   useResponseSuccess,
 } from '../utils/response';
 
-const system = new Hono();
+const system = new Hono<MockEnv>();
 
 faker.seed(2024);
 
@@ -99,22 +101,28 @@ system.delete('/system/dept/:id', async (c) => {
 
 /* ---------------------------------- نقش‌ها ---------------------------------- */
 
-const menuIds = getMenuIds(MOCK_MENU_LIST);
+function createRoles(menuIds: ReturnType<typeof getMenuIds>) {
+  return Array.from({ length: 50 }, (_, i) => ({
+    createTime: formatter(faker.date.between({ from: '2022-01-01', to: '2025-01-01' })),
+    id: faker.string.uuid(),
+    name: faker.helpers.arrayElement(['مدیر', 'ویرایشگر', 'بازبین', 'کاربر', 'مهمان', 'پشتیبان']) + ` ${i + 1}`,
+    permissions: faker.helpers.arrayElements(menuIds),
+    remark: faker.lorem.sentence(),
+    status: faker.helpers.arrayElement([0, 1]),
+  }));
+}
 
-const roles = Array.from({ length: 50 }, (_, i) => ({
-  createTime: formatter(faker.date.between({ from: '2022-01-01', to: '2025-01-01' })),
-  id: faker.string.uuid(),
-  name: faker.helpers.arrayElement(['مدیر', 'ویرایشگر', 'بازبین', 'کاربر', 'مهمان', 'پشتیبان']) + ` ${i + 1}`,
-  permissions: faker.helpers.arrayElements(menuIds),
-  remark: faker.lorem.sentence(),
-  status: faker.helpers.arrayElement([0, 1]),
-}));
+let roles: ReturnType<typeof createRoles> | undefined;
+
+function getRoles(env: MockEnv['Bindings']) {
+  return roles ??= createRoles(getMenuIds(env.getMenuConfig()));
+}
 
 system.get('/system/role/list', async (c) => {
   if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
   await sleep(400);
   const { endTime, id, name, page, pageSize, remark, startTime, status } = c.req.query();
-  let list = structuredClone(roles);
+  let list = structuredClone(getRoles(c.env));
   if (name) list = list.filter((item) => item.name.includes(name));
   if (id) list = list.filter((item) => item.id.includes(id));
   if (remark) list = list.filter((item) => item.remark?.includes(remark));
@@ -128,7 +136,7 @@ system.post('/system/role', async (c) => {
   if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
   const body = await c.req.json();
   const item = { ...body, createTime: formatter(new Date()), id: faker.string.uuid() };
-  roles.unshift(item);
+  getRoles(c.env).unshift(item);
   return c.json(useResponseSuccess(item));
 });
 
@@ -136,13 +144,14 @@ system.put('/system/role/:id', async (c) => {
   if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
   const id = c.req.param('id');
   const body = await c.req.json();
-  const role = roles.find((r) => r.id === id);
+  const role = getRoles(c.env).find((r) => r.id === id);
   if (role) Object.assign(role, body);
   return c.json(useResponseSuccess(null));
 });
 
 system.delete('/system/role/:id', async (c) => {
   if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
+  const roles = getRoles(c.env);
   const index = roles.findIndex((r) => r.id === c.req.param('id'));
   if (index !== -1) roles.splice(index, 1);
   return c.json(useResponseSuccess(null));
@@ -210,65 +219,9 @@ system.delete('/system/user/:id', async (c) => {
 
 /* ----------------------------------- منوها ----------------------------------- */
 
-const menuList = structuredClone(MOCK_MENU_LIST);
-
-function flattenMenus(list: any[]): any[] {
-  return list.flatMap((item) => [item, ...flattenMenus(item.children ?? [])]);
-}
-
 system.get('/system/menu/list', async (c) => {
   if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
-  await sleep(200);
-  return c.json(useResponseSuccess(menuList));
-});
-
-system.get('/system/menu/name-exists', async (c) => {
-  if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
-  const { id, name } = c.req.query();
-  const exists = flattenMenus(menuList).some((item) => item.name === name && String(item.id) !== String(id));
-  return c.json(useResponseSuccess(exists));
-});
-
-system.get('/system/menu/path-exists', async (c) => {
-  if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
-  const { id, path } = c.req.query();
-  const exists = flattenMenus(menuList).some((item) => item.path === path && String(item.id) !== String(id));
-  return c.json(useResponseSuccess(exists));
-});
-
-system.post('/system/menu', async (c) => {
-  if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
-  const body = await c.req.json();
-  const item = { ...body, id: Number(faker.string.numeric(5)) };
-  if (body.pid) {
-    const parent = flattenMenus(menuList).find((m) => m.id === body.pid);
-    if (parent) (parent.children ??= []).push(item);
-  } else {
-    menuList.push(item);
-  }
-  return c.json(useResponseSuccess(item));
-});
-
-system.put('/system/menu/:id', async (c) => {
-  if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
-  const menu = flattenMenus(menuList).find((m) => String(m.id) === c.req.param('id'));
-  if (menu) Object.assign(menu, await c.req.json());
-  return c.json(useResponseSuccess(null));
-});
-
-system.delete('/system/menu/:id', async (c) => {
-  if (!(await verifyAccessToken(c))) return unAuthorizedResponse(c);
-  const id = c.req.param('id');
-  const remove = (list: any[]): boolean => {
-    const index = list.findIndex((m) => String(m.id) === id);
-    if (index !== -1) {
-      list.splice(index, 1);
-      return true;
-    }
-    return list.some((m) => m.children && remove(m.children));
-  };
-  if (!remove(menuList)) return c.json(useResponseError('منو یافت نشد'), 404);
-  return c.json(useResponseSuccess(null));
+  return c.json(useResponseSuccess(c.env.getMenuConfig()));
 });
 
 /** برای بازنشانی داده‌ها در توسعه */

@@ -80,7 +80,7 @@ export default function FormBasic() {
   });
 
   return (
-    <Page description="فرم schema-محور با useVbenForm و کامپوننت‌های ثبت‌شده‌ی antd" title="فرم پایه">
+    <Page description="نمونهٔ تعریف فرم با طرح فیلدها و اجزای اَنت دیزاین" title="فرم پایه">
       <Card>
         <Form />
       </Card>

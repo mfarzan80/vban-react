@@ -1,15 +1,14 @@
 {
   "title": "نمونه‌ها",
-  "antd": "Ant Design",
+  "antd": "اَنت دیزاین",
   "access": {
-    "frontendPermissions": "دسترسی سمت کلاینت",
-    "backendPermissions": "دسترسی سمت سرور",
+    "title": "کنترل دسترسی",
     "pageAccess": "دسترسی صفحه",
     "buttonControl": "کنترل دکمه‌ها",
     "menuVisible403": "منوی قابل مشاهده (۴۰۳)",
-    "superVisible": "فقط برای Super",
-    "adminVisible": "فقط برای Admin",
-    "userVisible": "فقط برای User"
+    "superVisible": "فقط برای مدیر ارشد",
+    "adminVisible": "فقط برای مدیر",
+    "userVisible": "فقط برای کاربر"
   },
   "nested": {
     "title": "منوی تودرتو",
@@ -23,9 +22,9 @@
   },
   "features": {
     "title": "قابلیت‌ها",
-    "tabs": "API زبانه‌ها",
+    "tabs": "کنترل زبانه‌ها",
     "tabDetail": "جزئیات زبانه",
-    "keepAlive": "نگه‌داری صفحه (Keep-Alive)",
+    "keepAlive": "نگه‌داری صفحه",
     "loginExpired": "انقضای ورود",
     "icons": "آیکون‌ها",
     "watermark": "واترمارک",
@@ -40,8 +39,8 @@
     "title": "پروژه",
     "about": "درباره",
     "document": "مستندات",
-    "antdv": "نسخه‌ی Ant Design Vue",
-    "naive-ui": "نسخه‌ی Naive UI",
-    "element-plus": "نسخه‌ی Element Plus"
+    "antdv": "نسخه‌ی اَنت دیزاین برای ویو",
+    "naive-ui": "نسخه‌ی نِیو یوآی",
+    "element-plus": "نسخه‌ی المنت پلاس"
   }
 }

@@ -1,43 +1,28 @@
-import type { ComponentRecordType, GenerateMenuAndRoutesOptions, RouteComponent } from '@vben/types';
-
-import { lazy } from 'react';
+import type { MenuEntry } from '@vben/utils';
 
 import { generateAccessible } from '@vben/access';
-import { IFrameView } from '@vben/layouts';
 import { preferences } from '@vben/preferences';
+import { getMenuCodes, resolveRouteComponents, toMenuRoutes } from '@vben/utils';
 
-import { message } from '#/adapter/antd-static';
-import { getAllMenusApi } from '#/api';
-import { $t } from '#/locales';
+import { getAccessCodesApi, getAllMenusApi } from '#/api';
 
-const forbiddenComponent = lazy(() => import('#/views/_core/fallback/forbidden'));
+import { forbiddenComponent, layoutMap, pageMap } from './route-components';
 
-/** همه‌ی صفحات برای نگاشت رشته‌ی component در حالت backend */
-const pageLoaders = import.meta.glob<{ default: RouteComponent }>('../views/**/*.tsx');
-
-const pageMap: ComponentRecordType = Object.fromEntries(
-  Object.entries(pageLoaders).map(([path, loader]) => [path, lazy(loader as any)]),
-);
-
-/** کامپوننت‌های چیدمان قابل ارجاع از سرور */
-const layoutMap: ComponentRecordType = {
-  IFrameView,
-};
-
-/**
- * تولید مسیرها و منوهای قابل دسترس بر اساس حالت دسترسی (frontend / backend / mixed)
- */
-async function generateAccess(options: Omit<GenerateMenuAndRoutesOptions, 'fetchMenuListAsync'>) {
-  return await generateAccessible(preferences.app.accessMode, {
-    ...options,
-    fetchMenuListAsync: async () => {
-      message.loading({ content: `${$t('common.loadingMenu')}...`, duration: 1.5 });
-      return await getAllMenusApi();
-    },
-    forbiddenComponent,
-    layoutMap,
-    pageMap,
-  });
+async function generateAccess(entries: MenuEntry[], roles: string[]) {
+  const mode = preferences.app.accessMode;
+  const routes = mode === 'backend' ? [] : resolveRouteComponents(toMenuRoutes(entries), layoutMap, pageMap);
+  const [accessible, accessCodes] = await Promise.all([
+    generateAccessible(mode, {
+      fetchMenuListAsync: getAllMenusApi,
+      forbiddenComponent,
+      layoutMap,
+      pageMap,
+      roles,
+      routes,
+    }),
+    mode === 'frontend' ? getMenuCodes(entries, roles) : getAccessCodesApi(),
+  ]);
+  return { ...accessible, accessCodes };
 }
 
 export { generateAccess };

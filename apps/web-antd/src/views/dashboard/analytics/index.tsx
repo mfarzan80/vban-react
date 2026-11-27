@@ -2,7 +2,6 @@ import type { AnalysisOverviewItem } from '@vben/common-ui';
 import type { TabOption } from '@vben/types';
 
 import { AnalysisChartCard, AnalysisChartsTabs, AnalysisOverview } from '@vben/common-ui';
-import { SvgBellIcon, SvgCakeIcon, SvgCardIcon, SvgDownloadIcon } from '@vben/icons';
 
 import {
   AnalyticsTrends,
@@ -13,10 +12,10 @@ import {
 } from './charts';
 
 const overviewItems: AnalysisOverviewItem[] = [
-  { icon: SvgCardIcon, title: 'کاربران', totalTitle: 'کل کاربران', totalValue: 120_000, value: 2000 },
-  { icon: SvgCakeIcon, title: 'بازدیدها', totalTitle: 'کل بازدیدها', totalValue: 500_000, value: 20_000 },
-  { icon: SvgDownloadIcon, title: 'دانلودها', totalTitle: 'کل دانلودها', totalValue: 120_000, value: 8000 },
-  { icon: SvgBellIcon, title: 'استفاده', totalTitle: 'کل استفاده', totalValue: 50_000, value: 5000 },
+  { icon: 'fa-solid:users', title: 'کاربران', totalTitle: 'کل کاربران', totalValue: 120_000, value: 2000 },
+  { icon: 'fa-solid:eye', title: 'بازدیدها', totalTitle: 'کل بازدیدها', totalValue: 500_000, value: 20_000 },
+  { icon: 'fa-solid:download', title: 'دانلودها', totalTitle: 'کل دانلودها', totalValue: 120_000, value: 8000 },
+  { icon: 'fa-solid:bell', title: 'استفاده', totalTitle: 'کل استفاده', totalValue: 50_000, value: 5000 },
 ];
 
 const chartTabs: TabOption[] = [

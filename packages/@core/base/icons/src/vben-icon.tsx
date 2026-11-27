@@ -1,11 +1,11 @@
 import type { ComponentType, CSSProperties } from 'react';
 
 import { isValidElementType } from './utils';
-import { IconifyIcon } from './iconify';
+import { FontAwesomeIcon } from './font-awesome';
 
 interface VbenIconProps {
   className?: string;
-  /** کامپوننت آیکون، نام iconify یا آدرس تصویر */
+  /** کامپوننت آیکون، نام Font Awesome یا آدرس تصویر */
   icon?: ComponentType<any> | string;
   /** اگر آیکون نداشت چیزی رندر شود؟ */
   fallback?: boolean;
@@ -18,7 +18,7 @@ function isHttpOrDataUrl(value: string) {
 }
 
 /**
- * آیکون عمومی: کامپوننت React، نام iconify یا آدرس تصویر را پشتیبانی می‌کند
+ * آیکون عمومی: کامپوننت React، نام Font Awesome یا آدرس تصویر را پشتیبانی می‌کند
  */
 function VbenIcon({ className, fallback, icon, size, style }: VbenIconProps) {
   if (!icon) {
@@ -35,7 +35,7 @@ function VbenIcon({ className, fallback, icon, size, style }: VbenIconProps) {
         />
       );
     }
-    return <IconifyIcon className={className} icon={icon} size={size} style={style} />;
+    return <FontAwesomeIcon className={className} icon={icon} size={size} style={style} />;
   }
   if (isValidElementType(icon)) {
     const Comp = icon;

@@ -11,7 +11,7 @@ import { updatePreferences } from '@vben/preferences';
  */
 export default function WatermarkDemo() {
   const { destroyWatermark, updateWatermark, watermark } = useWatermark();
-  const [text, setText] = useState('Vben Admin React');
+  const [text, setText] = useState('مدیریت وبن');
 
   return (
     <Page description="واترمارک روی کل ناحیه‌ی محتوا اعمال می‌شود." title="واترمارک">

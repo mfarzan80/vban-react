@@ -1,0 +1,864 @@
+[
+  {
+    "id": 1,
+    "name": "Dashboard",
+    "type": "catalog",
+    "path": "/dashboard",
+    "meta": {
+      "icon": "fa-solid:table-columns",
+      "order": -1,
+      "title": "تست"
+    },
+    "children": [
+      {
+        "id": 101,
+        "name": "Analytics",
+        "path": "analytics",
+        "component": "/dashboard/analytics",
+        "meta": {
+          "affixTab": true,
+          "icon": "fa-solid:chart-area",
+          "title": "تحلیل‌ها"
+        }
+      },
+      {
+        "id": 102,
+        "name": "Workspace",
+        "path": "workspace",
+        "component": "/dashboard/workspace",
+        "meta": {
+          "icon": "fa-solid:briefcase",
+          "title": "میز کار"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Demos",
+    "type": "catalog",
+    "path": "/demos",
+    "meta": {
+      "icon": "fa-solid:cube",
+      "keepAlive": true,
+      "order": 1000,
+      "title": "نمونه‌ها"
+    },
+    "children": [
+      {
+        "name": "AntDesignDemos",
+        "path": "ant-design",
+        "component": "/demos/antd",
+        "meta": {
+          "icon": "fa-solid:shapes",
+          "title": "اَنت دیزاین"
+        }
+      },
+      {
+        "name": "AccessDemos",
+        "type": "catalog",
+        "path": "access",
+        "meta": {
+          "icon": "fa-solid:shield-halved",
+          "title": "کنترل دسترسی"
+        },
+        "children": [
+          {
+            "name": "AccessPageControlDemo",
+            "path": "page-control",
+            "component": "/demos/access",
+            "meta": {
+              "icon": "fa-solid:file-shield",
+              "title": "دسترسی صفحه"
+            }
+          },
+          {
+            "name": "AccessButtonControlDemo",
+            "path": "button-control",
+            "component": "/demos/access/button-control",
+            "meta": {
+              "icon": "fa-solid:arrow-pointer",
+              "title": "کنترل دکمه‌ها"
+            },
+            "children": [
+              {
+                "name": "AC_100100",
+                "type": "button",
+                "authCode": "AC_100100",
+                "meta": {
+                  "authority": [
+                    "super"
+                  ],
+                  "title": "مجوز اصلی مدیر ارشد"
+                }
+              },
+              {
+                "name": "AC_100110",
+                "type": "button",
+                "authCode": "AC_100110",
+                "meta": {
+                  "authority": [
+                    "super"
+                  ],
+                  "title": "مجوز دوم مدیر ارشد"
+                }
+              },
+              {
+                "name": "AC_100120",
+                "type": "button",
+                "authCode": "AC_100120",
+                "meta": {
+                  "authority": [
+                    "super"
+                  ],
+                  "title": "مجوز سوم مدیر ارشد"
+                }
+              },
+              {
+                "name": "AC_100010",
+                "type": "button",
+                "authCode": "AC_100010",
+                "meta": {
+                  "authority": [
+                    "super",
+                    "admin"
+                  ],
+                  "title": "مجوز مشترک مدیران"
+                }
+              },
+              {
+                "name": "AC_100020",
+                "type": "button",
+                "authCode": "AC_100020",
+                "meta": {
+                  "authority": [
+                    "admin"
+                  ],
+                  "title": "مجوز دوم مدیر"
+                }
+              },
+              {
+                "name": "AC_100030",
+                "type": "button",
+                "authCode": "AC_100030",
+                "meta": {
+                  "authority": [
+                    "admin"
+                  ],
+                  "title": "مجوز سوم مدیر"
+                }
+              },
+              {
+                "name": "AC_1000001",
+                "type": "button",
+                "authCode": "AC_1000001",
+                "meta": {
+                  "authority": [
+                    "user"
+                  ],
+                  "title": "مجوز اصلی کاربر"
+                }
+              },
+              {
+                "name": "AC_1000002",
+                "type": "button",
+                "authCode": "AC_1000002",
+                "meta": {
+                  "authority": [
+                    "user"
+                  ],
+                  "title": "مجوز دوم کاربر"
+                }
+              }
+            ]
+          },
+          {
+            "name": "AccessMenuVisible403Demo",
+            "path": "menu-visible-403",
+            "component": "/demos/access/menu-visible-403",
+            "meta": {
+              "authority": [
+                "no-body"
+              ],
+              "icon": "fa-solid:arrow-pointer",
+              "menuVisibleWithForbidden": true,
+              "title": "منوی قابل مشاهده (۴۰۳)"
+            }
+          },
+          {
+            "name": "AccessSuperVisibleDemo",
+            "path": "super-visible",
+            "component": "/demos/access/super-visible",
+            "meta": {
+              "authority": [
+                "super"
+              ],
+              "icon": "fa-solid:arrow-pointer",
+              "title": "فقط برای مدیر ارشد"
+            }
+          },
+          {
+            "name": "AccessAdminVisibleDemo",
+            "path": "admin-visible",
+            "component": "/demos/access/admin-visible",
+            "meta": {
+              "authority": [
+                "admin"
+              ],
+              "icon": "fa-solid:arrow-pointer",
+              "title": "فقط برای مدیر"
+            }
+          },
+          {
+            "name": "AccessUserVisibleDemo",
+            "path": "user-visible",
+            "component": "/demos/access/user-visible",
+            "meta": {
+              "authority": [
+                "user"
+              ],
+              "icon": "fa-solid:arrow-pointer",
+              "title": "فقط برای کاربر"
+            }
+          }
+        ]
+      },
+      {
+        "name": "FeaturesDemos",
+        "type": "catalog",
+        "path": "features",
+        "meta": {
+          "icon": "fa-solid:wand-magic-sparkles",
+          "title": "قابلیت‌ها"
+        },
+        "children": [
+          {
+            "name": "FeatureTabsDemo",
+            "path": "tabs",
+            "component": "/demos/features/tabs",
+            "meta": {
+              "icon": "fa-solid:window-maximize",
+              "title": "کنترل زبانه‌ها"
+            }
+          },
+          {
+            "name": "FeatureTabDetailDemo",
+            "path": "tabs/detail/:id",
+            "component": "/demos/features/tabs/tab-detail",
+            "meta": {
+              "activePath": "/demos/features/tabs",
+              "hideInMenu": true,
+              "maxNumOfOpenTab": 3,
+              "title": "جزئیات زبانه"
+            }
+          },
+          {
+            "name": "FeatureKeepAliveDemo",
+            "path": "keep-alive",
+            "component": "/demos/features/keep-alive",
+            "meta": {
+              "icon": "fa-solid:clock-rotate-left",
+              "keepAlive": true,
+              "title": "نگه‌داری صفحه"
+            }
+          },
+          {
+            "name": "FeatureLoginExpiredDemo",
+            "path": "login-expired",
+            "component": "/demos/features/login-expired",
+            "meta": {
+              "icon": "fa-solid:user-clock",
+              "title": "انقضای ورود"
+            }
+          },
+          {
+            "name": "FeatureIconsDemo",
+            "path": "icons",
+            "meta": {
+              "icon": "fa-solid:icons",
+              "title": "آیکون‌ها"
+            },
+            "page": {
+              "description": "برای انتخاب آیکون می‌توانید از سبک‌های توپر، خطی و نشان تجاری Font Awesome استفاده کنید.",
+              "blocks": [
+                {
+                  "type": "card",
+                  "title": "توپر",
+                  "children": [
+                    {
+                      "type": "custom",
+                      "component": "IconGallery",
+                      "props": {
+                        "icons": [
+                          "fa-solid:house",
+                          "fa-solid:bell",
+                          "fa-solid:bomb",
+                          "fa-solid:lock",
+                          "fa-solid:table"
+                        ]
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "grid",
+                  "columns": 2,
+                  "children": [
+                    {
+                      "type": "card",
+                      "title": "خطی",
+                      "children": [
+                        {
+                          "type": "custom",
+                          "component": "IconGallery",
+                          "props": {
+                            "icons": [
+                              "fa-regular:heart",
+                              "fa-regular:star",
+                              "fa-regular:bookmark"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "type": "card",
+                      "title": "نشان تجاری",
+                      "children": [
+                        {
+                          "type": "custom",
+                          "component": "IconGallery",
+                          "props": {
+                            "icons": [
+                              "fa-brands:github",
+                              "fa-brands:react",
+                              "fa-brands:vuejs"
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "name": "FeatureWatermarkDemo",
+            "path": "watermark",
+            "component": "/demos/features/watermark",
+            "meta": {
+              "icon": "fa-solid:tags",
+              "title": "واترمارک"
+            }
+          },
+          {
+            "name": "FeatureFullScreenDemo",
+            "path": "full-screen",
+            "component": "/demos/features/full-screen",
+            "meta": {
+              "icon": "fa-solid:expand",
+              "title": "تمام‌صفحه"
+            }
+          },
+          {
+            "name": "HideChildrenInMenuParentDemo",
+            "path": "hide-menu-children",
+            "meta": {
+              "hideChildrenInMenu": true,
+              "icon": "fa-solid:bars",
+              "title": "پنهان کردن زیرمنو"
+            },
+            "children": [
+              {
+                "name": "HideChildrenInMenuChildDemo",
+                "path": "child",
+                "meta": {
+                  "hideInMenu": true,
+                  "title": "پنهان کردن زیرمنو"
+                },
+                "page": {
+                  "title": "صفحه‌ی فرزند",
+                  "description": "این صفحه در منو دیده نمی‌شود اما قابل دسترسی است."
+                }
+              }
+            ],
+            "page": {
+              "description": "زیرمنوهای این صفحه در منو نمایش داده نمی‌شوند.",
+              "blocks": [
+                {
+                  "type": "button",
+                  "variant": "primary",
+                  "href": "/demos/features/hide-menu-children/child",
+                  "label": "رفتن به صفحه‌ی فرزند"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FallbackDemos",
+        "type": "catalog",
+        "path": "fallback",
+        "meta": {
+          "icon": "fa-solid:triangle-exclamation",
+          "title": "صفحات خطا"
+        },
+        "children": [
+          {
+            "name": "Fallback403Demo",
+            "path": "403",
+            "component": "/_core/fallback/forbidden",
+            "meta": {
+              "icon": "fa-solid:ban",
+              "title": "خطای ۴۰۳"
+            }
+          },
+          {
+            "name": "Fallback404Demo",
+            "path": "404",
+            "component": "/_core/fallback/not-found",
+            "meta": {
+              "icon": "fa-solid:file-circle-xmark",
+              "title": "خطای ۴۰۴"
+            }
+          },
+          {
+            "name": "Fallback500Demo",
+            "path": "500",
+            "component": "/_core/fallback/internal-error",
+            "meta": {
+              "icon": "fa-solid:server",
+              "title": "خطای ۵۰۰"
+            }
+          },
+          {
+            "name": "FallbackOfflineDemo",
+            "path": "offline",
+            "component": "/_core/fallback/offline",
+            "meta": {
+              "icon": "fa-solid:wifi",
+              "title": "صفحه‌ی آفلاین"
+            }
+          },
+          {
+            "name": "FallbackComingSoonDemo",
+            "path": "coming-soon",
+            "component": "/_core/fallback/coming-soon",
+            "meta": {
+              "icon": "fa-solid:hourglass-half",
+              "title": "به‌زودی"
+            }
+          }
+        ]
+      },
+      {
+        "name": "NestedDemos",
+        "type": "catalog",
+        "path": "nested",
+        "meta": {
+          "icon": "fa-solid:bars",
+          "title": "منوی تودرتو"
+        },
+        "children": [
+          {
+            "name": "Menu1Demo",
+            "path": "menu1",
+            "meta": {
+              "badge": "۱",
+              "badgeVariants": "success",
+              "icon": "fa-solid:bars",
+              "keepAlive": true,
+              "title": "منوی ۱"
+            },
+            "page": {
+              "description": "نمونه‌ی منوی چندسطحی",
+              "blocks": [
+                {
+                  "id": "note",
+                  "type": "input",
+                  "label": "یادداشت",
+                  "placeholder": "متنی بنویسید و بین زبانه‌ها جابه‌جا شوید"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Menu2Demo",
+            "type": "catalog",
+            "path": "menu2",
+            "meta": {
+              "badgeType": "dot",
+              "icon": "fa-solid:bars",
+              "title": "منوی ۲"
+            },
+            "children": [
+              {
+                "name": "Menu21Demo",
+                "path": "menu2-1",
+                "meta": {
+                  "icon": "fa-solid:bars",
+                  "keepAlive": true,
+                  "title": "منوی ۲-۱"
+                },
+                "page": {
+                  "description": "نمونه‌ی منوی چندسطحی",
+                  "blocks": [
+                    {
+                      "id": "note",
+                      "type": "input",
+                      "label": "یادداشت",
+                      "placeholder": "متنی بنویسید و بین زبانه‌ها جابه‌جا شوید"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "Menu3Demo",
+            "type": "catalog",
+            "path": "menu3",
+            "meta": {
+              "icon": "fa-solid:bars",
+              "title": "منوی ۳"
+            },
+            "children": [
+              {
+                "name": "Menu31Demo",
+                "path": "menu3-1",
+                "meta": {
+                  "icon": "fa-solid:bars",
+                  "keepAlive": true,
+                  "title": "منوی ۳-۱"
+                },
+                "page": {
+                  "description": "نمونه‌ی منوی چندسطحی",
+                  "blocks": [
+                    {
+                      "id": "note",
+                      "type": "input",
+                      "label": "یادداشت",
+                      "placeholder": "متنی بنویسید و بین زبانه‌ها جابه‌جا شوید"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "Menu32Demo",
+                "type": "catalog",
+                "path": "menu3-2",
+                "meta": {
+                  "icon": "fa-solid:bars",
+                  "title": "منوی ۳-۲"
+                },
+                "children": [
+                  {
+                    "name": "Menu321Demo",
+                    "path": "menu3-2-1",
+                    "meta": {
+                      "icon": "fa-solid:bars",
+                      "keepAlive": true,
+                      "title": "منوی ۳-۲-۱"
+                    },
+                    "page": {
+                      "description": "نمونه‌ی منوی چندسطحی",
+                      "blocks": [
+                        {
+                          "id": "note",
+                          "type": "input",
+                          "label": "یادداشت",
+                          "placeholder": "متنی بنویسید و بین زبانه‌ها جابه‌جا شوید"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Examples",
+    "type": "catalog",
+    "path": "/examples",
+    "meta": {
+      "icon": "fa-solid:layer-group",
+      "keepAlive": true,
+      "order": 1001,
+      "title": "مثال‌ها"
+    },
+    "children": [
+      {
+        "name": "FormExample",
+        "type": "catalog",
+        "path": "form",
+        "meta": {
+          "icon": "fa-solid:rectangle-list",
+          "title": "فرم"
+        },
+        "children": [
+          {
+            "name": "FormBasicExample",
+            "path": "basic",
+            "component": "/examples/form/basic",
+            "meta": {
+              "title": "فرم پایه"
+            }
+          },
+          {
+            "name": "FormQueryExample",
+            "path": "query",
+            "component": "/examples/form/query",
+            "meta": {
+              "title": "فرم جست‌وجو"
+            }
+          },
+          {
+            "name": "FormDynamicExample",
+            "path": "dynamic",
+            "component": "/examples/form/dynamic",
+            "meta": {
+              "title": "فرم پویا"
+            }
+          }
+        ]
+      },
+      {
+        "name": "TableRemoteExample",
+        "path": "table",
+        "component": "/examples/table/remote",
+        "meta": {
+          "icon": "fa-solid:table",
+          "title": "جدول با داده‌ی سرور"
+        }
+      },
+      {
+        "name": "ModalExample",
+        "path": "modal",
+        "component": "/examples/modal",
+        "meta": {
+          "icon": "fa-solid:window-restore",
+          "title": "مودال"
+        }
+      },
+      {
+        "name": "DrawerExample",
+        "path": "drawer",
+        "component": "/examples/drawer",
+        "meta": {
+          "icon": "fa-solid:box-archive",
+          "title": "کشو"
+        }
+      },
+      {
+        "name": "CountToExample",
+        "path": "count-to",
+        "component": "/examples/count-to",
+        "meta": {
+          "icon": "fa-solid:play",
+          "title": "شمارنده‌ی عددی"
+        }
+      },
+      {
+        "name": "CaptchaExample",
+        "path": "captcha",
+        "component": "/examples/captcha",
+        "meta": {
+          "icon": "fa-solid:shield",
+          "title": "کپچا"
+        }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "System",
+    "type": "catalog",
+    "path": "/system",
+    "meta": {
+      "badge": "جدید",
+      "badgeType": "normal",
+      "badgeVariants": "primary",
+      "icon": "fa-solid:gear",
+      "order": 9997,
+      "title": "مدیریت سیستم"
+    },
+    "children": [
+      {
+        "id": 204,
+        "name": "SystemUser",
+        "path": "/system/user",
+        "component": "/system/user/list",
+        "authCode": "System:User:List",
+        "meta": {
+          "icon": "fa-solid:user",
+          "title": "مدیریت کاربران"
+        }
+      },
+      {
+        "id": 203,
+        "name": "SystemRole",
+        "path": "/system/role",
+        "component": "/system/role/list",
+        "authCode": "System:Role:List",
+        "meta": {
+          "icon": "fa-solid:users",
+          "title": "مدیریت نقش‌ها"
+        }
+      },
+      {
+        "id": 201,
+        "name": "SystemMenu",
+        "path": "/system/menu",
+        "component": "/system/menu/list",
+        "authCode": "System:Menu:List",
+        "meta": {
+          "icon": "fa-solid:bars",
+          "title": "مدیریت منو"
+        },
+        "children": [
+          {
+            "authCode": "System:Menu:Create",
+            "id": 20101,
+            "meta": {
+              "title": "ایجاد"
+            },
+            "name": "SystemMenuCreate",
+            "type": "button"
+          },
+          {
+            "authCode": "System:Menu:Edit",
+            "id": 20102,
+            "meta": {
+              "title": "ویرایش"
+            },
+            "name": "SystemMenuEdit",
+            "type": "button"
+          },
+          {
+            "authCode": "System:Menu:Delete",
+            "id": 20103,
+            "meta": {
+              "title": "حذف"
+            },
+            "name": "SystemMenuDelete",
+            "type": "button"
+          }
+        ]
+      },
+      {
+        "id": 202,
+        "name": "SystemDept",
+        "path": "/system/dept",
+        "component": "/system/dept/list",
+        "authCode": "System:Dept:List",
+        "meta": {
+          "icon": "fa-solid:sitemap",
+          "title": "مدیریت بخش‌ها"
+        },
+        "children": [
+          {
+            "authCode": "System:Dept:Create",
+            "id": 20401,
+            "meta": {
+              "title": "ایجاد"
+            },
+            "name": "SystemDeptCreate",
+            "type": "button"
+          },
+          {
+            "authCode": "System:Dept:Edit",
+            "id": 20402,
+            "meta": {
+              "title": "ویرایش"
+            },
+            "name": "SystemDeptEdit",
+            "type": "button"
+          },
+          {
+            "authCode": "System:Dept:Delete",
+            "id": 20403,
+            "meta": {
+              "title": "حذف"
+            },
+            "name": "SystemDeptDelete",
+            "type": "button"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "VbenProject",
+    "type": "catalog",
+    "path": "/vben-admin",
+    "meta": {
+      "badgeType": "dot",
+      "icon": "fa-solid:code-branch",
+      "order": 9998,
+      "title": "پروژه"
+    },
+    "children": [
+      {
+        "id": 901,
+        "name": "VbenDocument",
+        "type": "embedded",
+        "path": "document",
+        "meta": {
+          "icon": "fa-solid:book-open",
+          "iframeSrc": "https://doc.vben.pro",
+          "keepAlive": true,
+          "title": "مستندات"
+        }
+      },
+      {
+        "id": 902,
+        "name": "VbenGithub",
+        "type": "link",
+        "path": "github",
+        "meta": {
+          "icon": "fa-brands:github",
+          "link": "https://github.com/vbenjs/vue-vben-admin",
+          "title": "گیت‌هاب"
+        }
+      },
+      {
+        "name": "VbenAntdv",
+        "type": "link",
+        "path": "antdv",
+        "meta": {
+          "badgeType": "dot",
+          "icon": "fa-brands:vuejs",
+          "link": "https://ant.vben.pro",
+          "title": "نسخه‌ی اَنت دیزاین برای ویو"
+        }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "VbenAbout",
+    "path": "/vben-admin/about",
+    "component": "/_core/about",
+    "meta": {
+      "icon": "fa-solid:copyright",
+      "order": 9999,
+      "title": "درباره"
+    }
+  },
+  {
+    "name": "Profile",
+    "path": "/profile",
+    "component": "/_core/profile",
+    "meta": {
+      "hideInMenu": true,
+      "icon": "fa-solid:user",
+      "title": "پروفایل"
+    }
+  }
+]

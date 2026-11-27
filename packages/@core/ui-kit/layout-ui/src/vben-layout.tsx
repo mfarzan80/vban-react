@@ -5,7 +5,7 @@ import type { VbenLayoutProps } from './types';
 import { useEffect, useRef, useState } from 'react';
 
 import { useLayoutFooterHeight, useLayoutHeaderHeight, useScroll } from '@vben-core/composables';
-import { IconifyIcon } from '@vben-core/icons';
+import { FontAwesomeIcon } from '@vben-core/icons';
 import { VbenIconButton } from '@vben-core/base-ui';
 import {
   cn,
@@ -308,9 +308,9 @@ function VbenAdminLayout(props: VbenLayoutProps) {
             toggleButton={
               showHeaderToggleButton ? (
                 <VbenIconButton className="my-0 me-1 rounded-md" onClick={handleHeaderToggle}>
-                  <IconifyIcon
+                  <FontAwesomeIcon
                     className="rtl:-scale-x-100"
-                    icon={(isMobile ? !activeSidebarCollapse : showSidebar) ? 'ep:fold' : 'ep:expand'}
+                    icon={(isMobile ? !activeSidebarCollapse : showSidebar) ? 'fa-solid:outdent' : 'fa-solid:indent'}
                   />
                 </VbenIconButton>
               ) : null

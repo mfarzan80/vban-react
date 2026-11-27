@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { useRoute } from '@vben/hooks';
 import { usePreferences } from '@vben/preferences';
 import { useAccessStore } from '@vben/stores';
-import { findRootMenuByPath } from '@vben/utils';
+import { findMenuByPath, findRootMenuByPath } from '@vben/utils';
 
 import { useNavigation } from './use-navigation';
 
@@ -54,10 +54,16 @@ function useMixedMenu() {
 
   useEffect(() => {
     const currentPath = route.meta?.activePath ?? route.meta?.link ?? route.path;
-    if (willOpenedByWindow(currentPath)) return;
-    calcSideMenus(currentPath);
+    if (!willOpenedByWindow(currentPath) && calcSideMenus(currentPath)) return;
+    const selected = menus.find((item) => item.path === rootMenuPath);
+    setRootMenuPath(selected?.path ?? '');
+    setSplitSideMenus(selected?.children ?? []);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [route.path, menus]);
+
+  function rememberedMenu(path: string) {
+    return findMenuByPath(menus, defaultSubMap.current.get(path))?.path ?? path;
+  }
 
   const handleMenuSelect = (key: string, mode?: string) => {
     if (!needSplit || mode === 'vertical') {
@@ -73,13 +79,13 @@ function useMixedMenu() {
     if (children.length === 0) {
       void navigation(key);
     } else if (rootMenu && preferences.sidebar.autoActivateChild) {
-      void navigation(defaultSubMap.current.get(rootMenu.path) ?? rootMenu.path);
+      void navigation(rememberedMenu(rootMenu.path));
     }
   };
 
   const handleMenuOpen = (key: string, parentsPath: string[]) => {
     if (parentsPath.length <= 1 && preferences.sidebar.autoActivateChild) {
-      void navigation(defaultSubMap.current.get(key) ?? key);
+      void navigation(rememberedMenu(key));
     }
   };
 

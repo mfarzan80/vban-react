@@ -7,6 +7,8 @@ import type {
 
 import { mapTree } from '@vben-core/shared';
 
+import { parseJsonPage } from './json-page-config';
+
 /**
  * تولید مسیرها در حالت backend: منو از سرور گرفته و رشته‌ی کامپوننت به کامپوننت واقعی نگاشت می‌شود
  */
@@ -18,16 +20,11 @@ async function generateRoutesByBackend(
   const menuRoutes = await fetchMenuListAsync?.();
   if (!menuRoutes) return [];
 
-  const normalizePageMap: ComponentRecordType = {};
-  for (const [key, value] of Object.entries(pageMap)) {
-    normalizePageMap[normalizeViewPath(key)] = value;
-  }
-
-  let routes = convertRoutes(menuRoutes, layoutMap, normalizePageMap);
+  let routes = resolveRouteComponents(menuRoutes, layoutMap, pageMap);
   if (forbiddenComponent) {
     routes = mapTree(routes, (route) => {
       if (route.meta?.menuVisibleWithForbidden) {
-        return { ...route, component: forbiddenComponent };
+        return { ...route, component: forbiddenComponent, page: undefined };
       }
       return route;
     });
@@ -35,27 +32,33 @@ async function generateRoutesByBackend(
   return routes;
 }
 
-function convertRoutes(
+function resolveRouteComponents(
   routes: RouteRecordStringComponent[],
   layoutMap: ComponentRecordType,
   pageMap: ComponentRecordType,
 ): RouteRecordRaw[] {
+  const normalizePageMap: ComponentRecordType = Object.create(null);
+  for (const [key, value] of Object.entries(pageMap)) {
+    normalizePageMap[normalizeViewPath(key)] = value;
+  }
+
   return mapTree(routes, (node) => {
-    const { children: _children, component, ...rest } = node;
-    const route: RouteRecordRaw = { ...rest } as RouteRecordRaw;
+    const { children: _children, component, page, ...rest } = node;
+    const route: RouteRecordRaw = rest;
     if (!node.name) console.error('route name is required', node);
 
-    if (component && layoutMap[component]) {
+    if (component && Object.hasOwn(layoutMap, component)) {
       route.component = layoutMap[component];
+      if (component === 'JsonPage') route.page = parseJsonPage(page === undefined ? {} : page, `"${node.name}".page`);
     } else if (component) {
       const normalizePath = normalizeViewPath(component);
-      const key = findPageKey(pageMap, normalizePath);
+      const key = findPageKey(normalizePageMap, normalizePath);
       if (key) {
-        route.component = pageMap[key];
+        route.component = normalizePageMap[key];
       } else {
         console.error(`route component is invalid: ${normalizePath}`, node);
         route.component =
-          pageMap['/_core/fallback/not-found'] ?? pageMap[findPageKey(pageMap, '/_core/fallback/not-found') ?? ''];
+          normalizePageMap[findPageKey(normalizePageMap, '/_core/fallback/not-found') ?? ''];
       }
     }
     return route;
@@ -81,4 +84,4 @@ function normalizeViewPath(path: string): string {
   return viewPath.replace(/^\/views/, '');
 }
 
-export { generateRoutesByBackend, normalizeViewPath };
+export { generateRoutesByBackend, normalizeViewPath, resolveRouteComponents };

@@ -42,7 +42,7 @@ export default function ModalExample() {
   });
 
   return (
-    <Page description="مودال‌ها با API کنترل می‌شوند و می‌توانند داده دریافت کنند." title="مودال">
+    <Page description="پنجره‌ها از طریق رابط برنامه‌نویسی کنترل می‌شوند و می‌توانند داده دریافت کنند." title="مودال">
       <Card>
         <Space wrap>
           <Button onClick={() => basicApi.setData({ name: 'علی' }).open()} type="primary">

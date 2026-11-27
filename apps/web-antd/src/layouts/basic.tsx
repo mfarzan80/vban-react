@@ -6,7 +6,7 @@ import { useNavigate } from 'react-router';
 import { AuthenticationLoginExpiredModal } from '@vben/common-ui';
 import { VBEN_DOC_URL, VBEN_GITHUB_URL } from '@vben/constants';
 import { useWatermark } from '@vben/hooks';
-import { BookOpenText, CircleHelp, SvgGithubIcon, UserRoundPen } from '@vben/icons';
+import { BookOpenText, CircleHelp, UserRoundPen } from '@vben/icons';
 import {
   BasicLayout as VbenBasicLayout,
   LockScreen,
@@ -92,7 +92,7 @@ function BasicLayout() {
     () => [
       { handler: () => navigate('/profile'), icon: UserRoundPen, text: $t('page.auth.profile') },
       { handler: () => openWindow(VBEN_DOC_URL), icon: BookOpenText, text: $t('ui.widgets.document') },
-      { handler: () => openWindow(VBEN_GITHUB_URL), icon: SvgGithubIcon, text: 'GitHub' },
+      { handler: () => openWindow(VBEN_GITHUB_URL), icon: 'fa-brands:github', text: 'گیت‌هاب' },
       { handler: () => openWindow(`${VBEN_GITHUB_URL}/issues`), icon: CircleHelp, text: $t('ui.widgets.qa') },
     ],
     [navigate],

@@ -58,11 +58,11 @@ function applyRedirects(routes: RouteRecordNormalized[]): RouteRecordNormalized[
   for (const route of routes) {
     if (route.children.length > 0) {
       applyRedirects(route.children);
-      if (!route.redirect) {
-        const first = route.children[0] as RouteRecordNormalized;
-        if (!first.path.startsWith(':')) {
-          route.redirect = first.redirect ?? first.fullPath;
-        }
+      if (!route.component && !route.redirect) {
+        const first = route.children.find((child) =>
+          !child.meta.link && (child.component || child.redirect) && !/[:*?]/.test(child.fullPath),
+        );
+        if (first) route.redirect = first.redirect ?? first.fullPath;
       }
     }
   }

@@ -7,9 +7,9 @@ import { useAccessStore, useUserStore } from '@vben/stores';
 import { useAccessSwitch } from './use-switch';
 
 const accounts = [
-  { label: 'Super', username: 'vben' },
-  { label: 'Admin', username: 'admin' },
-  { label: 'User', username: 'jack' },
+  { label: 'مدیر ارشد', username: 'vben' },
+  { label: 'مدیر', username: 'admin' },
+  { label: 'کاربر', username: 'jack' },
 ];
 
 /**
@@ -45,16 +45,16 @@ export default function AccessButtonControl() {
         <Card className="mb-5" title="کنترل با کامپوننت — بر اساس نقش">
           <Space wrap>
             <AccessControl codes={['super']} type="role">
-              <Button>قابل مشاهده برای Super</Button>
+              <Button>قابل مشاهده برای مدیر ارشد</Button>
             </AccessControl>
             <AccessControl codes={['admin']} type="role">
-              <Button>قابل مشاهده برای Admin</Button>
+              <Button>قابل مشاهده برای مدیر</Button>
             </AccessControl>
             <AccessControl codes={['user']} type="role">
-              <Button>قابل مشاهده برای User</Button>
+              <Button>قابل مشاهده برای کاربر</Button>
             </AccessControl>
             <AccessControl codes={['super', 'admin']} type="role">
-              <Button>قابل مشاهده برای Super و Admin</Button>
+              <Button>قابل مشاهده برای مدیر ارشد و مدیر</Button>
             </AccessControl>
           </Space>
         </Card>
@@ -63,24 +63,24 @@ export default function AccessButtonControl() {
       <Card className="mb-5" title="کنترل با کامپوننت — بر اساس کد دسترسی">
         <Space wrap>
           <AccessControl codes={['AC_100100']} type="code">
-            <Button>Super قابل مشاهده ["AC_100100"]</Button>
+            <Button>قابل مشاهده برای مدیر ارشد ["AC_100100"]</Button>
           </AccessControl>
           <AccessControl codes={['AC_100030']} type="code">
-            <Button>Admin قابل مشاهده ["AC_100030"]</Button>
+            <Button>قابل مشاهده برای مدیر ["AC_100030"]</Button>
           </AccessControl>
           <AccessControl codes={['AC_1000001']} type="code">
-            <Button>User قابل مشاهده ["AC_1000001"]</Button>
+            <Button>قابل مشاهده برای کاربر ["AC_1000001"]</Button>
           </AccessControl>
           <AccessControl codes={['AC_100100', 'AC_100010']} type="code">
-            <Button>Super و Admin</Button>
+            <Button>مدیر ارشد و مدیر</Button>
           </AccessControl>
         </Space>
       </Card>
 
       <Card title="کنترل با تابع">
         <Space wrap>
-          {accessMode === 'frontend' && hasAccessByRoles(['super']) && <Button type="primary">نقش Super</Button>}
-          {accessMode === 'frontend' && hasAccessByRoles(['admin']) && <Button type="primary">نقش Admin</Button>}
+          {accessMode === 'frontend' && hasAccessByRoles(['super']) && <Button type="primary">نقش مدیر ارشد</Button>}
+          {accessMode === 'frontend' && hasAccessByRoles(['admin']) && <Button type="primary">نقش مدیر</Button>}
           {hasAccessByCodes(['AC_100100']) && <Button>کد AC_100100</Button>}
           {hasAccessByCodes(['AC_100030']) && <Button>کد AC_100030</Button>}
           {hasAccessByCodes(['AC_1000001']) && <Button>کد AC_1000001</Button>}

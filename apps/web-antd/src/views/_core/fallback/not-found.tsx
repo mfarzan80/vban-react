@@ -1,5 +1,5 @@
 import { Fallback } from '@vben/common-ui';
 
 export default function FallbackPage() {
-  return <Fallback status="404" />;
+  return <Fallback homePath="/" status="404" />;
 }

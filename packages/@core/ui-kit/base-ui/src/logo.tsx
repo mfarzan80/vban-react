@@ -54,7 +54,7 @@ function VbenLogo({
       >
         {logoSrc && (
           <img
-            alt="logo"
+            alt="نشان برنامه"
             className={cn('relative shrink-0 rounded-none bg-transparent', isFull && !collapsed && 'w-full')}
             src={logoSrc}
             style={{

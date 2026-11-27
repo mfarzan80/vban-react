@@ -6,7 +6,7 @@ import { Navigate, useLocation, useNavigate, useRoutes } from 'react-router';
 
 import { LOGIN_PATH } from '@vben/constants';
 import { setCoreRoutes, useRoute } from '@vben/hooks';
-import { preferences, usePreferences } from '@vben/preferences';
+import { usePreferences } from '@vben/preferences';
 import { useAccessStore } from '@vben/stores';
 import { flattenRoutes, normalizeRoutes, startProgress, stopProgress } from '@vben/utils';
 import { VbenFullScreenLoading } from '@vben-core/base-ui';
@@ -14,7 +14,7 @@ import { VbenFullScreenLoading } from '@vben-core/base-ui';
 import { AuthLayout, BasicLayout } from '#/layouts';
 import { $t } from '#/locales';
 
-import { AccessGuard, GuestGuard } from './guard';
+import { AccessGuard, GuestGuard, resolveHomePath, useLiveMenuAccess } from './guard';
 import { setNavigate } from './navigation';
 import { authRoutes, fallbackNotFoundRoute, normalizedCoreRoutes } from './routes';
 
@@ -24,7 +24,12 @@ const NotFound = fallbackNotFoundRoute.component!;
 
 function renderRecord(record: RouteRecordNormalized) {
   const Component = record.component!;
-  return <Component />;
+  return record.page ? <Component page={record.page} title={record.meta.title} /> : <Component />;
+}
+
+function HomeRoute() {
+  const home = resolveHomePath();
+  return home ? <Navigate replace to={home} /> : <NotFound />;
 }
 
 /**
@@ -60,7 +65,7 @@ function createRouteObjects(accessRoutes: RouteRecordNormalized[]): RouteObject[
     },
     {
       children: [
-        { element: <Navigate replace to={preferences.app.defaultHomePath} />, index: true },
+        { element: <HomeRoute />, index: true },
         ...layoutChildren,
       ],
       element: (
@@ -113,6 +118,7 @@ function RouteEffects() {
  * روتر برنامه: مسیرها با تغییر دسترسی‌ها دوباره ساخته می‌شوند
  */
 function AppRouter() {
+  useLiveMenuAccess();
   const navigate = useNavigate();
   setNavigate(navigate);
   const accessRoutes = useAccessStore((s) => s.accessRoutes);

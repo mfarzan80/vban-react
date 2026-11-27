@@ -178,7 +178,7 @@ function GlobalSearch() {
         <div className="vben-scrollbar max-h-[50vh] min-h-40 overflow-y-auto p-3">
           {list.length === 0 ? (
             <div className="flex-col-center py-8 text-muted-foreground">
-              <SearchX className="mb-3 size-10 opacity-60" />
+              <SearchX className="mb-3 size-10 opacity-60" size={40} />
               <p>
                 {showHistory ? $t('ui.widgets.search.noRecent') : $t('ui.widgets.search.noResults')}
               </p>

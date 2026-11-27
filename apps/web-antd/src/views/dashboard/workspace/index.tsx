@@ -23,21 +23,21 @@ import { openWindow } from '@vben/utils';
 import { AnalyticsVisitsSource } from '../analytics/charts';
 
 const projectItems: WorkbenchProjectItem[] = [
-  { color: '', content: 'منتظر فرصت نمان، آن را بساز.', date: '۱۴۰۳/۰۱/۱۲', group: 'گروه متن‌باز', icon: 'carbon:logo-github', title: 'Github', url: 'https://github.com' },
-  { color: '#00d8ff', content: 'سلامت جسم پایه‌ی رسیدن به هدف است.', date: '۱۴۰۳/۰۱/۱۲', group: 'فنی', icon: 'bx:bxl-react', title: 'React', url: 'https://react.dev' },
-  { color: '#1677ff', content: 'امروزت آینده‌ات را می‌سازد.', date: '۱۴۰۳/۰۱/۱۲', group: 'رابط کاربری', icon: 'ant-design:ant-design-outlined', title: 'Ant Design', url: 'https://ant.design' },
-  { color: '#3178c6', content: 'هیچ استعدادی مهم‌تر از تلاش نیست.', date: '۱۴۰۳/۰۱/۱۲', group: 'معماری', icon: 'logos:typescript-icon', title: 'TypeScript', url: 'https://www.typescriptlang.org' },
-  { color: '#e18525', content: 'اشتیاق از هر مانعی عبور می‌کند.', date: '۱۴۰۳/۰۱/۱۲', group: 'وب', icon: 'ion:logo-html5', title: 'Html5', url: 'https://developer.mozilla.org/fa/docs/Web/HTML' },
-  { color: '#EBD94E', content: 'راه را باید رفت، نه فقط به آن فکر کرد.', date: '۱۴۰۳/۰۱/۱۲', group: 'فرانت‌اند', icon: 'ion:logo-javascript', title: 'JavaScript', url: 'https://developer.mozilla.org/fa/docs/Web/JavaScript' },
+  { color: '', content: 'منتظر فرصت نمان، آن را بساز.', date: '۱۴۰۳/۰۱/۱۲', group: 'گروه متن‌باز', icon: 'fa-brands:github', title: 'گیت‌هاب', url: 'https://github.com' },
+  { color: '#00d8ff', content: 'سلامت جسم پایه‌ی رسیدن به هدف است.', date: '۱۴۰۳/۰۱/۱۲', group: 'فنی', icon: 'fa-brands:react', title: 'ری‌اکت', url: 'https://react.dev' },
+  { color: '#1677ff', content: 'امروزت آینده‌ات را می‌سازد.', date: '۱۴۰۳/۰۱/۱۲', group: 'رابط کاربری', icon: 'fa-solid:shapes', title: 'اَنت دیزاین', url: 'https://ant.design' },
+  { color: '#3178c6', content: 'هیچ استعدادی مهم‌تر از تلاش نیست.', date: '۱۴۰۳/۰۱/۱۲', group: 'معماری', icon: 'fa-solid:code', title: 'تایپ‌اسکریپت', url: 'https://www.typescriptlang.org' },
+  { color: '#e18525', content: 'اشتیاق از هر مانعی عبور می‌کند.', date: '۱۴۰۳/۰۱/۱۲', group: 'وب', icon: 'fa-brands:html5', title: 'اچ‌تی‌ام‌ال ۵', url: 'https://developer.mozilla.org/fa/docs/Web/HTML' },
+  { color: '#EBD94E', content: 'راه را باید رفت، نه فقط به آن فکر کرد.', date: '۱۴۰۳/۰۱/۱۲', group: 'فرانت‌اند', icon: 'fa-brands:js', title: 'جاوااسکریپت', url: 'https://developer.mozilla.org/fa/docs/Web/JavaScript' },
 ];
 
 const quickNavItems: WorkbenchQuickNavItem[] = [
-  { color: '#1fdaca', icon: 'ion:home-outline', title: 'خانه', url: '/' },
-  { color: '#bf0c2c', icon: 'ion:grid-outline', title: 'داشبورد', url: '/dashboard/analytics' },
-  { color: '#e18525', icon: 'ion:layers-outline', title: 'کامپوننت‌ها', url: '/demos/features/icons' },
-  { color: '#3fb27f', icon: 'ion:settings-outline', title: 'مدیریت سیستم', url: '/system/user' },
-  { color: '#4daf1bc9', icon: 'ion:key-outline', title: 'دسترسی‌ها', url: '/demos/access/page-control' },
-  { color: '#00d8ff', icon: 'ion:bar-chart-outline', title: 'نمودارها', url: '/dashboard/analytics' },
+  { color: '#1fdaca', icon: 'fa-solid:house', title: 'خانه', url: '/' },
+  { color: '#bf0c2c', icon: 'fa-solid:table-columns', title: 'داشبورد', url: '/dashboard/analytics' },
+  { color: '#e18525', icon: 'fa-solid:layer-group', title: 'کامپوننت‌ها', url: '/demos/features/icons' },
+  { color: '#3fb27f', icon: 'fa-solid:gear', title: 'مدیریت سیستم', url: '/system/user' },
+  { color: '#4daf1bc9', icon: 'fa-solid:key', title: 'دسترسی‌ها', url: '/demos/access/page-control' },
+  { color: '#00d8ff', icon: 'fa-solid:chart-column', title: 'نمودارها', url: '/dashboard/analytics' },
 ];
 
 const initialTodos: WorkbenchTodoItem[] = [
@@ -49,11 +49,11 @@ const initialTodos: WorkbenchTodoItem[] = [
 ];
 
 const trendItems: WorkbenchTrendItem[] = [
-  { avatar: 'svg:avatar-1', content: 'در گیت‌هاب پروژه‌ی Vben Admin را منتشر کرد', date: 'همین الان', title: 'ویلیام' },
-  { avatar: 'svg:avatar-2', content: 'به Vben ستاره داد', date: '۱ ساعت پیش', title: 'اوان' },
+  { avatar: 'svg:avatar-1', content: 'در گیت‌هاب پروژهٔ مدیریت وبن را منتشر کرد', date: 'همین الان', title: 'ویلیام' },
+  { avatar: 'svg:avatar-2', content: 'به پروژهٔ وبن ستاره داد', date: '۱ ساعت پیش', title: 'اوان' },
   { avatar: 'svg:avatar-3', content: 'دستورالعمل جدیدی اضافه کرد', date: '۱ روز پیش', title: 'کریس' },
-  { avatar: 'svg:avatar-4', content: 'مقاله‌ی «طراحی داشبورد» را منتشر کرد', date: '۲ روز پیش', title: 'Vben' },
-  { avatar: 'svg:avatar-1', content: 'به بحث «معماری monorepo» پاسخ داد', date: '۳ روز پیش', title: 'پیتر' },
+  { avatar: 'svg:avatar-4', content: 'مقاله‌ی «طراحی داشبورد» را منتشر کرد', date: '۲ روز پیش', title: 'وبن' },
+  { avatar: 'svg:avatar-1', content: 'به بحث «ساختار مخزن مشترک» پاسخ داد', date: '۳ روز پیش', title: 'پیتر' },
   { avatar: 'svg:avatar-2', content: 'وظیفه‌ی «استقرار» را بست', date: '۱ هفته پیش', title: 'جک' },
 ].map((item, i) => ({ ...item, avatar: `https://avatar.vercel.sh/vben-${i}` }));
 

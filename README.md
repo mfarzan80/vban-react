@@ -62,7 +62,7 @@ packages/
       shared/               ابزارها: درخت، ادغام، رنگ، کش، تاریخ
       typings/              تایپ‌های پایه (مسیر، منو، زبانه، چیدمان)
       design/               توکن‌های طراحی CSS، انیمیشن‌ها
-      icons/                آیکون‌ها (iconify + lucide)
+      icons/                آیکون‌های Font Awesome
     composables/            هوک‌های پایه (اسکرول، رسانه، تمام‌صفحه، ...)
     preferences/            مدیریت تنظیمات (zustand) و متغیرهای CSS
     ui-kit/
@@ -101,26 +101,65 @@ export const overridesPreferences = defineOverridesPreferences({
 
 ### مسیرها و منو
 
-مسیرها در `apps/web-antd/src/router/routes/modules/*.ts` تعریف می‌شوند و منو به‌طور خودکار از آن‌ها ساخته می‌شود. عنوان‌ها کلید ترجمه‌اند:
+منو و مسیر صفحات در [menu.json](apps/web-antd/src/router/routes/menu.json) تعریف می‌شوند. با ذخیرهٔ فایل هنگام اجرای `npm run dev`، صفحه‌های باز بدون رفرش به‌روز می‌شوند. نسخهٔ ساخته‌شده تنظیمات زمان ساخت را دارد.
 
-```ts
+```json
 {
-  name: 'Analytics',
-  path: 'analytics',
-  component: lazy(() => import('#/views/dashboard/analytics')),
-  meta: { title: 'page.dashboard.analytics', icon: 'lucide:area-chart', affixTab: true },
+  "name": "Reports",
+  "path": "/reports",
+  "meta": { "title": "گزارش‌ها", "icon": "fa-solid:file-lines", "order": 10 },
+  "page": {
+    "description": "خلاصهٔ گزارش‌های سامانه",
+    "actions": [
+      { "label": "رفتن به داشبورد", "href": "/dashboard/analytics", "icon": "fa-solid:chart-area" }
+    ],
+    "blocks": [
+      {
+        "type": "grid",
+        "columns": 2,
+        "children": [
+          { "type": "card", "children": [{ "type": "statistic", "title": "گزارش‌های فعال", "value": 12 }] },
+          { "type": "card", "children": [{ "type": "text", "text": "گزارش‌ها روزانه به‌روز می‌شوند." }] }
+        ]
+      },
+      {
+        "type": "table",
+        "columns": [
+          { "field": "name", "title": "گزارش" },
+          { "field": "date", "title": "تاریخ", "format": "date" }
+        ],
+        "rows": [{ "name": "گزارش ماهانه", "date": "2026-11-27" }]
+      }
+    ]
+  }
 }
-```
 
-فیلدهای `meta` همان فیلدهای Vben هستند: `authority`، `keepAlive`، `hideInMenu`، `hideInTab`، `activePath`، `badge`، `link`، `iframeSrc`، `menuVisibleWithForbidden`، `maxNumOfOpenTab` و ...
+```
+- نمونه را به آرایهٔ فایل اضافه کنید تا مسیر `/reports` از JSON ساخته شود. برای نمایش یک صفحهٔ موجود، `component` را با مسیر آن در `views` مشخص کنید، مانند `"/dashboard/analytics"`. هر مسیر یکی از `page` یا `component` را می‌پذیرد.
+- برای آیکون منو و زبانه از `meta.icon` و برای آیکون سربرگ از `page.icon` استفاده کنید. سبک آیکون را با `fa-solid:`، `fa-regular:` یا `fa-brands:` مشخص کنید. [مستندات Font Awesome](https://docs.fontawesome.com/web/setup/host-yourself/webfonts/)
+- برای هر گزینه، `meta.title` را مستقیم به فارسی بنویسید. متن نشان در `meta.badge` و عنوان سفارشی زبانه در `meta.newTabTitle` نیز فارسی‌اند. شناسه‌ها، مسیرها و کدهای فنی مقدار اصلی خود را دارند. [راهنمای PDF ویرایش منو](docs/menu-json-guide-fa.pdf)
+- نوع پیش‌فرض `menu` است. برای ساخت گروه از `catalog` و `children`، برای لینک خارجی از `link` و `meta.link`، برای iframe از `embedded` و `meta.iframeSrc` و برای مجوز دکمه از `button` و `authCode` استفاده کنید. مسیر نسبی فرزند به مسیر والد اضافه می‌شود. `redirect` یک آدرس داخلی مطلق است.
+- `status` به‌طور پیش‌فرض ۱ است. مقدار ۰ گره و فرزندانش را از ناوبری و دسترسی خارج می‌کند. `id` اختیاری است و در نبود آن، `name` شناسهٔ فهرست مجوزهاست. `meta.authority` نقش‌های مجاز را تعیین می‌کند.
+- `meta` تنظیمات آیکون، نشان، ترتیب، مسیر فعال، مسیرنما، چیدمان، پارامترهای ناوبری، نمایش ۴۰۳ و رفتار زبانه مانند `affixTab`، `keepAlive`، `hideInTab` و `maxNumOfOpenTab` را می‌پذیرد. فهرست مدیریت منو نمای فقط‌خواندنی همین درخت را نمایش می‌دهد.
+
+#### محتوای صفحه از JSON
+
+- عنوان سربرگ از `meta.title` می‌آید و با `page.title` قابل تغییر است. `description` و `actions` محتوای سربرگ، `blocks` محتوای اصلی و `footer` محتوای پاورقی را می‌سازند. برای پنهان کردن سربرگ از `showHeader: false` استفاده کنید.
+- بلوک‌های `text`، `alert`، `button`، `input`، `statistic` و `table` برای محتوا و `card` و `grid` برای چیدمان هستند. کارت و شبکه آرایهٔ `children` می‌پذیرند. با `id` ثابت روی یک بلوک، افزودن یا جابه‌جایی بلوک‌های هم‌سطح وضعیت ورودی آن را حفظ می‌کند.
+- برای شخصی‌سازی ظاهر از `className` روی بلوک و از `className`، `headerClass`، `contentClass` و `footerClass` روی صفحه استفاده کنید. ستون جدول با `format: "date"` یا `format: "dateTime"` تاریخ را در رابط کاربری به تقویم جلالی نمایش می‌دهد.
+- برای کامپوننت اختصاصی از `{"type":"custom","component":"IconGallery","props":{"icons":["fa-solid:house"]}}` استفاده کنید. نام کامپوننت را در رجیستری ثبت کنید. صفحهٔ آیکون‌ها در `/demos/features/icons` از همین الگو استفاده می‌کند. [رجیستری اجزای صفحه](apps/web-antd/src/components/page-renderer/registry.tsx)
+
+#### فونت آیکون‌ها
+
+برای استفاده از Font Awesome Pro، فایل `Web/css/all.min.css` و پوشهٔ `Web/webfonts` را با همان ساختار در `apps/web-antd/vendor/fontawesome-pro/` قرار دهید. این پوشه محلی است. Vite در صورت وجود بسته از Pro استفاده می‌کند و در محیط‌های فاقد آن، مانند ساخت GitHub Pages، نسخهٔ Free را بارگذاری می‌کند. سبک‌های `fa-light:`، `fa-thin:` و `fa-duotone:` به بستهٔ Pro نیاز دارند.
 
 ### کنترل دسترسی
 
 مقدار `app.accessMode`:
 
-- `frontend`: مسیرها با `meta.authority` و نقش کاربر فیلتر می‌شوند.
-- `backend`: منوها از `GET /api/menu/all` دریافت و رشته‌ی `component` به فایل‌های `views` نگاشت می‌شود.
-- `mixed`: ترکیب هر دو.
+- `frontend` فیلتر نقش را روی تنظیمات JSON داخل مرورگر اعمال می‌کند.
+- `backend` منوهای مجاز را از `GET /api/menu/all` می‌گیرد. سرور ماک نقش کاربر را روی همان JSON اعمال می‌کند.
+- `mixed` مسیرهای سمت کلاینت و سرور را ترکیب می‌کند.
 
 در سطح کامپوننت:
 

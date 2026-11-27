@@ -196,8 +196,6 @@ interface WidgetPreferences {
   fullscreenButtonPosition: WidgetPositionType;
   globalSearch: boolean;
   globalSearchButtonPosition: WidgetPositionType;
-  languageToggle: boolean;
-  languageToggleButtonPosition: WidgetPositionType;
   lockScreen: boolean;
   lockScreenButtonPosition: WidgetPositionType;
   logoutButtonPosition: WidgetPositionType;

@@ -1,14 +1,17 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath, URL } from 'node:url';
 
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig, loadEnv } from 'vite';
 
+import { validateMenuFile } from '../backend-mock/src/utils/menu-source';
+
 const rootPkg = JSON.parse(
   readFileSync(new URL('../../package.json', import.meta.url), 'utf8'),
 );
 const appPkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
+const fontAwesomeProCss = fileURLToPath(new URL('./vendor/fontawesome-pro/css/all.min.css', import.meta.url));
 
 /** اطلاعات پروژه برای صفحه‌ی «درباره» */
 const metadata = {
@@ -43,10 +46,17 @@ export default defineConfig(({ mode }) => {
     define: {
       __VBEN_ADMIN_METADATA__: JSON.stringify(metadata),
     },
-    plugins: [react(), tailwindcss()],
+    plugins: [
+      react(),
+      tailwindcss(),
+      { apply: 'build', buildStart: () => { validateMenuFile(); }, name: 'validate-menu-config' },
+    ],
     resolve: {
       alias: {
         '#': fileURLToPath(new URL('./src', import.meta.url)),
+        ...(existsSync(fontAwesomeProCss) && {
+          '@fortawesome/fontawesome-free/css/all.min.css': fontAwesomeProCss,
+        }),
       },
     },
     server: {

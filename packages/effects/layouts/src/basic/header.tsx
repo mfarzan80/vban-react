@@ -9,7 +9,6 @@ import { GlobalSearch } from '../widgets/global-search';
 import { Preferences } from '../widgets/preferences/preferences';
 import {
   FullscreenButton,
-  LanguageToggle,
   RefreshButton,
   TimezoneButton,
 } from '../widgets/simple-widgets';
@@ -33,8 +32,6 @@ function LayoutHeaderContent({ breadcrumb, menu, notification, userDropdown }: L
     fullscreen: widget.fullscreen && widget.fullscreenButtonPosition === 'header' ? <FullscreenButton /> : null,
     globalSearch:
       widget.globalSearch && widget.globalSearchButtonPosition === 'header' ? <GlobalSearch /> : null,
-    languageToggle:
-      widget.languageToggle && widget.languageToggleButtonPosition === 'header' ? <LanguageToggle /> : null,
     notification:
       widget.notification && widget.notificationButtonPosition === 'header' ? notification : null,
     preferences: preferencesButtonPosition.header ? <Preferences /> : null,

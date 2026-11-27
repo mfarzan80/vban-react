@@ -8,9 +8,9 @@ import { $t } from '#/locales';
 import { authLogin, useAuthStore } from '#/store/auth';
 
 const MOCK_USER_OPTIONS = [
-  { label: 'Super (وبن)', value: 'vben' },
-  { label: 'Admin (مدیر)', value: 'admin' },
-  { label: 'User (کاربر)', value: 'jack' },
+  { label: 'مدیر ارشد (وبن)', value: 'vben' },
+  { label: 'مدیر', value: 'admin' },
+  { label: 'کاربر', value: 'jack' },
 ];
 
 /**

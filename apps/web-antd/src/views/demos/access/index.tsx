@@ -7,9 +7,9 @@ import { useUserStore } from '@vben/stores';
 import { useAccessSwitch } from './use-switch';
 
 const accounts = [
-  { label: 'Super', username: 'vben' },
-  { label: 'Admin', username: 'admin' },
-  { label: 'User', username: 'jack' },
+  { label: 'مدیر ارشد', username: 'vben' },
+  { label: 'مدیر', username: 'admin' },
+  { label: 'کاربر', username: 'jack' },
 ];
 
 /**
@@ -29,7 +29,7 @@ export default function AccessPageControl() {
       <Card className="mb-5" title="حالت دسترسی">
         <Alert
           className="mb-4"
-          description="در حالت frontend مسیرها با meta.authority فیلتر می‌شوند؛ در حالت backend منوها از API ‎/menu/all‎ دریافت می‌شوند."
+          description="در حالت سمت کلاینت، دسترسی مسیرها با meta.authority تعیین می‌شود. در حالت سمت سرور، منوها از مسیر ‎/menu/all‎ دریافت می‌شوند."
           title={`حالت فعلی: ${accessMode === 'frontend' ? 'سمت کلاینت' : 'سمت سرور'}`}
           showIcon
           type="info"

@@ -9,7 +9,7 @@ export default function AntdDemos() {
   const { message, modal, notification } = App.useApp();
 
   return (
-    <Page description="کامپوننت‌های Ant Design با تم برنامه هماهنگ‌اند و در حالت RTL به‌درستی نمایش داده می‌شوند." title="کامپوننت‌های Ant Design">
+    <Page description="اجزای اَنت دیزاین با ظاهر برنامه هماهنگ‌اند و راست‌به‌چپ نمایش داده می‌شوند." title="اجزای اَنت دیزاین">
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Card title="دکمه‌ها">
           <Space wrap>

@@ -11,8 +11,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "@iconify/react": "^6.0.4",
-    "lucide-react": "^1.76.0"
+    "@fortawesome/fontawesome-free": "^7.3.1"
   },
   "peerDependencies": {
     "react": "^19.3.1"

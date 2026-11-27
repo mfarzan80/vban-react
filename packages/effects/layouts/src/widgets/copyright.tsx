@@ -11,7 +11,7 @@ function Copyright({ companyName, companySiteLink, date, icp, icpLink }: Partial
           {icp}
         </a>
       )}
-      <span dir="ltr">Copyright © {date}</span>
+      <span>حق نشر © <bdi>{date}</bdi></span>
       {companyName && (
         <a className="vben-link mx-1" href={companySiteLink || 'javascript:void(0)'} rel="noreferrer" target="_blank">
           {companyName}

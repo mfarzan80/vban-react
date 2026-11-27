@@ -1,15 +1,15 @@
 import { Fallback } from '@vben/common-ui';
 
 /**
- * صفحه‌ای که فقط برای نقش Admin قابل مشاهده است
+ * صفحه‌ای که فقط برای نقش مدیر قابل مشاهده است
  */
 export default function AccessVisiblePage() {
   return (
     <Fallback
-      description="این صفحه فقط در منوی کاربرانی با نقش Admin نمایش داده می‌شود."
+      description="این صفحه فقط در منوی کاربرانی با نقش مدیر نمایش داده می‌شود."
       showBack={false}
       status="coming-soon"
-      title="فقط برای Admin قابل مشاهده"
+      title="فقط برای مدیر قابل مشاهده"
     />
   );
 }

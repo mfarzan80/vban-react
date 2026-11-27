@@ -1,4 +1,5 @@
 import type { Recordable } from '@vben/types';
+import type { MenuId } from '@vben/utils';
 
 import { requestClient } from '#/api/request';
 
@@ -16,7 +17,7 @@ export namespace SystemApi {
     [key: string]: any;
     id: string;
     name: string;
-    permissions: number[];
+    permissions: MenuId[];
     remark?: string;
     status: 0 | 1;
   }
@@ -31,20 +32,6 @@ export namespace SystemApi {
     remark?: string;
     status: 0 | 1;
     userName: string;
-  }
-
-  export interface SystemMenu {
-    [key: string]: any;
-    authCode?: string;
-    children?: SystemMenu[];
-    component?: string;
-    id: number | string;
-    meta?: Recordable<any>;
-    name: string;
-    path?: string;
-    pid?: number | string;
-    status: 0 | 1;
-    type: 'button' | 'catalog' | 'embedded' | 'link' | 'menu';
   }
 
   export interface PageResult<T> {
@@ -72,14 +59,3 @@ export const getUserList = (params: Recordable<any>) =>
 export const createUser = (data: Omit<SystemApi.User, 'id'>) => requestClient.post('/system/user', data);
 export const updateUser = (id: string, data: Partial<SystemApi.User>) => requestClient.put(`/system/user/${id}`, data);
 export const deleteUser = (id: string) => requestClient.delete(`/system/user/${id}`);
-
-/* منوها */
-export const getMenuList = () => requestClient.get<SystemApi.SystemMenu[]>('/system/menu/list');
-export const isMenuNameExists = (name: string, id?: number | string) =>
-  requestClient.get<boolean>('/system/menu/name-exists', { params: { id, name } });
-export const isMenuPathExists = (path: string, id?: number | string) =>
-  requestClient.get<boolean>('/system/menu/path-exists', { params: { id, path } });
-export const createMenu = (data: Omit<SystemApi.SystemMenu, 'children' | 'id'>) => requestClient.post('/system/menu', data);
-export const updateMenu = (id: number | string, data: Partial<SystemApi.SystemMenu>) =>
-  requestClient.put(`/system/menu/${id}`, data);
-export const deleteMenu = (id: number | string) => requestClient.delete(`/system/menu/${id}`);

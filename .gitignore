@@ -10,3 +10,4 @@ coverage
 .idea
 *.tsbuildinfo
 .claude/
+/apps/web-antd/vendor/fontawesome-pro/

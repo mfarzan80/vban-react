@@ -1,7 +1,5 @@
 import type { RouteComponent, RouteRecordRaw } from '@vben-core/typings';
 
-import { cloneDeep, filterTree, mapTree } from '@vben-core/shared';
-
 /**
  * تولید مسیرها در حالت frontend: فیلتر بر اساس نقش کاربر
  */
@@ -10,18 +8,23 @@ async function generateRoutesByFrontend(
   roles: string[],
   forbiddenComponent?: RouteComponent,
 ): Promise<RouteRecordRaw[]> {
-  const finalRoutes = filterTree(cloneDeep(routes), (route) =>
-    hasAuthority(route, roles),
-  );
-  if (!forbiddenComponent) return finalRoutes;
-
-  // منوهایی که دیده می‌شوند ولی دسترسی ندارند → صفحه‌ی 403
-  return mapTree(finalRoutes, (route) => {
-    if (menuHasVisibleWithForbidden(route) && !canAccess(route, roles)) {
-      return { ...route, component: forbiddenComponent };
-    }
-    return route;
-  });
+  function filter(list: RouteRecordRaw[]): RouteRecordRaw[] {
+    return list.flatMap((route) => {
+      if (!canAccess(route, roles)) {
+        if (!menuHasVisibleWithForbidden(route)) return [];
+        return [{
+          ...route,
+          children: [],
+          component: forbiddenComponent,
+          meta: route.meta && { ...route.meta, link: undefined },
+          page: undefined,
+          redirect: undefined,
+        }];
+      }
+      return [{ ...route, children: filter(route.children ?? []) }];
+    });
+  }
+  return filter(routes);
 }
 
 function canAccess(route: RouteRecordRaw, access: string[]) {

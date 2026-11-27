@@ -11,6 +11,7 @@ import {
   ArrowRightToLine,
   ExternalLink,
   FoldHorizontal,
+  FontAwesomeIcon,
   Fullscreen,
   Minimize2,
   Pin,
@@ -60,7 +61,7 @@ function LayoutTabbar({ showIcon }: { showIcon?: boolean }) {
   const tabConfigs: TabConfig[] = tabs.map((tab) => ({
     affixTab: !!tab.meta?.affixTab,
     closable: true,
-    icon: tab.meta?.icon,
+    icon: tab.key === currentKey ? tab.meta?.activeIcon || tab.meta?.icon : tab.meta?.icon,
     key: tab.key,
     title: $t(tab.meta?.newTabTitle || tab.meta?.title || tab.name),
   }));
@@ -182,12 +183,7 @@ function LayoutTabbar({ showIcon }: { showIcon?: boolean }) {
           trigger={['click']}
         >
           <div className="flex-center h-full cursor-pointer border-s border-border px-2 text-muted-foreground hover:bg-muted hover:text-foreground">
-            <svg className="size-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-              <rect height="7" rx="1" width="7" x="3" y="3" />
-              <rect height="7" rx="1" width="7" x="14" y="3" />
-              <rect height="7" rx="1" width="7" x="14" y="14" />
-              <rect height="7" rx="1" width="7" x="3" y="14" />
-            </svg>
+            <FontAwesomeIcon className="size-4" icon="fa-solid:table-cells-large" />
           </div>
         </Dropdown>
       )}

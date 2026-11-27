@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 
 import { useRoute } from '@vben/hooks';
 import { usePreferences } from '@vben/preferences';
-import { findRootMenuByPath } from '@vben/utils';
+import { findMenuByPath, findRootMenuByPath } from '@vben/utils';
 
 import { useNavigation } from './use-navigation';
 
@@ -42,7 +42,7 @@ function useExtraMenu(rootMenus: MenuRecordRaw[]) {
     if (!hasChildren) {
       await navigation(menu.path);
     } else if (preferences.sidebar.autoActivateChild) {
-      await navigation(defaultSubMap.current.get(menu.path) ?? menu.path);
+      await navigation(findMenuByPath(rootMenus, defaultSubMap.current.get(menu.path))?.path ?? menu.path);
     }
   };
 
@@ -74,7 +74,16 @@ function useExtraMenu(rootMenus: MenuRecordRaw[]) {
   useEffect(() => {
     const currentPath = route.meta?.activePath || route.path;
     const { findMenu, rootMenu, rootMenuPath } = resolveRootMenu(currentPath, parentLevel);
-    if (!rootMenuPath && !findMenu) return;
+    if (!rootMenuPath && !findMenu) {
+      const selected = findMenuByPath(rootMenus, extraActiveMenu);
+      const lastMatchedRoot = findMenuByPath(rootMenus, lastMatchedRootPath);
+      setLastMatchedRootPath(lastMatchedRoot?.path ?? '');
+      setExtraRootMenus(lastMatchedRoot?.children ?? []);
+      setExtraActiveMenu(selected?.path ?? '');
+      setExtraMenus(selected?.children ?? []);
+      setSidebarExtraVisible(!!selected?.children?.length);
+      return;
+    }
     setLastMatchedRootPath(rootMenuPath ?? findMenu?.path ?? '');
     setExtraRootMenus(rootMenu?.children ?? []);
     if (rootMenuPath) defaultSubMap.current.set(rootMenuPath, currentPath);

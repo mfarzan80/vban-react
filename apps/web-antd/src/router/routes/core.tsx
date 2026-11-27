@@ -40,7 +40,7 @@ const authRoutes: RouteRecordRaw[] = [
         path: 'register',
       },
     ],
-    meta: { hideInTab: true, title: 'Authentication' },
+    meta: { hideInTab: true, title: 'ورود و ثبت‌نام' },
     name: 'Authentication',
     path: '/auth',
   },
@@ -49,13 +49,13 @@ const authRoutes: RouteRecordRaw[] = [
 /** صفحه‌ی ۴۰۴ سراسری */
 const fallbackNotFoundRoute: RouteRecordRaw = {
   component: lazy(() => import('#/views/_core/fallback/not-found')),
-  meta: { hideInBreadcrumb: true, hideInMenu: true, hideInTab: true, title: '404' },
+  meta: { hideInBreadcrumb: true, hideInMenu: true, hideInTab: true, title: 'صفحه پیدا نشد' },
   name: 'FallbackNotFound',
   path: '*',
 };
 
 const rootRoute: RouteRecordRaw = {
-  meta: { hideInBreadcrumb: true, hideInTab: true, title: 'Root' },
+  meta: { hideInBreadcrumb: true, hideInTab: true, title: 'خانه' },
   name: 'Root',
   path: '/',
 };

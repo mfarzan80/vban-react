@@ -25,9 +25,9 @@ function BaseSetting() {
         componentProps: {
           mode: 'multiple',
           options: [
-            { label: 'super', value: 'super' },
-            { label: 'admin', value: 'admin' },
-            { label: 'user', value: 'user' },
+            { label: 'مدیر ارشد', value: 'super' },
+            { label: 'مدیر', value: 'admin' },
+            { label: 'کاربر', value: 'user' },
           ],
         },
         defaultValue: userInfo?.roles,

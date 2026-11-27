@@ -1,25 +1,28 @@
-import type { TableColumnsType } from 'antd';
+import type { TableColumnsType, TreeDataNode } from 'antd';
+import type { MenuEntry, MenuId } from '@vben/utils';
 
 import type { SystemApi } from '#/api';
 
-import { useEffect, useState } from 'react';
+import { useMemo, useState } from 'react';
 
 import { App, Button, Popconfirm, Space, Switch, Tree } from 'antd';
 
 import { Page, useVbenDrawer } from '@vben/common-ui';
 import { Plus, VbenIcon } from '@vben/icons';
+import { getMenuIds } from '@vben/utils';
 
 import { useVbenForm } from '#/adapter/form';
 import { useVbenTable } from '#/adapter/table';
-import { createRole, deleteRole, getMenuList, getRoleList, updateRole } from '#/api';
+import { createRole, deleteRole, getRoleList, updateRole } from '#/api';
 import { $t } from '#/locales';
+import { useMenuConfig } from '#/router/menu-source';
 
-function toPermissionTree(menus: SystemApi.SystemMenu[]): any[] {
+function toPermissionTree(menus: MenuEntry[]): TreeDataNode[] {
   return menus.map((menu) => ({
     children: menu.children?.length ? toPermissionTree(menu.children) : undefined,
     icon: menu.meta?.icon ? <VbenIcon icon={menu.meta.icon} size={14} /> : undefined,
     key: menu.id,
-    title: $t(menu.meta?.title ?? menu.name),
+    title: menu.meta.title,
   }));
 }
 
@@ -28,12 +31,10 @@ function toPermissionTree(menus: SystemApi.SystemMenu[]): any[] {
  */
 export default function SystemRoleList() {
   const { message } = App.useApp();
-  const [permissionTree, setPermissionTree] = useState<any[]>([]);
-  const [checkedKeys, setCheckedKeys] = useState<number[]>([]);
-
-  useEffect(() => {
-    void getMenuList().then((list) => setPermissionTree(toPermissionTree(list)));
-  }, []);
+  const entries = useMenuConfig((state) => state.entries);
+  const permissionTree = useMemo(() => toPermissionTree(entries), [entries]);
+  const permissionIds = useMemo(() => new Set(getMenuIds(entries)), [entries]);
+  const [checkedKeys, setCheckedKeys] = useState<MenuId[]>([]);
 
   const [RoleForm, formApi] = useVbenForm({
     layout: 'vertical',
@@ -65,7 +66,7 @@ export default function SystemRoleList() {
       drawerApi.lock();
       try {
         const row = drawerApi.getData<SystemApi.Role | undefined>();
-        const payload = { ...values, permissions: checkedKeys };
+        const payload = { ...values, permissions: checkedKeys.filter((key) => permissionIds.has(key)) };
         await (row?.id ? updateRole(row.id, payload) : createRole(payload as any));
         message.success($t('ui.actionMessage.operationSuccess'));
         drawerApi.close();
@@ -177,7 +178,9 @@ export default function SystemRoleList() {
             checkable
             checkedKeys={checkedKeys}
             defaultExpandAll
-            onCheck={(keys) => setCheckedKeys((Array.isArray(keys) ? keys : keys.checked) as number[])}
+            onCheck={(keys) => setCheckedKeys(
+              (Array.isArray(keys) ? keys : keys.checked).filter((key) => typeof key !== 'bigint'),
+            )}
             showIcon
             treeData={permissionTree}
           />

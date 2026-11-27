@@ -57,7 +57,7 @@ export default function FormDynamic() {
 
   return (
     <Page description="فیلدها بر اساس مقادیر دیگر نمایش داده، غیرفعال یا الزامی می‌شوند." title="فرم پویا">
-      <Card className="mb-4" title="API فرم">
+      <Card className="mb-4" title="کنترل فرم">
         <Space wrap>
           <Button onClick={() => formApi.setValues({ companyName: 'شرکت نمونه', kind: 'company' })}>تنظیم مقادیر</Button>
           <Button onClick={() => message.info(JSON.stringify(formApi.getValues()))}>خواندن مقادیر</Button>
@@ -68,7 +68,7 @@ export default function FormDynamic() {
               formApi.updateSchema([{ fieldName: 'companyName', label: 'نام سازمان (به‌روزشده)' }])
             }
           >
-            به‌روزرسانی schema
+            به‌روزرسانی ساختار فرم
           </Button>
         </Space>
       </Card>

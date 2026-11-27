@@ -49,11 +49,11 @@ function findParents(menus: MenuRecordRaw[], path?: string): string[] {
   return walk(menus, []) ?? [];
 }
 
-function renderLabel(menu: MenuRecordRaw, showIconAbove = false) {
+function renderLabel(menu: MenuRecordRaw, icon: MenuRecordRaw['icon'], showIconAbove = false) {
   if (showIconAbove) {
     return (
       <div className="flex flex-col items-center gap-1 py-1.5">
-        <VbenIcon className="size-5" fallback icon={menu.icon} size={20} />
+        <VbenIcon className="size-5" fallback icon={icon} size={20} />
         <span className="w-full truncate text-center text-[11px] leading-tight">{menu.name}</span>
       </div>
     );
@@ -66,19 +66,19 @@ function renderLabel(menu: MenuRecordRaw, showIconAbove = false) {
   );
 }
 
-function toItems(menus: MenuRecordRaw[], level: number, iconAbove: boolean): ItemType[] {
+function toItems(menus: MenuRecordRaw[], level: number, iconAbove: boolean, activePath?: string): ItemType[] {
   return menus.map((menu) => {
     const hasChildren = (menu.children?.length ?? 0) > 0;
     const stacked = iconAbove && level === 0;
-    const icon = stacked ? undefined : menu.icon ? <VbenIcon icon={menu.icon} size={16} /> : undefined;
+    const icon = menu.path === activePath ? menu.activeIcon || menu.icon : menu.icon;
     const item: any = {
       disabled: menu.disabled,
-      icon,
+      icon: !stacked && icon ? <VbenIcon icon={icon} size={16} /> : undefined,
       key: menu.path,
-      label: renderLabel(menu, stacked),
+      label: renderLabel(menu, icon, stacked),
     };
     if (hasChildren) {
-      item.children = toItems(menu.children as MenuRecordRaw[], level + 1, false);
+      item.children = toItems(menu.children as MenuRecordRaw[], level + 1, false, activePath);
       item.popupClassName = 'vben-menu-popup';
     }
     return item as ItemType;
@@ -104,7 +104,10 @@ function Menu({
 }: MenuProps) {
   const isHorizontal = mode === 'horizontal';
   const showTitleCollapsed = !isHorizontal && collapse && collapseShowTitle;
-  const items = useMemo(() => toItems(menus, 0, showTitleCollapsed), [menus, showTitleCollapsed]);
+  const items = useMemo(
+    () => toItems(menus, 0, showTitleCollapsed, defaultActive),
+    [defaultActive, menus, showTitleCollapsed],
+  );
 
   const activeParents = useMemo(() => findParents(menus, defaultActive), [menus, defaultActive]);
   const [openKeys, setOpenKeys] = useState<string[]>(activeParents);

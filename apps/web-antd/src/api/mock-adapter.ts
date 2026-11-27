@@ -1,5 +1,7 @@
 import type { AxiosAdapter, AxiosResponse } from 'axios';
 
+import { getMenuConfig } from '#/router/menu-source';
+
 import { app } from '../../../backend-mock/src/app';
 
 /**
@@ -71,7 +73,7 @@ export const mockAdapter: AxiosAdapter = async (config) => {
     if (!headers.has('Content-Type')) headers.set('Content-Type', 'application/json');
   }
 
-  const res = await app.fetch(new Request(url.toString(), { body, headers, method }));
+  const res = await app.fetch(new Request(url.toString(), { body, headers, method }), { getMenuConfig });
   applySetCookies(res.headers);
 
   const text = await res.text();
