@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "reports-hr-dismissals-0001",
+      "code": "EX-1005",
+      "employee": "یاسر موسوی",
+      "dept": "نگهبانی",
+      "reason": "بازنشستگی",
+      "years": 12,
+      "date": "2026-08-20",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0002",
+      "code": "EX-1013",
+      "employee": "جواد رضایی",
+      "dept": "تولید",
+      "reason": "بازنشستگی",
+      "years": 3,
+      "date": "2026-11-12",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0003",
+      "code": "EX-1016",
+      "employee": "جواد اکبری",
+      "dept": "اداری",
+      "reason": "بازنشستگی",
+      "years": 6,
+      "date": "2026-09-18",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0004",
+      "code": "EX-1027",
+      "employee": "پرویز یزدانی",
+      "dept": "فنی",
+      "reason": "بازنشستگی",
+      "years": 19,
+      "date": "2026-11-16",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0005",
+      "code": "EX-1031",
+      "employee": "الهام رضایی",
+      "dept": "بازرگانی",
+      "reason": "اخراج",
+      "years": 17,
+      "date": "2026-07-23",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0006",
+      "code": "EX-1040",
+      "employee": "جواد محمدی",
+      "dept": "تولید",
+      "reason": "بازنشستگی",
+      "years": 21,
+      "date": "2026-10-23",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0007",
+      "code": "EX-1042",
+      "employee": "رضا زمانی",
+      "dept": "فروش",
+      "reason": "پایان قرارداد",
+      "years": 15,
+      "date": "2026-10-29",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0008",
+      "code": "EX-1049",
+      "employee": "رضا حسینی",
+      "dept": "انبار",
+      "reason": "پایان قرارداد",
+      "years": 25,
+      "date": "2026-11-22",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0009",
+      "code": "EX-1057",
+      "employee": "زهرا حسینی",
+      "dept": "تولید",
+      "reason": "بازنشستگی",
+      "years": 21,
+      "date": "2026-10-11",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0010",
+      "code": "EX-1066",
+      "employee": "جواد عباسی",
+      "dept": "کنترل کیفیت",
+      "reason": "پایان قرارداد",
+      "years": 10,
+      "date": "2026-11-19",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0011",
+      "code": "EX-1076",
+      "employee": "نازنین کاظمی",
+      "dept": "اداری",
+      "reason": "پایان قرارداد",
+      "years": 21,
+      "date": "2026-11-15",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0012",
+      "code": "EX-1079",
+      "employee": "نرگس رضایی",
+      "dept": "اداری",
+      "reason": "بازنشستگی",
+      "years": 15,
+      "date": "2026-06-09",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-dismissals-0013",
+      "code": "EX-1089",
+      "employee": "نازنین عباسی",
+      "dept": "کنترل کیفیت",
+      "reason": "پایان قرارداد",
+      "years": 1,
+      "date": "2026-09-16",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0014",
+      "code": "EX-1096",
+      "employee": "امیر طاهری",
+      "dept": "فنی",
+      "reason": "بازنشستگی",
+      "years": 17,
+      "date": "2026-11-13",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0015",
+      "code": "EX-1104",
+      "employee": "حسین اکبری",
+      "dept": "فروش",
+      "reason": "پایان قرارداد",
+      "years": 12,
+      "date": "2026-09-18",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0016",
+      "code": "EX-1109",
+      "employee": "سعید شریفی",
+      "dept": "آزمایشگاه",
+      "reason": "استعفا",
+      "years": 5,
+      "date": "2026-09-24",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0017",
+      "code": "EX-1116",
+      "employee": "امیر صادقی",
+      "dept": "مالی",
+      "reason": "پایان قرارداد",
+      "years": 3,
+      "date": "2026-06-20",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0018",
+      "code": "EX-1121",
+      "employee": "محمد رضایی",
+      "dept": "فنی",
+      "reason": "استعفا",
+      "years": 13,
+      "date": "2026-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0019",
+      "code": "EX-1129",
+      "employee": "بهاره عباسی",
+      "dept": "کنترل کیفیت",
+      "reason": "پایان قرارداد",
+      "years": 13,
+      "date": "2026-08-25",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-dismissals-0020",
+      "code": "EX-1133",
+      "employee": "بهاره شریفی",
+      "dept": "تولید",
+      "reason": "استعفا",
+      "years": 17,
+      "date": "2026-09-16",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0021",
+      "code": "EX-1143",
+      "employee": "حمید اکبری",
+      "dept": "بازرگانی",
+      "reason": "استعفا",
+      "years": 9,
+      "date": "2026-10-21",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0022",
+      "code": "EX-1151",
+      "employee": "نازنین فرهادی",
+      "dept": "آزمایشگاه",
+      "reason": "اخراج",
+      "years": 21,
+      "date": "2026-11-04",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0023",
+      "code": "EX-1156",
+      "employee": "مینا رضایی",
+      "dept": "اداری",
+      "reason": "اخراج",
+      "years": 24,
+      "date": "2026-10-27",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0024",
+      "code": "EX-1162",
+      "employee": "رضا عباسی",
+      "dept": "بازرگانی",
+      "reason": "اخراج",
+      "years": 12,
+      "date": "2026-08-20",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0025",
+      "code": "EX-1169",
+      "employee": "مینا فرهادی",
+      "dept": "فروش",
+      "reason": "استعفا",
+      "years": 4,
+      "date": "2026-07-26",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0026",
+      "code": "EX-1176",
+      "employee": "نازنین نوری",
+      "dept": "فنی",
+      "reason": "اخراج",
+      "years": 10,
+      "date": "2026-09-19",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-dismissals-0027",
+      "code": "EX-1188",
+      "employee": "مینا سلطانی",
+      "dept": "کنترل کیفیت",
+      "reason": "استعفا",
+      "years": 8,
+      "date": "2026-10-09",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0028",
+      "code": "EX-1193",
+      "employee": "نرگس فرهادی",
+      "dept": "مالی",
+      "reason": "بازنشستگی",
+      "years": 14,
+      "date": "2026-11-27",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0029",
+      "code": "EX-1197",
+      "employee": "بهاره کاظمی",
+      "dept": "کنترل کیفیت",
+      "reason": "اخراج",
+      "years": 21,
+      "date": "2026-08-25",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0030",
+      "code": "EX-1203",
+      "employee": "حمید طاهری",
+      "dept": "آزمایشگاه",
+      "reason": "اخراج",
+      "years": 22,
+      "date": "2026-09-27",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0031",
+      "code": "EX-1213",
+      "employee": "پرویز زمانی",
+      "dept": "انبار",
+      "reason": "بازنشستگی",
+      "years": 3,
+      "date": "2026-07-02",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-dismissals-0032",
+      "code": "EX-1223",
+      "employee": "سارا کریمی",
+      "dept": "بازرگانی",
+      "reason": "بازنشستگی",
+      "years": 12,
+      "date": "2026-11-28",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0033",
+      "code": "EX-1224",
+      "employee": "نازنین یزدانی",
+      "dept": "کنترل کیفیت",
+      "reason": "استعفا",
+      "years": 20,
+      "date": "2026-10-09",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0034",
+      "code": "EX-1231",
+      "employee": "جواد طاهری",
+      "dept": "نگهبانی",
+      "reason": "اخراج",
+      "years": 13,
+      "date": "2026-10-27",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0035",
+      "code": "EX-1238",
+      "employee": "کاوه سلطانی",
+      "dept": "انبار",
+      "reason": "اخراج",
+      "years": 2,
+      "date": "2026-09-23",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0036",
+      "code": "EX-1250",
+      "employee": "الهام عباسی",
+      "dept": "تولید",
+      "reason": "اخراج",
+      "years": 23,
+      "date": "2026-09-21",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0037",
+      "code": "EX-1257",
+      "employee": "نرگس شریفی",
+      "dept": "آزمایشگاه",
+      "reason": "استعفا",
+      "years": 11,
+      "date": "2026-11-13",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0038",
+      "code": "EX-1263",
+      "employee": "پرویز جعفری",
+      "dept": "مالی",
+      "reason": "استعفا",
+      "years": 6,
+      "date": "2026-10-23",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0039",
+      "code": "EX-1272",
+      "employee": "علی موسوی",
+      "dept": "مالی",
+      "reason": "اخراج",
+      "years": 15,
+      "date": "2026-09-23",
+      "status": "approved"
+    },
+    {
+      "id": "reports-hr-dismissals-0040",
+      "code": "EX-1275",
+      "employee": "الهام عباسی",
+      "dept": "کنترل کیفیت",
+      "reason": "پایان قرارداد",
+      "years": 15,
+      "date": "2026-09-08",
+      "status": "review"
+    },
+    {
+      "id": "reports-hr-dismissals-0041",
+      "code": "EX-1280",
+      "employee": "مهدی نوری",
+      "dept": "نگهبانی",
+      "reason": "بازنشستگی",
+      "years": 24,
+      "date": "2026-11-07",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0042",
+      "code": "EX-1290",
+      "employee": "کاوه محمدی",
+      "dept": "اداری",
+      "reason": "بازنشستگی",
+      "years": 3,
+      "date": "2026-08-19",
+      "status": "pending"
+    },
+    {
+      "id": "reports-hr-dismissals-0043",
+      "code": "EX-1294",
+      "employee": "زهرا کاظمی",
+      "dept": "تولید",
+      "reason": "اخراج",
+      "years": 19,
+      "date": "2026-11-24",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-dismissals-0044",
+      "code": "EX-1306",
+      "employee": "امیر احمدی",
+      "dept": "نگهبانی",
+      "reason": "اخراج",
+      "years": 21,
+      "date": "2026-10-26",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-dismissals-0045",
+      "code": "EX-1314",
+      "employee": "الهام نوری",
+      "dept": "بازرگانی",
+      "reason": "بازنشستگی",
+      "years": 10,
+      "date": "2026-08-10",
+      "status": "approved"
+    }
+  ]
+}

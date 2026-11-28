@@ -1,0 +1,138 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "contract",
+  "mode": "view",
+  "entity": {
+    "name": "قرارداد",
+    "idField": "id",
+    "titleField": "party"
+  },
+  "page": {
+    "title": "قرارداد",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "party"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "active",
+        "label": "جاری",
+        "color": "success"
+      },
+      {
+        "value": "draft",
+        "label": "پیش‌نویس",
+        "color": "default"
+      },
+      {
+        "value": "expired",
+        "label": "منقضی",
+        "color": "warning"
+      }
+    ],
+    "kind": [
+      {
+        "value": "پیمانی",
+        "label": "پیمانی"
+      },
+      {
+        "value": "خدماتی",
+        "label": "خدماتی"
+      },
+      {
+        "value": "کار معین",
+        "label": "کار معین"
+      },
+      {
+        "value": "آزمایشی",
+        "label": "آزمایشی"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "party",
+      "header": "طرف قرارداد",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 180
+    },
+    {
+      "field": "kind",
+      "header": "نوع قرارداد",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "months",
+      "header": "مدت (ماه)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "amount",
+      "header": "مبلغ",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

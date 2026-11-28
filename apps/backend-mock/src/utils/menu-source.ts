@@ -3,7 +3,7 @@ import { existsSync, readFileSync, watch } from 'node:fs';
 import type { MenuEntry } from '../../../../packages/utils/src/helpers/menu-config';
 import { getMenuViewCandidates, parseMenuConfig } from '../../../../packages/utils/src/helpers/menu-config';
 
-const menuFile = new URL('../../../web-antd/src/router/routes/menu.json', import.meta.url);
+const menuFile = new URL('../../../web-antd/src/config/menu.json', import.meta.url);
 const viewsDirectory = new URL('../../../web-antd/src/views/', import.meta.url);
 
 function parseMenuFile(raw: string) {

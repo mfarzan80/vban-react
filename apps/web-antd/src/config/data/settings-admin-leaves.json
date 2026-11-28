@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "settings-admin-leaves-0001",
+      "code": "ST-1005",
+      "title": "حداکثر مرخصی استحقاقی سالانه (روز)",
+      "value": "۲۶",
+      "kind": "متنی",
+      "updatedBy": "جواد احمدی",
+      "date": "2026-11-16",
+      "status": "active"
+    },
+    {
+      "id": "settings-admin-leaves-0002",
+      "code": "ST-1012",
+      "title": "حداقل فاصله ثبت درخواست (ساعت)",
+      "value": "۲۴",
+      "kind": "عددی",
+      "updatedBy": "کاوه صادقی",
+      "date": "2026-09-16",
+      "status": "active"
+    },
+    {
+      "id": "settings-admin-leaves-0003",
+      "code": "ST-1014",
+      "title": "نیاز به تأیید مدیر واحد",
+      "value": "بلی",
+      "kind": "بلی/خیر",
+      "updatedBy": "لیلا کریمی",
+      "date": "2026-08-05",
+      "status": "inactive"
+    },
+    {
+      "id": "settings-admin-leaves-0004",
+      "code": "ST-1023",
+      "title": "سقف مرخصی ساعتی ماهانه",
+      "value": "۱۶",
+      "kind": "عددی",
+      "updatedBy": "سارا عباسی",
+      "date": "2026-08-26",
+      "status": "active"
+    }
+  ]
+}

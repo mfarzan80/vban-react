@@ -1,0 +1,125 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "inquiry",
+  "mode": "view",
+  "entity": {
+    "name": "استعلام",
+    "idField": "id",
+    "titleField": "item"
+  },
+  "page": {
+    "title": "استعلام",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "item",
+        "supplier"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "sent",
+        "label": "ارسال شده",
+        "color": "default"
+      },
+      {
+        "value": "received",
+        "label": "پاسخ داده شده",
+        "color": "info"
+      },
+      {
+        "value": "selected",
+        "label": "برنده",
+        "color": "success"
+      },
+      {
+        "value": "rejected",
+        "label": "رد شده",
+        "color": "error"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "item",
+      "header": "کالا",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "supplier",
+      "header": "تامین‌کننده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "price",
+      "header": "قیمت پیشنهادی",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "deliveryDays",
+      "header": "زمان تحویل (روز)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

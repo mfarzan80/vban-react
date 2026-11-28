@@ -1,0 +1,142 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "complaint",
+  "mode": "view",
+  "entity": {
+    "name": "شکایت",
+    "idField": "id",
+    "titleField": "customer"
+  },
+  "page": {
+    "title": "شکایت",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "customer",
+        "product"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "open",
+        "label": "باز",
+        "color": "error"
+      },
+      {
+        "value": "review",
+        "label": "در حال بررسی",
+        "color": "warning"
+      },
+      {
+        "value": "resolved",
+        "label": "حل شده",
+        "color": "success"
+      }
+    ],
+    "kind": [
+      {
+        "value": "شکستگی",
+        "label": "شکستگی"
+      },
+      {
+        "value": "اختلاف رنگ",
+        "label": "اختلاف رنگ"
+      },
+      {
+        "value": "تأخیر ارسال",
+        "label": "تأخیر ارسال"
+      },
+      {
+        "value": "اختلاف ابعاد",
+        "label": "اختلاف ابعاد"
+      },
+      {
+        "value": "کسری بار",
+        "label": "کسری بار"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "customer",
+      "header": "مشتری",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "product",
+      "header": "محصول",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "kind",
+      "header": "نوع شکایت",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "quantity",
+      "header": "متراژ معیوب (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

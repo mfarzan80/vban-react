@@ -1,0 +1,140 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "account-head",
+  "mode": "view",
+  "entity": {
+    "name": "سرفصل حساب",
+    "idField": "id",
+    "titleField": "title"
+  },
+  "page": {
+    "title": "سرفصل حساب",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "title"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "active",
+        "label": "فعال",
+        "color": "success"
+      },
+      {
+        "value": "inactive",
+        "label": "غیرفعال",
+        "color": "default"
+      }
+    ],
+    "level": [
+      {
+        "value": "کل",
+        "label": "کل"
+      },
+      {
+        "value": "معین",
+        "label": "معین"
+      },
+      {
+        "value": "تفصیلی",
+        "label": "تفصیلی"
+      }
+    ],
+    "nature": [
+      {
+        "value": "بدهکار",
+        "label": "بدهکار"
+      },
+      {
+        "value": "بستانکار",
+        "label": "بستانکار"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "title",
+      "header": "عنوان حساب",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 180
+    },
+    {
+      "field": "level",
+      "header": "سطح",
+      "type": "select",
+      "options": "level",
+      "width": 150
+    },
+    {
+      "field": "nature",
+      "header": "ماهیت",
+      "type": "select",
+      "options": "nature",
+      "width": 150
+    },
+    {
+      "field": "balance",
+      "header": "مانده",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

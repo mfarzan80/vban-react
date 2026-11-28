@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "id": "settings-admin-missions-0001",
+      "code": "ST-1001",
+      "title": "سقف هزینه روزانه ماموریت (ریال)",
+      "value": "۱۵٬۰۰۰٬۰۰۰",
+      "kind": "بلی/خیر",
+      "updatedBy": "حسین شریفی",
+      "date": "2026-07-24",
+      "status": "inactive"
+    },
+    {
+      "id": "settings-admin-missions-0002",
+      "code": "ST-1007",
+      "title": "حداکثر مدت ماموریت (روز)",
+      "value": "۱۴",
+      "kind": "بلی/خیر",
+      "updatedBy": "لیلا طاهری",
+      "date": "2026-05-30",
+      "status": "active"
+    },
+    {
+      "id": "settings-admin-missions-0003",
+      "code": "ST-1014",
+      "title": "نیاز به تأیید مدیر عامل",
+      "value": "بلی",
+      "kind": "بلی/خیر",
+      "updatedBy": "نرگس جعفری",
+      "date": "2026-10-13",
+      "status": "inactive"
+    }
+  ]
+}

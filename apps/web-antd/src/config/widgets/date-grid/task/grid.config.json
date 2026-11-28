@@ -1,0 +1,192 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "task",
+  "mode": "view",
+  "entity": {
+    "name": "کار",
+    "idField": "id",
+    "titleField": "title"
+  },
+  "page": {
+    "title": "کار",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "title",
+        "owner"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "todo",
+        "label": "انجام نشده",
+        "color": "default"
+      },
+      {
+        "value": "doing",
+        "label": "در حال انجام",
+        "color": "info"
+      },
+      {
+        "value": "done",
+        "label": "انجام شده",
+        "color": "success"
+      },
+      {
+        "value": "blocked",
+        "label": "متوقف",
+        "color": "error"
+      }
+    ],
+    "dept": [
+      {
+        "value": "تولید",
+        "label": "تولید"
+      },
+      {
+        "value": "فنی",
+        "label": "فنی"
+      },
+      {
+        "value": "اداری",
+        "label": "اداری"
+      },
+      {
+        "value": "فروش",
+        "label": "فروش"
+      },
+      {
+        "value": "بازرگانی",
+        "label": "بازرگانی"
+      },
+      {
+        "value": "مالی",
+        "label": "مالی"
+      },
+      {
+        "value": "آزمایشگاه",
+        "label": "آزمایشگاه"
+      },
+      {
+        "value": "انبار",
+        "label": "انبار"
+      },
+      {
+        "value": "کنترل کیفیت",
+        "label": "کنترل کیفیت"
+      },
+      {
+        "value": "نگهبانی",
+        "label": "نگهبانی"
+      }
+    ],
+    "priority": [
+      {
+        "value": "کم",
+        "label": "کم"
+      },
+      {
+        "value": "متوسط",
+        "label": "متوسط"
+      },
+      {
+        "value": "زیاد",
+        "label": "زیاد"
+      },
+      {
+        "value": "فوری",
+        "label": "فوری"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "title",
+      "header": "عنوان",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "dept",
+      "header": "واحد",
+      "type": "select",
+      "options": "dept",
+      "width": 150
+    },
+    {
+      "field": "priority",
+      "header": "اولویت",
+      "type": "select",
+      "options": "priority",
+      "width": 150
+    },
+    {
+      "field": "owner",
+      "header": "مسئول",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "due",
+      "header": "مهلت",
+      "type": "date",
+      "filter": "none"
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

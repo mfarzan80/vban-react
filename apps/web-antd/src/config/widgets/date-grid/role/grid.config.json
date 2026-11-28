@@ -1,0 +1,107 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "role",
+  "mode": "view",
+  "entity": {
+    "name": "سطح دسترسی",
+    "idField": "id",
+    "titleField": "title"
+  },
+  "page": {
+    "title": "سطح دسترسی",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "title"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "active",
+        "label": "فعال",
+        "color": "success"
+      },
+      {
+        "value": "inactive",
+        "label": "غیرفعال",
+        "color": "default"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "title",
+      "header": "عنوان",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "users",
+      "header": "تعداد کاربر",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "permissions",
+      "header": "تعداد مجوز",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

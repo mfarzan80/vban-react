@@ -1,0 +1,162 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "equipment",
+  "mode": "view",
+  "entity": {
+    "name": "تجهیز",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "تجهیز",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "name",
+        "maker"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "active",
+        "label": "فعال",
+        "color": "success"
+      },
+      {
+        "value": "repair",
+        "label": "در تعمیر",
+        "color": "warning"
+      },
+      {
+        "value": "inactive",
+        "label": "از رده خارج",
+        "color": "default"
+      }
+    ],
+    "unit": [
+      {
+        "value": "سنگ شکن",
+        "label": "سنگ شکن"
+      },
+      {
+        "value": "بالمیل",
+        "label": "بالمیل"
+      },
+      {
+        "value": "اسپری",
+        "label": "اسپری"
+      },
+      {
+        "value": "لعاب سازی",
+        "label": "لعاب سازی"
+      },
+      {
+        "value": "پرس و درایر",
+        "label": "پرس و درایر"
+      },
+      {
+        "value": "چاپ و لعاب",
+        "label": "چاپ و لعاب"
+      },
+      {
+        "value": "کوره",
+        "label": "کوره"
+      },
+      {
+        "value": "چمفر",
+        "label": "چمفر"
+      },
+      {
+        "value": "بسته بندی",
+        "label": "بسته بندی"
+      },
+      {
+        "value": "انبار محصول",
+        "label": "انبار محصول"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "name",
+      "header": "نام تجهیز",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "unit",
+      "header": "واحد",
+      "type": "select",
+      "options": "unit",
+      "width": 150
+    },
+    {
+      "field": "maker",
+      "header": "سازنده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "power",
+      "header": "توان (kW)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ نصب",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

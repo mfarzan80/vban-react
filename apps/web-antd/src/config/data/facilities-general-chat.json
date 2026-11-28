@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "facilities-general-chat-0001",
+      "code": "MG-1002",
+      "subject": "اطلاعیه ایمنی",
+      "sender": "رضا اکبری",
+      "receiver": "الهام کریمی",
+      "channel": "ایمیل",
+      "date": "2026-11-11",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0002",
+      "code": "MG-1007",
+      "subject": "درخواست تمدید قرارداد",
+      "sender": "کاوه عباسی",
+      "receiver": "امیر نوری",
+      "channel": "ایمیل",
+      "date": "2026-11-12",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0003",
+      "code": "MG-1020",
+      "subject": "اعلام کسری مواد",
+      "sender": "سعید رضایی",
+      "receiver": "پرویز اکبری",
+      "channel": "پیام داخلی",
+      "date": "2026-10-30",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0004",
+      "code": "MG-1027",
+      "subject": "ارسال پیش‌فاکتور",
+      "sender": "سارا موسوی",
+      "receiver": "کاوه کاظمی",
+      "channel": "پیام داخلی",
+      "date": "2026-10-30",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0005",
+      "code": "MG-1034",
+      "subject": "اعلام کسری مواد",
+      "sender": "مهدی احمدی",
+      "receiver": "محمد صادقی",
+      "channel": "پیامک",
+      "date": "2026-11-03",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0006",
+      "code": "MG-1036",
+      "subject": "پیگیری سفارش",
+      "sender": "محمد حسینی",
+      "receiver": "نرگس موسوی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-27",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0007",
+      "code": "MG-1043",
+      "subject": "اعلام کسری مواد",
+      "sender": "بهاره محمدی",
+      "receiver": "مهدی جعفری",
+      "channel": "ایمیل",
+      "date": "2026-10-22",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0008",
+      "code": "MG-1055",
+      "subject": "پیگیری سفارش",
+      "sender": "مهدی اکبری",
+      "receiver": "الهام رحیمی",
+      "channel": "پیامک",
+      "date": "2026-10-28",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0009",
+      "code": "MG-1059",
+      "subject": "اطلاعیه ایمنی",
+      "sender": "مینا جعفری",
+      "receiver": "مینا احمدی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-22",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0010",
+      "code": "MG-1065",
+      "subject": "هماهنگی جلسه",
+      "sender": "شیما کاظمی",
+      "receiver": "سعید زمانی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-07",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0011",
+      "code": "MG-1075",
+      "subject": "تأیید نمونه",
+      "sender": "لیلا محمدی",
+      "receiver": "حمید نوری",
+      "channel": "پیام داخلی",
+      "date": "2026-11-13",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0012",
+      "code": "MG-1079",
+      "subject": "اعلام کسری مواد",
+      "sender": "بهاره احمدی",
+      "receiver": "رضا احمدی",
+      "channel": "ایمیل",
+      "date": "2026-10-11",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0013",
+      "code": "MG-1084",
+      "subject": "پیگیری سفارش",
+      "sender": "شیما جعفری",
+      "receiver": "حمید زمانی",
+      "channel": "ایمیل",
+      "date": "2026-11-05",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0014",
+      "code": "MG-1097",
+      "subject": "تأیید نمونه",
+      "sender": "یاسر اکبری",
+      "receiver": "مینا اکبری",
+      "channel": "ایمیل",
+      "date": "2026-11-28",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0015",
+      "code": "MG-1099",
+      "subject": "پیگیری سفارش",
+      "sender": "نازنین قاسمی",
+      "receiver": "مجید محمدی",
+      "channel": "پیامک",
+      "date": "2026-11-17",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0016",
+      "code": "MG-1109",
+      "subject": "درخواست تمدید قرارداد",
+      "sender": "کاوه صادقی",
+      "receiver": "بهاره موسوی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-27",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0017",
+      "code": "MG-1112",
+      "subject": "اطلاعیه ایمنی",
+      "sender": "امیر فرهادی",
+      "receiver": "یاسر احمدی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-03",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0018",
+      "code": "MG-1124",
+      "subject": "هماهنگی جلسه",
+      "sender": "رضا موسوی",
+      "receiver": "فاطمه احمدی",
+      "channel": "چت",
+      "date": "2026-11-12",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0019",
+      "code": "MG-1127",
+      "subject": "صورت‌حساب خرید",
+      "sender": "یاسر طاهری",
+      "receiver": "محمد حسینی",
+      "channel": "ایمیل",
+      "date": "2026-11-16",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0020",
+      "code": "MG-1136",
+      "subject": "هماهنگی جلسه",
+      "sender": "جواد حسینی",
+      "receiver": "نازنین کریمی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-11",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0021",
+      "code": "MG-1143",
+      "subject": "درخواست تمدید قرارداد",
+      "sender": "محمد جعفری",
+      "receiver": "مریم فرهادی",
+      "channel": "ایمیل",
+      "date": "2026-11-28",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0022",
+      "code": "MG-1148",
+      "subject": "پیگیری سفارش",
+      "sender": "سعید قاسمی",
+      "receiver": "امیر حسینی",
+      "channel": "ایمیل",
+      "date": "2026-11-26",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0023",
+      "code": "MG-1158",
+      "subject": "پیگیری سفارش",
+      "sender": "محمد قاسمی",
+      "receiver": "یاسر صادقی",
+      "channel": "پیامک",
+      "date": "2026-11-14",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0024",
+      "code": "MG-1167",
+      "subject": "برنامه تعمیرات",
+      "sender": "لیلا قاسمی",
+      "receiver": "بهاره طاهری",
+      "channel": "پیام داخلی",
+      "date": "2026-10-30",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0025",
+      "code": "MG-1168",
+      "subject": "صورت‌حساب خرید",
+      "sender": "بهاره کاظمی",
+      "receiver": "فاطمه حسینی",
+      "channel": "پیام داخلی",
+      "date": "2026-10-18",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0026",
+      "code": "MG-1181",
+      "subject": "برنامه تعمیرات",
+      "sender": "پرویز طاهری",
+      "receiver": "لیلا محمدی",
+      "channel": "چت",
+      "date": "2026-11-27",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0027",
+      "code": "MG-1182",
+      "subject": "تأیید نمونه",
+      "sender": "علی صادقی",
+      "receiver": "جواد اکبری",
+      "channel": "پیامک",
+      "date": "2026-11-20",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0028",
+      "code": "MG-1191",
+      "subject": "تأیید نمونه",
+      "sender": "مجید نوری",
+      "receiver": "مینا عباسی",
+      "channel": "ایمیل",
+      "date": "2026-11-17",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0029",
+      "code": "MG-1198",
+      "subject": "گزارش عملکرد ماهانه",
+      "sender": "مینا احمدی",
+      "receiver": "یاسر یزدانی",
+      "channel": "پیامک",
+      "date": "2026-11-03",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0030",
+      "code": "MG-1208",
+      "subject": "اعلام کسری مواد",
+      "sender": "علی کریمی",
+      "receiver": "مهدی یزدانی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-21",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0031",
+      "code": "MG-1211",
+      "subject": "ارسال پیش‌فاکتور",
+      "sender": "مینا جعفری",
+      "receiver": "علی سلطانی",
+      "channel": "چت",
+      "date": "2026-11-26",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0032",
+      "code": "MG-1219",
+      "subject": "اطلاعیه ایمنی",
+      "sender": "سارا موسوی",
+      "receiver": "لیلا سلطانی",
+      "channel": "چت",
+      "date": "2026-11-18",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0033",
+      "code": "MG-1228",
+      "subject": "پیگیری سفارش",
+      "sender": "شیما یزدانی",
+      "receiver": "امیر فرهادی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-15",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0034",
+      "code": "MG-1234",
+      "subject": "ارسال پیش‌فاکتور",
+      "sender": "لیلا زمانی",
+      "receiver": "حسین کاظمی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-05",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0035",
+      "code": "MG-1242",
+      "subject": "ارسال پیش‌فاکتور",
+      "sender": "بهاره جعفری",
+      "receiver": "پرویز رحیمی",
+      "channel": "پیامک",
+      "date": "2026-10-12",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0036",
+      "code": "MG-1248",
+      "subject": "هماهنگی جلسه",
+      "sender": "علی رضایی",
+      "receiver": "نرگس نوری",
+      "channel": "پیامک",
+      "date": "2026-10-29",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0037",
+      "code": "MG-1255",
+      "subject": "ارسال پیش‌فاکتور",
+      "sender": "محمد زمانی",
+      "receiver": "سارا قاسمی",
+      "channel": "چت",
+      "date": "2026-11-27",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0038",
+      "code": "MG-1261",
+      "subject": "ارسال پیش‌فاکتور",
+      "sender": "رضا سلطانی",
+      "receiver": "علی رضایی",
+      "channel": "چت",
+      "date": "2026-11-19",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0039",
+      "code": "MG-1269",
+      "subject": "هماهنگی جلسه",
+      "sender": "نازنین نوری",
+      "receiver": "الهام طاهری",
+      "channel": "پیام داخلی",
+      "date": "2026-11-10",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0040",
+      "code": "MG-1275",
+      "subject": "تأیید نمونه",
+      "sender": "علی محمدی",
+      "receiver": "مینا سلطانی",
+      "channel": "پیام داخلی",
+      "date": "2026-10-18",
+      "status": "unread"
+    },
+    {
+      "id": "facilities-general-chat-0041",
+      "code": "MG-1281",
+      "subject": "پیگیری سفارش",
+      "sender": "محمد شریفی",
+      "receiver": "زهرا کاظمی",
+      "channel": "ایمیل",
+      "date": "2026-10-31",
+      "status": "read"
+    },
+    {
+      "id": "facilities-general-chat-0042",
+      "code": "MG-1289",
+      "subject": "پیگیری سفارش",
+      "sender": "مریم عباسی",
+      "receiver": "مجید احمدی",
+      "channel": "ایمیل",
+      "date": "2026-11-02",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0043",
+      "code": "MG-1299",
+      "subject": "برنامه تعمیرات",
+      "sender": "مجید کریمی",
+      "receiver": "زهرا شریفی",
+      "channel": "پیامک",
+      "date": "2026-11-10",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0044",
+      "code": "MG-1301",
+      "subject": "اطلاعیه ایمنی",
+      "sender": "فاطمه حسینی",
+      "receiver": "سعید فرهادی",
+      "channel": "پیام داخلی",
+      "date": "2026-11-15",
+      "status": "archived"
+    },
+    {
+      "id": "facilities-general-chat-0045",
+      "code": "MG-1314",
+      "subject": "گزارش عملکرد ماهانه",
+      "sender": "حسین نوری",
+      "receiver": "یاسر یزدانی",
+      "channel": "چت",
+      "date": "2026-11-21",
+      "status": "unread"
+    }
+  ]
+}

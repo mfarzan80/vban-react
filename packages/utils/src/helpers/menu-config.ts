@@ -3,10 +3,13 @@ import type { JsonPageConfig, RouteMeta, RouteRecordStringComponent } from '@vbe
 import { parseJsonPage } from './json-page-config';
 import { joinPath } from './normalize-routes';
 
-type MenuType = 'button' | 'catalog' | 'embedded' | 'link' | 'menu';
+type MenuType = 'action' | 'button' | 'catalog' | 'embedded' | 'link' | 'menu';
+type MenuAction = 'logout';
 type MenuId = number | string;
 
 interface MenuEntry {
+  /** Only for type "action": what clicking the item does. */
+  action?: MenuAction;
   authCode?: string;
   children?: MenuEntry[];
   component?: string;
@@ -21,7 +24,8 @@ interface MenuEntry {
   type: MenuType;
 }
 
-const menuTypes = new Set(['button', 'catalog', 'embedded', 'link', 'menu']);
+const menuTypes = new Set(['action', 'button', 'catalog', 'embedded', 'link', 'menu']);
+const menuActions: Record<MenuAction, string> = { logout: 'ActionLogout' };
 const stringMeta = ['activeIcon', 'activePath', 'badgeVariants', 'icon'];
 const labelMeta = ['badge', 'newTabTitle'];
 const booleanMeta = [
@@ -42,9 +46,10 @@ function isText(value: unknown): value is string {
   return typeof value === 'string' && value.trim() === value && value.length > 0;
 }
 
+/** Persian text; Latin letters/digits are allowed alongside Persian (e.g. «گزارش MWT»). */
 function isPersianLabel(value: unknown): value is string {
-  return isText(value) && /[\p{Script=Arabic}۰-۹]/u.test(value) &&
-    /^[\p{Script_Extensions=Arabic}\p{Punctuation}\p{Separator}\p{Symbol}\u200c\u200d]+$/u.test(value);
+  return isText(value) && /\p{Script=Arabic}/u.test(value) &&
+    /^[\p{Script_Extensions=Arabic}\p{Script=Latin}\p{Nd}\p{Punctuation}\p{Separator}\p{Symbol}\u200c\u200d]+$/u.test(value);
 }
 
 function isWebUrl(value: unknown): boolean {
@@ -96,10 +101,14 @@ function parseMenuConfig(raw: string, hasView: (name: string) => boolean): MenuE
       if (typeof type !== 'string' || !menuTypes.has(type)) fail('type');
       const status = node.status ?? 1;
       if (status !== 0 && status !== 1) fail('status');
-      const { authCode, component, page, path, redirect } = node;
+      const { action, authCode, component, page, path, redirect } = node;
       if (authCode !== undefined && !isText(authCode)) fail('authCode');
       if (component !== undefined && (type !== 'menu' || !isText(component) || !hasView(component))) fail('component');
       if (page !== undefined && (type !== 'menu' || component !== undefined || redirect !== undefined)) fail('page');
+
+      if ((type === 'action') !== (action !== undefined)) fail('action');
+      if (type === 'action' && (typeof action !== 'string' || !Object.hasOwn(menuActions, action) ||
+        component !== undefined || page !== undefined || redirect !== undefined || node.children !== undefined)) fail('action');
 
       if (type === 'button') {
         if (!authCode || path !== undefined || redirect !== undefined || node.children !== undefined) fail('button');
@@ -154,6 +163,7 @@ function parseMenuConfig(raw: string, hasView: (name: string) => boolean): MenuE
         status: status as MenuEntry['status'],
         type: type as MenuType,
       };
+      if (type === 'action') entry.action = action as MenuAction;
       if (isText(authCode)) entry.authCode = authCode;
       if (isText(component)) entry.component = component;
       if (page !== undefined) entry.page = parseJsonPage(page, `"${name}".page`);
@@ -193,11 +203,16 @@ function toMenuRoutes(entries: MenuEntry[], roles?: string[]): RouteRecordString
     }
     let component: string | undefined;
     if (!redirect) {
-      if (type === 'embedded' || meta.iframeSrc) component = 'IFrameView';
+      if (type === 'action') component = menuActions[entry.action!];
+      else if (type === 'embedded' || meta.iframeSrc) component = 'IFrameView';
       else if (type === 'menu' && !meta.link) component = entry.component ?? 'JsonPage';
       else if (type !== 'catalog') component = entry.component ?? 'EmptyMenuPage';
     }
-    const visibleMeta = roles ? { ...meta, menuVisibleWithForbidden: undefined } : meta;
+    const visibleMeta = {
+      ...meta,
+      ...(roles && { menuVisibleWithForbidden: undefined }),
+      ...(type === 'action' && { hideInBreadcrumb: true, hideInTab: true }),
+    };
     return [{
       children: toMenuRoutes(children ?? [], roles),
       component,
@@ -228,4 +243,4 @@ function getMenuIds(entries: MenuEntry[]): MenuId[] {
 }
 
 export { getMenuCodes, getMenuIds, getMenuViewCandidates, parseMenuConfig, toMenuRoutes };
-export type { MenuEntry, MenuId };
+export type { MenuAction, MenuEntry, MenuId };

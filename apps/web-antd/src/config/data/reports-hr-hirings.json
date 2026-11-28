@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "reports-hr-hirings-0001",
+      "code": "RC-1002",
+      "candidate": "لیلا اکبری",
+      "position": "حسابدار",
+      "dept": "بازرگانی",
+      "source": "دانشگاه",
+      "date": "2026-10-31",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0002",
+      "code": "RC-1013",
+      "candidate": "الهام یزدانی",
+      "position": "تکنسین مکانیک",
+      "dept": "تولید",
+      "source": "معرفی همکار",
+      "date": "2026-08-15",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0003",
+      "code": "RC-1020",
+      "candidate": "شیما نوری",
+      "position": "کارشناس کیفیت",
+      "dept": "کنترل کیفیت",
+      "source": "معرفی همکار",
+      "date": "2026-09-18",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0004",
+      "code": "RC-1024",
+      "candidate": "نرگس اکبری",
+      "position": "نگهبان",
+      "dept": "بازرگانی",
+      "source": "آگهی",
+      "date": "2026-10-22",
+      "status": "interviewed"
+    },
+    {
+      "id": "reports-hr-hirings-0005",
+      "code": "RC-1033",
+      "candidate": "مینا زمانی",
+      "position": "تکنسین برق",
+      "dept": "کنترل کیفیت",
+      "source": "سایت کاریابی",
+      "date": "2026-11-09",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0006",
+      "code": "RC-1038",
+      "candidate": "حسین احمدی",
+      "position": "کارشناس کیفیت",
+      "dept": "آزمایشگاه",
+      "source": "سایت کاریابی",
+      "date": "2026-08-21",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0007",
+      "code": "RC-1047",
+      "candidate": "الهام موسوی",
+      "position": "اپراتور تولید",
+      "dept": "اداری",
+      "source": "دانشگاه",
+      "date": "2026-10-15",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0008",
+      "code": "RC-1055",
+      "candidate": "حمید شریفی",
+      "position": "کارشناس آزمایشگاه",
+      "dept": "آزمایشگاه",
+      "source": "آگهی",
+      "date": "2026-09-09",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0009",
+      "code": "RC-1058",
+      "candidate": "مینا یزدانی",
+      "position": "اپراتور تولید",
+      "dept": "کنترل کیفیت",
+      "source": "معرفی همکار",
+      "date": "2026-11-06",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0010",
+      "code": "RC-1067",
+      "candidate": "الهام زمانی",
+      "position": "راننده لیفتراک",
+      "dept": "فنی",
+      "source": "دانشگاه",
+      "date": "2026-11-04",
+      "status": "interviewed"
+    },
+    {
+      "id": "reports-hr-hirings-0011",
+      "code": "RC-1074",
+      "candidate": "امیر قاسمی",
+      "position": "تکنسین برق",
+      "dept": "تولید",
+      "source": "معرفی همکار",
+      "date": "2026-11-21",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-hirings-0012",
+      "code": "RC-1081",
+      "candidate": "مریم طاهری",
+      "position": "راننده لیفتراک",
+      "dept": "انبار",
+      "source": "دانشگاه",
+      "date": "2026-09-14",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0013",
+      "code": "RC-1089",
+      "candidate": "محمد زمانی",
+      "position": "حسابدار",
+      "dept": "اداری",
+      "source": "آگهی",
+      "date": "2026-10-13",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0014",
+      "code": "RC-1094",
+      "candidate": "شیما طاهری",
+      "position": "انباردار",
+      "dept": "آزمایشگاه",
+      "source": "آگهی",
+      "date": "2026-11-27",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0015",
+      "code": "RC-1098",
+      "candidate": "الهام شریفی",
+      "position": "تکنسین مکانیک",
+      "dept": "نگهبانی",
+      "source": "معرفی همکار",
+      "date": "2026-11-16",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0016",
+      "code": "RC-1108",
+      "candidate": "علی قاسمی",
+      "position": "مسئول خرید",
+      "dept": "نگهبانی",
+      "source": "آگهی",
+      "date": "2026-10-23",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0017",
+      "code": "RC-1117",
+      "candidate": "محمد شریفی",
+      "position": "مسئول خرید",
+      "dept": "فنی",
+      "source": "دانشگاه",
+      "date": "2026-10-08",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0018",
+      "code": "RC-1120",
+      "candidate": "نازنین زمانی",
+      "position": "کارشناس کیفیت",
+      "dept": "اداری",
+      "source": "آگهی",
+      "date": "2026-08-28",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0019",
+      "code": "RC-1130",
+      "candidate": "نرگس رضایی",
+      "position": "راننده لیفتراک",
+      "dept": "فنی",
+      "source": "معرفی همکار",
+      "date": "2026-08-02",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0020",
+      "code": "RC-1133",
+      "candidate": "رضا محمدی",
+      "position": "سرشیفت",
+      "dept": "فنی",
+      "source": "سایت کاریابی",
+      "date": "2026-11-07",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0021",
+      "code": "RC-1141",
+      "candidate": "حمید یزدانی",
+      "position": "حسابدار",
+      "dept": "تولید",
+      "source": "معرفی همکار",
+      "date": "2026-10-28",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0022",
+      "code": "RC-1148",
+      "candidate": "سعید نوری",
+      "position": "تکنسین برق",
+      "dept": "آزمایشگاه",
+      "source": "سایت کاریابی",
+      "date": "2026-09-07",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0023",
+      "code": "RC-1157",
+      "candidate": "مینا صادقی",
+      "position": "تکنسین برق",
+      "dept": "آزمایشگاه",
+      "source": "معرفی همکار",
+      "date": "2026-11-16",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-hirings-0024",
+      "code": "RC-1166",
+      "candidate": "حسین محمدی",
+      "position": "مسئول خرید",
+      "dept": "بازرگانی",
+      "source": "معرفی همکار",
+      "date": "2026-07-11",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0025",
+      "code": "RC-1169",
+      "candidate": "حمید کاظمی",
+      "position": "تکنسین مکانیک",
+      "dept": "انبار",
+      "source": "دانشگاه",
+      "date": "2026-09-11",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0026",
+      "code": "RC-1177",
+      "candidate": "مینا احمدی",
+      "position": "کارشناس فروش",
+      "dept": "نگهبانی",
+      "source": "سایت کاریابی",
+      "date": "2026-09-28",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-hirings-0027",
+      "code": "RC-1184",
+      "candidate": "رضا حسینی",
+      "position": "اپراتور تولید",
+      "dept": "فنی",
+      "source": "سایت کاریابی",
+      "date": "2026-09-13",
+      "status": "interviewed"
+    },
+    {
+      "id": "reports-hr-hirings-0028",
+      "code": "RC-1195",
+      "candidate": "نازنین رضایی",
+      "position": "کارشناس فروش",
+      "dept": "فروش",
+      "source": "معرفی همکار",
+      "date": "2026-10-04",
+      "status": "interviewed"
+    },
+    {
+      "id": "reports-hr-hirings-0029",
+      "code": "RC-1196",
+      "candidate": "مینا عباسی",
+      "position": "مسئول خرید",
+      "dept": "بازرگانی",
+      "source": "دانشگاه",
+      "date": "2026-10-25",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0030",
+      "code": "RC-1207",
+      "candidate": "علی فرهادی",
+      "position": "حسابدار",
+      "dept": "فروش",
+      "source": "دانشگاه",
+      "date": "2026-10-04",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0031",
+      "code": "RC-1215",
+      "candidate": "علی شریفی",
+      "position": "کارشناس فروش",
+      "dept": "اداری",
+      "source": "سایت کاریابی",
+      "date": "2026-09-09",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0032",
+      "code": "RC-1222",
+      "candidate": "جواد اکبری",
+      "position": "نگهبان",
+      "dept": "کنترل کیفیت",
+      "source": "معرفی همکار",
+      "date": "2026-10-23",
+      "status": "interviewed"
+    },
+    {
+      "id": "reports-hr-hirings-0033",
+      "code": "RC-1230",
+      "candidate": "فاطمه احمدی",
+      "position": "راننده لیفتراک",
+      "dept": "مالی",
+      "source": "آگهی",
+      "date": "2026-07-28",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0034",
+      "code": "RC-1237",
+      "candidate": "مجید قاسمی",
+      "position": "مسئول خرید",
+      "dept": "مالی",
+      "source": "دانشگاه",
+      "date": "2026-09-22",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0035",
+      "code": "RC-1239",
+      "candidate": "یاسر رحیمی",
+      "position": "اپراتور تولید",
+      "dept": "فروش",
+      "source": "آگهی",
+      "date": "2026-09-17",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0036",
+      "code": "RC-1249",
+      "candidate": "نرگس قاسمی",
+      "position": "نگهبان",
+      "dept": "نگهبانی",
+      "source": "آگهی",
+      "date": "2026-08-01",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0037",
+      "code": "RC-1256",
+      "candidate": "رضا اکبری",
+      "position": "کارشناس کیفیت",
+      "dept": "تولید",
+      "source": "معرفی همکار",
+      "date": "2026-11-24",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0038",
+      "code": "RC-1259",
+      "candidate": "زهرا نوری",
+      "position": "حسابدار",
+      "dept": "فنی",
+      "source": "آگهی",
+      "date": "2026-08-07",
+      "status": "invited"
+    },
+    {
+      "id": "reports-hr-hirings-0039",
+      "code": "RC-1270",
+      "candidate": "پرویز طاهری",
+      "position": "تکنسین مکانیک",
+      "dept": "فنی",
+      "source": "سایت کاریابی",
+      "date": "2026-11-22",
+      "status": "interviewed"
+    },
+    {
+      "id": "reports-hr-hirings-0040",
+      "code": "RC-1274",
+      "candidate": "سارا احمدی",
+      "position": "مسئول خرید",
+      "dept": "فروش",
+      "source": "معرفی همکار",
+      "date": "2026-08-03",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0041",
+      "code": "RC-1286",
+      "candidate": "مهدی اکبری",
+      "position": "حسابدار",
+      "dept": "کنترل کیفیت",
+      "source": "دانشگاه",
+      "date": "2026-07-27",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-hirings-0042",
+      "code": "RC-1290",
+      "candidate": "لیلا قاسمی",
+      "position": "سرشیفت",
+      "dept": "اداری",
+      "source": "آگهی",
+      "date": "2026-09-17",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0043",
+      "code": "RC-1295",
+      "candidate": "رضا سلطانی",
+      "position": "اپراتور تولید",
+      "dept": "نگهبانی",
+      "source": "سایت کاریابی",
+      "date": "2026-11-21",
+      "status": "hired"
+    },
+    {
+      "id": "reports-hr-hirings-0044",
+      "code": "RC-1303",
+      "candidate": "کاوه نوری",
+      "position": "راننده لیفتراک",
+      "dept": "فروش",
+      "source": "سایت کاریابی",
+      "date": "2026-09-19",
+      "status": "rejected"
+    },
+    {
+      "id": "reports-hr-hirings-0045",
+      "code": "RC-1314",
+      "candidate": "محمد موسوی",
+      "position": "مسئول خرید",
+      "dept": "مالی",
+      "source": "معرفی همکار",
+      "date": "2026-11-02",
+      "status": "interviewed"
+    }
+  ]
+}

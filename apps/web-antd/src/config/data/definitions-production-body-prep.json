@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-body-prep-0001",
+      "code": "DF-1001",
+      "title": "بدنه دیواری",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "فاطمه کاظمی",
+      "date": "2026-01-02",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-body-prep-0002",
+      "code": "DF-1010",
+      "title": "بدنه کف",
+      "description": "—",
+      "active": true,
+      "creator": "بهاره نوری",
+      "date": "2025-11-13",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-body-prep-0003",
+      "code": "DF-1015",
+      "title": "بدنه پرسلان",
+      "description": "استفاده در فرم‌ها",
+      "active": false,
+      "creator": "لیلا رحیمی",
+      "date": "2026-01-29",
+      "status": "inactive"
+    }
+  ]
+}

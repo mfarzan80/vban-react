@@ -1,0 +1,2458 @@
+{
+  "$schema": "./schemas/grid-data.schema.json",
+  "rows": [
+    {
+      "id": "p-0001",
+      "name": "اسپیکر بلوتوثی انکر طوسی",
+      "sku": "DIG-1037",
+      "category": "دیجیتال",
+      "brand": "انکر",
+      "price": 1970000,
+      "salePrice": 1410000,
+      "stock": 55,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-10-28",
+      "featured": false,
+      "description": "اسپیکر بلوتوثی انکر طوسی، محصول دیجیتال با کیفیت بالا از برند انکر.",
+      "variants": [
+        {
+          "id": "p-1-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "DIG-1037-1",
+          "stock": 1,
+          "price": 1880000
+        }
+      ]
+    },
+    {
+      "id": "p-0002",
+      "name": "ضدآفتاب آردن سبز زیتونی",
+      "sku": "BEA-5678",
+      "category": "زیبایی و سلامت",
+      "brand": "آردن",
+      "price": 5030000,
+      "salePrice": 3920000,
+      "stock": 165,
+      "status": "draft",
+      "rating": 4.5,
+      "tags": [
+        "ارسال رایگان",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-10-21",
+      "featured": false,
+      "description": "ضدآفتاب آردن سبز زیتونی، محصول زیبایی و سلامت با کیفیت بالا از برند آردن.",
+      "variants": [
+        {
+          "id": "p-2-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "BEA-5678-1",
+          "stock": 9,
+          "price": 4830000
+        },
+        {
+          "id": "p-2-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "BEA-5678-2",
+          "stock": 56,
+          "price": 5300000
+        },
+        {
+          "id": "p-2-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "BEA-5678-3",
+          "stock": 6,
+          "price": 5070000
+        },
+        {
+          "id": "p-2-v4",
+          "color": "طوسی",
+          "size": "XL",
+          "sku": "BEA-5678-4",
+          "stock": 28,
+          "price": 4780000
+        }
+      ]
+    },
+    {
+      "id": "p-0003",
+      "name": "پیراهن کتان ال‌سی‌من سری پرو",
+      "sku": "APP-8177",
+      "category": "پوشاک",
+      "brand": "ال‌سی‌من",
+      "price": 1710000,
+      "salePrice": null,
+      "stock": 7,
+      "status": "draft",
+      "rating": 2.5,
+      "tags": [
+        "پرفروش",
+        "ارسال رایگان"
+      ],
+      "createdAt": "2026-09-22",
+      "featured": false,
+      "description": "پیراهن کتان ال‌سی‌من سری پرو، محصول پوشاک با کیفیت بالا از برند ال‌سی‌من.",
+      "variants": [
+        {
+          "id": "p-3-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "APP-8177-1",
+          "stock": 42,
+          "price": 1640000
+        }
+      ]
+    },
+    {
+      "id": "p-0004",
+      "name": "ضدآفتاب آردن سبز زیتونی",
+      "sku": "BEA-1473",
+      "category": "زیبایی و سلامت",
+      "brand": "آردن",
+      "price": 6380000,
+      "salePrice": null,
+      "stock": 54,
+      "status": "published",
+      "rating": 2.5,
+      "tags": [
+        "جدید",
+        "محدود"
+      ],
+      "createdAt": "2026-06-21",
+      "featured": false,
+      "description": "ضدآفتاب آردن سبز زیتونی، محصول زیبایی و سلامت با کیفیت بالا از برند آردن.",
+      "variants": [
+        {
+          "id": "p-4-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "BEA-1473-1",
+          "stock": 8,
+          "price": 6920000
+        },
+        {
+          "id": "p-4-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "BEA-1473-2",
+          "stock": 49,
+          "price": 6190000
+        },
+        {
+          "id": "p-4-v3",
+          "color": "سفید",
+          "size": "L",
+          "sku": "BEA-1473-3",
+          "stock": 37,
+          "price": 6700000
+        },
+        {
+          "id": "p-4-v4",
+          "color": "مشکی",
+          "size": "XL",
+          "sku": "BEA-1473-4",
+          "stock": 13,
+          "price": 6270000
+        }
+      ]
+    },
+    {
+      "id": "p-0005",
+      "name": "صندل ونس سفید",
+      "sku": "SHO-5413",
+      "category": "کفش",
+      "brand": "ونس",
+      "price": 3110000,
+      "salePrice": null,
+      "stock": 63,
+      "status": "archived",
+      "rating": 4.5,
+      "tags": [],
+      "createdAt": "2026-05-13",
+      "featured": true,
+      "description": "صندل ونس سفید، محصول کفش با کیفیت بالا از برند ونس.",
+      "variants": [
+        {
+          "id": "p-5-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "SHO-5413-1",
+          "stock": 9,
+          "price": 3020000
+        },
+        {
+          "id": "p-5-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "SHO-5413-2",
+          "stock": 50,
+          "price": 3050000
+        },
+        {
+          "id": "p-5-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "SHO-5413-3",
+          "stock": 18,
+          "price": 3270000
+        },
+        {
+          "id": "p-5-v4",
+          "color": "سرمه‌ای",
+          "size": "XL",
+          "sku": "SHO-5413-4",
+          "stock": 38,
+          "price": 3410000
+        }
+      ]
+    },
+    {
+      "id": "p-0006",
+      "name": "عینک آفتابی کاسیو لایت",
+      "sku": "ACC-6589",
+      "category": "لوازم جانبی",
+      "brand": "کاسیو",
+      "price": 550000,
+      "salePrice": null,
+      "stock": 102,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [],
+      "createdAt": "2026-06-29",
+      "featured": false,
+      "description": "عینک آفتابی کاسیو لایت، محصول لوازم جانبی با کیفیت بالا از برند کاسیو.",
+      "variants": [
+        {
+          "id": "p-6-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "ACC-6589-1",
+          "stock": 7,
+          "price": 600000
+        },
+        {
+          "id": "p-6-v2",
+          "color": "مشکی",
+          "size": "M",
+          "sku": "ACC-6589-2",
+          "stock": 42,
+          "price": 540000
+        },
+        {
+          "id": "p-6-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "ACC-6589-3",
+          "stock": 17,
+          "price": 530000
+        }
+      ]
+    },
+    {
+      "id": "p-0007",
+      "name": "هدفون بی‌سیم سامسونگ سری پرو",
+      "sku": "DIG-4918",
+      "category": "دیجیتال",
+      "brand": "سامسونگ",
+      "price": 560000,
+      "salePrice": null,
+      "stock": 0,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "پرفروش",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-11-06",
+      "featured": true,
+      "description": "هدفون بی‌سیم سامسونگ سری پرو، محصول دیجیتال با کیفیت بالا از برند سامسونگ.",
+      "variants": [
+        {
+          "id": "p-7-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "DIG-4918-1",
+          "stock": 0,
+          "price": 600000
+        },
+        {
+          "id": "p-7-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "DIG-4918-2",
+          "stock": 36,
+          "price": 560000
+        },
+        {
+          "id": "p-7-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "DIG-4918-3",
+          "stock": 42,
+          "price": 570000
+        }
+      ]
+    },
+    {
+      "id": "p-0008",
+      "name": "شامپو سینره مدل ۲۰۲۶",
+      "sku": "BEA-5593",
+      "category": "زیبایی و سلامت",
+      "brand": "سینره",
+      "price": 170000,
+      "salePrice": null,
+      "stock": 15,
+      "status": "draft",
+      "rating": 4,
+      "tags": [
+        "پرفروش",
+        "ارسال رایگان",
+        "محدود"
+      ],
+      "createdAt": "2026-10-02",
+      "featured": false,
+      "description": "شامپو سینره مدل ۲۰۲۶، محصول زیبایی و سلامت با کیفیت بالا از برند سینره.",
+      "variants": [
+        {
+          "id": "p-8-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "BEA-5593-1",
+          "stock": 0,
+          "price": 170000
+        },
+        {
+          "id": "p-8-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "BEA-5593-2",
+          "stock": 22,
+          "price": 170000
+        },
+        {
+          "id": "p-8-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "BEA-5593-3",
+          "stock": 26,
+          "price": 180000
+        }
+      ]
+    },
+    {
+      "id": "p-0009",
+      "name": "تی‌شرت نخی زارا مشکی",
+      "sku": "APP-9448",
+      "category": "پوشاک",
+      "brand": "زارا",
+      "price": 3980000,
+      "salePrice": 2960000,
+      "stock": 8,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "پرفروش",
+        "تخفیف‌دار",
+        "اورجینال"
+      ],
+      "createdAt": "2026-10-14",
+      "featured": true,
+      "description": "تی‌شرت نخی زارا مشکی، محصول پوشاک با کیفیت بالا از برند زارا.",
+      "variants": [
+        {
+          "id": "p-9-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "APP-9448-1",
+          "stock": 58,
+          "price": 4020000
+        },
+        {
+          "id": "p-9-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "APP-9448-2",
+          "stock": 59,
+          "price": 4120000
+        },
+        {
+          "id": "p-9-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "APP-9448-3",
+          "stock": 27,
+          "price": 4110000
+        }
+      ]
+    },
+    {
+      "id": "p-0010",
+      "name": "عطر آردن سری پرو",
+      "sku": "BEA-6636",
+      "category": "زیبایی و سلامت",
+      "brand": "آردن",
+      "price": 3240000,
+      "salePrice": null,
+      "stock": 3,
+      "status": "published",
+      "rating": 2.5,
+      "tags": [
+        "تخفیف‌دار",
+        "محدود"
+      ],
+      "createdAt": "2026-09-22",
+      "featured": false,
+      "description": "عطر آردن سری پرو، محصول زیبایی و سلامت با کیفیت بالا از برند آردن.",
+      "variants": [
+        {
+          "id": "p-10-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "BEA-6636-1",
+          "stock": 36,
+          "price": 3080000
+        },
+        {
+          "id": "p-10-v2",
+          "color": "سفید",
+          "size": "M",
+          "sku": "BEA-6636-2",
+          "stock": 45,
+          "price": 3100000
+        },
+        {
+          "id": "p-10-v3",
+          "color": "سفید",
+          "size": "L",
+          "sku": "BEA-6636-3",
+          "stock": 21,
+          "price": 3230000
+        },
+        {
+          "id": "p-10-v4",
+          "color": "سفید",
+          "size": "XL",
+          "sku": "BEA-6636-4",
+          "stock": 1,
+          "price": 3230000
+        }
+      ]
+    },
+    {
+      "id": "p-0011",
+      "name": "عینک آفتابی کاسیو مشکی",
+      "sku": "ACC-9707",
+      "category": "لوازم جانبی",
+      "brand": "کاسیو",
+      "price": 910000,
+      "salePrice": 800000,
+      "stock": 114,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [
+        "ارسال رایگان",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-07-29",
+      "featured": false,
+      "description": "عینک آفتابی کاسیو مشکی، محصول لوازم جانبی با کیفیت بالا از برند کاسیو.",
+      "variants": [
+        {
+          "id": "p-11-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "ACC-9707-1",
+          "stock": 1,
+          "price": 900000
+        },
+        {
+          "id": "p-11-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "ACC-9707-2",
+          "stock": 12,
+          "price": 890000
+        }
+      ]
+    },
+    {
+      "id": "p-0012",
+      "name": "کاپشن ال‌سی‌من مدل ۲۰۲۶",
+      "sku": "APP-5883",
+      "category": "پوشاک",
+      "brand": "ال‌سی‌من",
+      "price": 1050000,
+      "salePrice": null,
+      "stock": 5,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-08-27",
+      "featured": false,
+      "description": "کاپشن ال‌سی‌من مدل ۲۰۲۶، محصول پوشاک با کیفیت بالا از برند ال‌سی‌من.",
+      "variants": [
+        {
+          "id": "p-12-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "APP-5883-1",
+          "stock": 37,
+          "price": 1070000
+        },
+        {
+          "id": "p-12-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "APP-5883-2",
+          "stock": 23,
+          "price": 1070000
+        },
+        {
+          "id": "p-12-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "APP-5883-3",
+          "stock": 9,
+          "price": 1110000
+        },
+        {
+          "id": "p-12-v4",
+          "color": "کرم",
+          "size": "XL",
+          "sku": "APP-5883-4",
+          "stock": 55,
+          "price": 1120000
+        }
+      ]
+    },
+    {
+      "id": "p-0013",
+      "name": "ساعت مچی چرم مشهد مشکی",
+      "sku": "ACC-6670",
+      "category": "لوازم جانبی",
+      "brand": "چرم مشهد",
+      "price": 590000,
+      "salePrice": null,
+      "stock": 1,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "ارسال رایگان",
+        "محدود",
+        "اورجینال"
+      ],
+      "createdAt": "2026-06-17",
+      "featured": false,
+      "description": "ساعت مچی چرم مشهد مشکی، محصول لوازم جانبی با کیفیت بالا از برند چرم مشهد.",
+      "variants": [
+        {
+          "id": "p-13-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "ACC-6670-1",
+          "stock": 9,
+          "price": 630000
+        },
+        {
+          "id": "p-13-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "ACC-6670-2",
+          "stock": 32,
+          "price": 610000
+        },
+        {
+          "id": "p-13-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "ACC-6670-3",
+          "stock": 10,
+          "price": 590000
+        }
+      ]
+    },
+    {
+      "id": "p-0014",
+      "name": "ست چاقو فلر سبز زیتونی",
+      "sku": "HOM-3701",
+      "category": "خانه و آشپزخانه",
+      "brand": "فلر",
+      "price": 1680000,
+      "salePrice": null,
+      "stock": 92,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "ارسال رایگان",
+        "اورجینال"
+      ],
+      "createdAt": "2026-07-22",
+      "featured": true,
+      "description": "ست چاقو فلر سبز زیتونی، محصول خانه و آشپزخانه با کیفیت بالا از برند فلر.",
+      "variants": [
+        {
+          "id": "p-14-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "HOM-3701-1",
+          "stock": 47,
+          "price": 1620000
+        },
+        {
+          "id": "p-14-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "HOM-3701-2",
+          "stock": 48,
+          "price": 1730000
+        },
+        {
+          "id": "p-14-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "HOM-3701-3",
+          "stock": 51,
+          "price": 1700000
+        },
+        {
+          "id": "p-14-v4",
+          "color": "سرمه‌ای",
+          "size": "XL",
+          "sku": "HOM-3701-4",
+          "stock": 40,
+          "price": 1780000
+        }
+      ]
+    },
+    {
+      "id": "p-0015",
+      "name": "کوسن پارس‌خزر سری پرو",
+      "sku": "HOM-7619",
+      "category": "خانه و آشپزخانه",
+      "brand": "پارس‌خزر",
+      "price": 1840000,
+      "salePrice": 1480000,
+      "stock": 86,
+      "status": "published",
+      "rating": 2.5,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-10-16",
+      "featured": false,
+      "description": "کوسن پارس‌خزر سری پرو، محصول خانه و آشپزخانه با کیفیت بالا از برند پارس‌خزر.",
+      "variants": [
+        {
+          "id": "p-15-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "HOM-7619-1",
+          "stock": 0,
+          "price": 1970000
+        },
+        {
+          "id": "p-15-v2",
+          "color": "سفید",
+          "size": "M",
+          "sku": "HOM-7619-2",
+          "stock": 59,
+          "price": 2010000
+        },
+        {
+          "id": "p-15-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "HOM-7619-3",
+          "stock": 9,
+          "price": 1840000
+        },
+        {
+          "id": "p-15-v4",
+          "color": "کرم",
+          "size": "XL",
+          "sku": "HOM-7619-4",
+          "stock": 19,
+          "price": 1900000
+        }
+      ]
+    },
+    {
+      "id": "p-0016",
+      "name": "تی‌شرت نخی جین‌وست مشکی",
+      "sku": "APP-8190",
+      "category": "پوشاک",
+      "brand": "جین‌وست",
+      "price": 4580000,
+      "salePrice": 3210000,
+      "stock": 112,
+      "status": "archived",
+      "rating": 2.5,
+      "tags": [
+        "ارسال رایگان",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-08-10",
+      "featured": false,
+      "description": "تی‌شرت نخی جین‌وست مشکی، محصول پوشاک با کیفیت بالا از برند جین‌وست.",
+      "variants": [
+        {
+          "id": "p-16-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "APP-8190-1",
+          "stock": 32,
+          "price": 4840000
+        },
+        {
+          "id": "p-16-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "APP-8190-2",
+          "stock": 59,
+          "price": 5030000
+        },
+        {
+          "id": "p-16-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "APP-8190-3",
+          "stock": 13,
+          "price": 4680000
+        }
+      ]
+    },
+    {
+      "id": "p-0017",
+      "name": "پاوربانک انکر طوسی",
+      "sku": "DIG-3467",
+      "category": "دیجیتال",
+      "brand": "انکر",
+      "price": 30830000,
+      "salePrice": 26100000,
+      "stock": 71,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [
+        "محدود",
+        "اورجینال",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-06-11",
+      "featured": false,
+      "description": "پاوربانک انکر طوسی، محصول دیجیتال با کیفیت بالا از برند انکر.",
+      "variants": [
+        {
+          "id": "p-17-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "DIG-3467-1",
+          "stock": 48,
+          "price": 30280000
+        },
+        {
+          "id": "p-17-v2",
+          "color": "مشکی",
+          "size": "M",
+          "sku": "DIG-3467-2",
+          "stock": 16,
+          "price": 29700000
+        },
+        {
+          "id": "p-17-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "DIG-3467-3",
+          "stock": 5,
+          "price": 33800000
+        }
+      ]
+    },
+    {
+      "id": "p-0018",
+      "name": "کفش رانینگ ونس سبز زیتونی",
+      "sku": "SHO-6716",
+      "category": "کفش",
+      "brand": "ونس",
+      "price": 6350000,
+      "salePrice": null,
+      "stock": 32,
+      "status": "published",
+      "rating": 5,
+      "tags": [
+        "پرفروش"
+      ],
+      "createdAt": "2026-05-25",
+      "featured": false,
+      "description": "کفش رانینگ ونس سبز زیتونی، محصول کفش با کیفیت بالا از برند ونس.",
+      "variants": [
+        {
+          "id": "p-18-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "SHO-6716-1",
+          "stock": 18,
+          "price": 6120000
+        }
+      ]
+    },
+    {
+      "id": "p-0019",
+      "name": "قهوه‌ساز بیم مشکی",
+      "sku": "HOM-4780",
+      "category": "خانه و آشپزخانه",
+      "brand": "بیم",
+      "price": 2490000,
+      "salePrice": 2010000,
+      "stock": 59,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "محدود",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-08-31",
+      "featured": false,
+      "description": "قهوه‌ساز بیم مشکی، محصول خانه و آشپزخانه با کیفیت بالا از برند بیم.",
+      "variants": [
+        {
+          "id": "p-19-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "HOM-4780-1",
+          "stock": 9,
+          "price": 2500000
+        },
+        {
+          "id": "p-19-v2",
+          "color": "سفید",
+          "size": "M",
+          "sku": "HOM-4780-2",
+          "stock": 24,
+          "price": 2590000
+        },
+        {
+          "id": "p-19-v3",
+          "color": "سرمه‌ای",
+          "size": "L",
+          "sku": "HOM-4780-3",
+          "stock": 10,
+          "price": 2610000
+        }
+      ]
+    },
+    {
+      "id": "p-0020",
+      "name": "سرم پوست سینره مدل ۲۰۲۶",
+      "sku": "BEA-5350",
+      "category": "زیبایی و سلامت",
+      "brand": "سینره",
+      "price": 6270000,
+      "salePrice": 5350000,
+      "stock": 15,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "پرفروش",
+        "ارسال رایگان",
+        "محدود",
+        "اورجینال",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-09-23",
+      "featured": false,
+      "description": "سرم پوست سینره مدل ۲۰۲۶، محصول زیبایی و سلامت با کیفیت بالا از برند سینره.",
+      "variants": [
+        {
+          "id": "p-20-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "BEA-5350-1",
+          "stock": 35,
+          "price": 6660000
+        },
+        {
+          "id": "p-20-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "BEA-5350-2",
+          "stock": 16,
+          "price": 6060000
+        }
+      ]
+    },
+    {
+      "id": "p-0021",
+      "name": "عینک آفتابی دیجی‌استایل سبز زیتونی",
+      "sku": "ACC-7724",
+      "category": "لوازم جانبی",
+      "brand": "دیجی‌استایل",
+      "price": 2490000,
+      "salePrice": null,
+      "stock": 64,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "پرفروش",
+        "محدود",
+        "اورجینال"
+      ],
+      "createdAt": "2026-11-06",
+      "featured": false,
+      "description": "عینک آفتابی دیجی‌استایل سبز زیتونی، محصول لوازم جانبی با کیفیت بالا از برند دیجی‌استایل.",
+      "variants": [
+        {
+          "id": "p-21-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "ACC-7724-1",
+          "stock": 11,
+          "price": 2380000
+        },
+        {
+          "id": "p-21-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "ACC-7724-2",
+          "stock": 2,
+          "price": 2430000
+        }
+      ]
+    },
+    {
+      "id": "p-0022",
+      "name": "شلوار جین ال‌سی‌من سبز زیتونی",
+      "sku": "APP-3606",
+      "category": "پوشاک",
+      "brand": "ال‌سی‌من",
+      "price": 3160000,
+      "salePrice": null,
+      "stock": 6,
+      "status": "archived",
+      "rating": 4.5,
+      "tags": [
+        "جدید"
+      ],
+      "createdAt": "2026-10-17",
+      "featured": false,
+      "description": "شلوار جین ال‌سی‌من سبز زیتونی، محصول پوشاک با کیفیت بالا از برند ال‌سی‌من.",
+      "variants": [
+        {
+          "id": "p-22-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "APP-3606-1",
+          "stock": 41,
+          "price": 3350000
+        },
+        {
+          "id": "p-22-v2",
+          "color": "مشکی",
+          "size": "M",
+          "sku": "APP-3606-2",
+          "stock": 17,
+          "price": 3350000
+        },
+        {
+          "id": "p-22-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "APP-3606-3",
+          "stock": 56,
+          "price": 3280000
+        },
+        {
+          "id": "p-22-v4",
+          "color": "مشکی",
+          "size": "XL",
+          "sku": "APP-3606-4",
+          "stock": 27,
+          "price": 3230000
+        }
+      ]
+    },
+    {
+      "id": "p-0023",
+      "name": "سرم پوست اوریفلیم طوسی",
+      "sku": "BEA-5390",
+      "category": "زیبایی و سلامت",
+      "brand": "اوریفلیم",
+      "price": 4140000,
+      "salePrice": null,
+      "stock": 160,
+      "status": "published",
+      "rating": 2.5,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-06-16",
+      "featured": false,
+      "description": "سرم پوست اوریفلیم طوسی، محصول زیبایی و سلامت با کیفیت بالا از برند اوریفلیم.",
+      "variants": [
+        {
+          "id": "p-23-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "BEA-5390-1",
+          "stock": 7,
+          "price": 4030000
+        },
+        {
+          "id": "p-23-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "BEA-5390-2",
+          "stock": 31,
+          "price": 4210000
+        },
+        {
+          "id": "p-23-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "BEA-5390-3",
+          "stock": 56,
+          "price": 4170000
+        }
+      ]
+    },
+    {
+      "id": "p-0024",
+      "name": "آباژور بیم مشکی",
+      "sku": "HOM-8768",
+      "category": "خانه و آشپزخانه",
+      "brand": "بیم",
+      "price": 7940000,
+      "salePrice": null,
+      "stock": 189,
+      "status": "published",
+      "rating": 5,
+      "tags": [
+        "پرفروش",
+        "محدود"
+      ],
+      "createdAt": "2026-08-13",
+      "featured": false,
+      "description": "آباژور بیم مشکی، محصول خانه و آشپزخانه با کیفیت بالا از برند بیم.",
+      "variants": [
+        {
+          "id": "p-24-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "HOM-8768-1",
+          "stock": 57,
+          "price": 7620000
+        },
+        {
+          "id": "p-24-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "HOM-8768-2",
+          "stock": 59,
+          "price": 8560000
+        },
+        {
+          "id": "p-24-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "HOM-8768-3",
+          "stock": 51,
+          "price": 8220000
+        }
+      ]
+    },
+    {
+      "id": "p-0025",
+      "name": "شارژر سریع اپل سبز زیتونی",
+      "sku": "DIG-6214",
+      "category": "دیجیتال",
+      "brand": "اپل",
+      "price": 8090000,
+      "salePrice": null,
+      "stock": 149,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "پرفروش",
+        "اورجینال"
+      ],
+      "createdAt": "2026-08-03",
+      "featured": true,
+      "description": "شارژر سریع اپل سبز زیتونی، محصول دیجیتال با کیفیت بالا از برند اپل.",
+      "variants": [
+        {
+          "id": "p-25-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "DIG-6214-1",
+          "stock": 33,
+          "price": 7890000
+        },
+        {
+          "id": "p-25-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "DIG-6214-2",
+          "stock": 38,
+          "price": 7830000
+        },
+        {
+          "id": "p-25-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "DIG-6214-3",
+          "stock": 20,
+          "price": 8700000
+        }
+      ]
+    },
+    {
+      "id": "p-0026",
+      "name": "عطر اوریفلیم مشکی",
+      "sku": "BEA-5151",
+      "category": "زیبایی و سلامت",
+      "brand": "اوریفلیم",
+      "price": 340000,
+      "salePrice": null,
+      "stock": 143,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "اورجینال"
+      ],
+      "createdAt": "2026-09-21",
+      "featured": false,
+      "description": "عطر اوریفلیم مشکی، محصول زیبایی و سلامت با کیفیت بالا از برند اوریفلیم.",
+      "variants": [
+        {
+          "id": "p-26-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "BEA-5151-1",
+          "stock": 37,
+          "price": 360000
+        },
+        {
+          "id": "p-26-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "BEA-5151-2",
+          "stock": 21,
+          "price": 370000
+        },
+        {
+          "id": "p-26-v3",
+          "color": "سرمه‌ای",
+          "size": "L",
+          "sku": "BEA-5151-3",
+          "stock": 39,
+          "price": 350000
+        },
+        {
+          "id": "p-26-v4",
+          "color": "سفید",
+          "size": "XL",
+          "sku": "BEA-5151-4",
+          "stock": 54,
+          "price": 370000
+        }
+      ]
+    },
+    {
+      "id": "p-0027",
+      "name": "ماگ سرامیکی فلر مدل ۲۰۲۶",
+      "sku": "HOM-3372",
+      "category": "خانه و آشپزخانه",
+      "brand": "فلر",
+      "price": 8270000,
+      "salePrice": null,
+      "stock": 191,
+      "status": "archived",
+      "rating": 3.5,
+      "tags": [],
+      "createdAt": "2026-06-15",
+      "featured": false,
+      "description": "ماگ سرامیکی فلر مدل ۲۰۲۶، محصول خانه و آشپزخانه با کیفیت بالا از برند فلر.",
+      "variants": [
+        {
+          "id": "p-27-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "HOM-3372-1",
+          "stock": 6,
+          "price": 8000000
+        },
+        {
+          "id": "p-27-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "HOM-3372-2",
+          "stock": 21,
+          "price": 8840000
+        },
+        {
+          "id": "p-27-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "HOM-3372-3",
+          "stock": 38,
+          "price": 8930000
+        },
+        {
+          "id": "p-27-v4",
+          "color": "سفید",
+          "size": "XL",
+          "sku": "HOM-3372-4",
+          "stock": 6,
+          "price": 8230000
+        }
+      ]
+    },
+    {
+      "id": "p-0028",
+      "name": "کفش کالج نایکی نسخه ویژه",
+      "sku": "SHO-1567",
+      "category": "کفش",
+      "brand": "نایکی",
+      "price": 2090000,
+      "salePrice": 1860000,
+      "stock": 59,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-11-02",
+      "featured": false,
+      "description": "کفش کالج نایکی نسخه ویژه، محصول کفش با کیفیت بالا از برند نایکی.",
+      "variants": [
+        {
+          "id": "p-28-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "SHO-1567-1",
+          "stock": 41,
+          "price": 2060000
+        }
+      ]
+    },
+    {
+      "id": "p-0029",
+      "name": "اسپیکر بلوتوثی سامسونگ لایت",
+      "sku": "DIG-5877",
+      "category": "دیجیتال",
+      "brand": "سامسونگ",
+      "price": 9720000,
+      "salePrice": null,
+      "stock": 80,
+      "status": "published",
+      "rating": 2.5,
+      "tags": [],
+      "createdAt": "2026-05-13",
+      "featured": false,
+      "description": "اسپیکر بلوتوثی سامسونگ لایت، محصول دیجیتال با کیفیت بالا از برند سامسونگ.",
+      "variants": [
+        {
+          "id": "p-29-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "DIG-5877-1",
+          "stock": 14,
+          "price": 9780000
+        }
+      ]
+    },
+    {
+      "id": "p-0030",
+      "name": "ژاکت بافت زارا کرم",
+      "sku": "APP-6613",
+      "category": "پوشاک",
+      "brand": "زارا",
+      "price": 3560000,
+      "salePrice": null,
+      "stock": 0,
+      "status": "draft",
+      "rating": 4.5,
+      "tags": [
+        "تخفیف‌دار",
+        "اورجینال"
+      ],
+      "createdAt": "2026-05-12",
+      "featured": false,
+      "description": "ژاکت بافت زارا کرم، محصول پوشاک با کیفیت بالا از برند زارا.",
+      "variants": [
+        {
+          "id": "p-30-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "APP-6613-1",
+          "stock": 2,
+          "price": 3490000
+        },
+        {
+          "id": "p-30-v2",
+          "color": "سفید",
+          "size": "M",
+          "sku": "APP-6613-2",
+          "stock": 17,
+          "price": 3390000
+        }
+      ]
+    },
+    {
+      "id": "p-0031",
+      "name": "هودی جین‌وست لایت",
+      "sku": "APP-8698",
+      "category": "پوشاک",
+      "brand": "جین‌وست",
+      "price": 1750000,
+      "salePrice": 1500000,
+      "stock": 20,
+      "status": "draft",
+      "rating": 3,
+      "tags": [
+        "اورجینال",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-06-14",
+      "featured": true,
+      "description": "هودی جین‌وست لایت، محصول پوشاک با کیفیت بالا از برند جین‌وست.",
+      "variants": [
+        {
+          "id": "p-31-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "APP-8698-1",
+          "stock": 9,
+          "price": 1890000
+        },
+        {
+          "id": "p-31-v2",
+          "color": "مشکی",
+          "size": "M",
+          "sku": "APP-8698-2",
+          "stock": 22,
+          "price": 1670000
+        }
+      ]
+    },
+    {
+      "id": "p-0032",
+      "name": "پاوربانک شیائومی سبز زیتونی",
+      "sku": "DIG-1614",
+      "category": "دیجیتال",
+      "brand": "شیائومی",
+      "price": 20350000,
+      "salePrice": null,
+      "stock": 189,
+      "status": "draft",
+      "rating": 4,
+      "tags": [
+        "جدید",
+        "اورجینال"
+      ],
+      "createdAt": "2026-09-23",
+      "featured": false,
+      "description": "پاوربانک شیائومی سبز زیتونی، محصول دیجیتال با کیفیت بالا از برند شیائومی.",
+      "variants": [
+        {
+          "id": "p-32-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "DIG-1614-1",
+          "stock": 48,
+          "price": 21280000
+        }
+      ]
+    },
+    {
+      "id": "p-0033",
+      "name": "پاوربانک شیائومی سفید",
+      "sku": "DIG-3475",
+      "category": "دیجیتال",
+      "brand": "شیائومی",
+      "price": 10220000,
+      "salePrice": 7820000,
+      "stock": 26,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-07-11",
+      "featured": false,
+      "description": "پاوربانک شیائومی سفید، محصول دیجیتال با کیفیت بالا از برند شیائومی.",
+      "variants": [
+        {
+          "id": "p-33-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "DIG-3475-1",
+          "stock": 30,
+          "price": 11150000
+        },
+        {
+          "id": "p-33-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "DIG-3475-2",
+          "stock": 46,
+          "price": 11110000
+        },
+        {
+          "id": "p-33-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "DIG-3475-3",
+          "stock": 19,
+          "price": 10740000
+        }
+      ]
+    },
+    {
+      "id": "p-0034",
+      "name": "کتانی ونس سفید",
+      "sku": "SHO-2652",
+      "category": "کفش",
+      "brand": "ونس",
+      "price": 9140000,
+      "salePrice": null,
+      "stock": 52,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [],
+      "createdAt": "2026-06-10",
+      "featured": false,
+      "description": "کتانی ونس سفید، محصول کفش با کیفیت بالا از برند ونس.",
+      "variants": [
+        {
+          "id": "p-34-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "SHO-2652-1",
+          "stock": 46,
+          "price": 9010000
+        }
+      ]
+    },
+    {
+      "id": "p-0035",
+      "name": "ماگ سرامیکی بیم سفید",
+      "sku": "HOM-8181",
+      "category": "خانه و آشپزخانه",
+      "brand": "بیم",
+      "price": 12120000,
+      "salePrice": null,
+      "stock": 7,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "پرفروش",
+        "ارسال رایگان",
+        "محدود"
+      ],
+      "createdAt": "2026-07-22",
+      "featured": false,
+      "description": "ماگ سرامیکی بیم سفید، محصول خانه و آشپزخانه با کیفیت بالا از برند بیم.",
+      "variants": [
+        {
+          "id": "p-35-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "HOM-8181-1",
+          "stock": 14,
+          "price": 12890000
+        },
+        {
+          "id": "p-35-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "HOM-8181-2",
+          "stock": 2,
+          "price": 12820000
+        },
+        {
+          "id": "p-35-v3",
+          "color": "سرمه‌ای",
+          "size": "L",
+          "sku": "HOM-8181-3",
+          "stock": 12,
+          "price": 12800000
+        },
+        {
+          "id": "p-35-v4",
+          "color": "طوسی",
+          "size": "XL",
+          "sku": "HOM-8181-4",
+          "stock": 49,
+          "price": 11780000
+        }
+      ]
+    },
+    {
+      "id": "p-0036",
+      "name": "ضدآفتاب اوریفلیم سری پرو",
+      "sku": "BEA-2082",
+      "category": "زیبایی و سلامت",
+      "brand": "اوریفلیم",
+      "price": 2550000,
+      "salePrice": null,
+      "stock": 161,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "تخفیف‌دار",
+        "محدود"
+      ],
+      "createdAt": "2026-09-08",
+      "featured": false,
+      "description": "ضدآفتاب اوریفلیم سری پرو، محصول زیبایی و سلامت با کیفیت بالا از برند اوریفلیم.",
+      "variants": [
+        {
+          "id": "p-36-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "BEA-2082-1",
+          "stock": 34,
+          "price": 2650000
+        }
+      ]
+    },
+    {
+      "id": "p-0037",
+      "name": "کفش کالج نایکی کرم",
+      "sku": "SHO-1723",
+      "category": "کفش",
+      "brand": "نایکی",
+      "price": 7840000,
+      "salePrice": null,
+      "stock": 47,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [
+        "تخفیف‌دار",
+        "اورجینال"
+      ],
+      "createdAt": "2026-10-18",
+      "featured": false,
+      "description": "کفش کالج نایکی کرم، محصول کفش با کیفیت بالا از برند نایکی.",
+      "variants": [
+        {
+          "id": "p-37-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "SHO-1723-1",
+          "stock": 16,
+          "price": 8350000
+        },
+        {
+          "id": "p-37-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "SHO-1723-2",
+          "stock": 45,
+          "price": 8040000
+        }
+      ]
+    },
+    {
+      "id": "p-0038",
+      "name": "قهوه‌ساز فلر مشکی",
+      "sku": "HOM-3105",
+      "category": "خانه و آشپزخانه",
+      "brand": "فلر",
+      "price": 2990000,
+      "salePrice": null,
+      "stock": 197,
+      "status": "draft",
+      "rating": 3.5,
+      "tags": [
+        "جدید",
+        "ارسال رایگان",
+        "محدود"
+      ],
+      "createdAt": "2026-05-20",
+      "featured": true,
+      "description": "قهوه‌ساز فلر مشکی، محصول خانه و آشپزخانه با کیفیت بالا از برند فلر.",
+      "variants": [
+        {
+          "id": "p-38-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "HOM-3105-1",
+          "stock": 35,
+          "price": 3210000
+        },
+        {
+          "id": "p-38-v2",
+          "color": "سرمه‌ای",
+          "size": "M",
+          "sku": "HOM-3105-2",
+          "stock": 29,
+          "price": 3260000
+        }
+      ]
+    },
+    {
+      "id": "p-0039",
+      "name": "بوت چرمی آدیداس سبز زیتونی",
+      "sku": "SHO-4471",
+      "category": "کفش",
+      "brand": "آدیداس",
+      "price": 970000,
+      "salePrice": null,
+      "stock": 78,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [],
+      "createdAt": "2026-10-10",
+      "featured": true,
+      "description": "بوت چرمی آدیداس سبز زیتونی، محصول کفش با کیفیت بالا از برند آدیداس.",
+      "variants": [
+        {
+          "id": "p-39-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "SHO-4471-1",
+          "stock": 41,
+          "price": 970000
+        },
+        {
+          "id": "p-39-v2",
+          "color": "مشکی",
+          "size": "M",
+          "sku": "SHO-4471-2",
+          "stock": 46,
+          "price": 930000
+        },
+        {
+          "id": "p-39-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "SHO-4471-3",
+          "stock": 4,
+          "price": 1050000
+        }
+      ]
+    },
+    {
+      "id": "p-0040",
+      "name": "ساعت هوشمند سامسونگ سبز زیتونی",
+      "sku": "DIG-5577",
+      "category": "دیجیتال",
+      "brand": "سامسونگ",
+      "price": 37750000,
+      "salePrice": null,
+      "stock": 171,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "محدود",
+        "اورجینال"
+      ],
+      "createdAt": "2026-06-11",
+      "featured": false,
+      "description": "ساعت هوشمند سامسونگ سبز زیتونی، محصول دیجیتال با کیفیت بالا از برند سامسونگ.",
+      "variants": [
+        {
+          "id": "p-40-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "DIG-5577-1",
+          "stock": 6,
+          "price": 38680000
+        },
+        {
+          "id": "p-40-v2",
+          "color": "سفید",
+          "size": "M",
+          "sku": "DIG-5577-2",
+          "stock": 20,
+          "price": 38550000
+        }
+      ]
+    },
+    {
+      "id": "p-0041",
+      "name": "کیف دوشی آریا سبز زیتونی",
+      "sku": "ACC-9231",
+      "category": "لوازم جانبی",
+      "brand": "آریا",
+      "price": 4000000,
+      "salePrice": null,
+      "stock": 186,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [],
+      "createdAt": "2026-09-06",
+      "featured": false,
+      "description": "کیف دوشی آریا سبز زیتونی، محصول لوازم جانبی با کیفیت بالا از برند آریا.",
+      "variants": [
+        {
+          "id": "p-41-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "ACC-9231-1",
+          "stock": 14,
+          "price": 3840000
+        },
+        {
+          "id": "p-41-v2",
+          "color": "سفید",
+          "size": "M",
+          "sku": "ACC-9231-2",
+          "stock": 16,
+          "price": 4310000
+        },
+        {
+          "id": "p-41-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "ACC-9231-3",
+          "stock": 31,
+          "price": 3930000
+        }
+      ]
+    },
+    {
+      "id": "p-0042",
+      "name": "پاوربانک انکر سرمه‌ای",
+      "sku": "DIG-8805",
+      "category": "دیجیتال",
+      "brand": "انکر",
+      "price": 12900000,
+      "salePrice": null,
+      "stock": 141,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "محدود",
+        "اورجینال"
+      ],
+      "createdAt": "2026-08-05",
+      "featured": false,
+      "description": "پاوربانک انکر سرمه‌ای، محصول دیجیتال با کیفیت بالا از برند انکر.",
+      "variants": [
+        {
+          "id": "p-42-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "DIG-8805-1",
+          "stock": 57,
+          "price": 12600000
+        },
+        {
+          "id": "p-42-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "DIG-8805-2",
+          "stock": 19,
+          "price": 13730000
+        }
+      ]
+    },
+    {
+      "id": "p-0043",
+      "name": "ست چاقو فلر مشکی",
+      "sku": "HOM-6962",
+      "category": "خانه و آشپزخانه",
+      "brand": "فلر",
+      "price": 6330000,
+      "salePrice": 4870000,
+      "stock": 152,
+      "status": "published",
+      "rating": 3.5,
+      "tags": [
+        "محدود",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-05-08",
+      "featured": false,
+      "description": "ست چاقو فلر مشکی، محصول خانه و آشپزخانه با کیفیت بالا از برند فلر.",
+      "variants": [
+        {
+          "id": "p-43-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "HOM-6962-1",
+          "stock": 22,
+          "price": 6420000
+        }
+      ]
+    },
+    {
+      "id": "p-0044",
+      "name": "قهوه‌ساز فلر لایت",
+      "sku": "HOM-1405",
+      "category": "خانه و آشپزخانه",
+      "brand": "فلر",
+      "price": 10300000,
+      "salePrice": null,
+      "stock": 101,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "جدید",
+        "محدود"
+      ],
+      "createdAt": "2026-09-29",
+      "featured": false,
+      "description": "قهوه‌ساز فلر لایت، محصول خانه و آشپزخانه با کیفیت بالا از برند فلر.",
+      "variants": [
+        {
+          "id": "p-44-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "HOM-1405-1",
+          "stock": 8,
+          "price": 11140000
+        },
+        {
+          "id": "p-44-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "HOM-1405-2",
+          "stock": 46,
+          "price": 10590000
+        },
+        {
+          "id": "p-44-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "HOM-1405-3",
+          "stock": 4,
+          "price": 10650000
+        },
+        {
+          "id": "p-44-v4",
+          "color": "سرمه‌ای",
+          "size": "XL",
+          "sku": "HOM-1405-4",
+          "stock": 8,
+          "price": 10720000
+        }
+      ]
+    },
+    {
+      "id": "p-0045",
+      "name": "کفش رانینگ کفش ملی طوسی",
+      "sku": "SHO-1250",
+      "category": "کفش",
+      "brand": "کفش ملی",
+      "price": 2900000,
+      "salePrice": null,
+      "stock": 126,
+      "status": "draft",
+      "rating": 4,
+      "tags": [
+        "جدید",
+        "محدود"
+      ],
+      "createdAt": "2026-08-02",
+      "featured": false,
+      "description": "کفش رانینگ کفش ملی طوسی، محصول کفش با کیفیت بالا از برند کفش ملی.",
+      "variants": [
+        {
+          "id": "p-45-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "SHO-1250-1",
+          "stock": 24,
+          "price": 2970000
+        },
+        {
+          "id": "p-45-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "SHO-1250-2",
+          "stock": 15,
+          "price": 3040000
+        },
+        {
+          "id": "p-45-v3",
+          "color": "سفید",
+          "size": "L",
+          "sku": "SHO-1250-3",
+          "stock": 23,
+          "price": 3150000
+        }
+      ]
+    },
+    {
+      "id": "p-0046",
+      "name": "قهوه‌ساز عالی‌نسب سری پرو",
+      "sku": "HOM-6643",
+      "category": "خانه و آشپزخانه",
+      "brand": "عالی‌نسب",
+      "price": 3670000,
+      "salePrice": null,
+      "stock": 111,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "پرفروش"
+      ],
+      "createdAt": "2026-05-29",
+      "featured": false,
+      "description": "قهوه‌ساز عالی‌نسب سری پرو، محصول خانه و آشپزخانه با کیفیت بالا از برند عالی‌نسب.",
+      "variants": [
+        {
+          "id": "p-46-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "HOM-6643-1",
+          "stock": 24,
+          "price": 3530000
+        },
+        {
+          "id": "p-46-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "HOM-6643-2",
+          "stock": 31,
+          "price": 3710000
+        },
+        {
+          "id": "p-46-v3",
+          "color": "سفید",
+          "size": "L",
+          "sku": "HOM-6643-3",
+          "stock": 43,
+          "price": 3630000
+        }
+      ]
+    },
+    {
+      "id": "p-0047",
+      "name": "ساعت مچی کاسیو مدل ۲۰۲۶",
+      "sku": "ACC-1190",
+      "category": "لوازم جانبی",
+      "brand": "کاسیو",
+      "price": 2040000,
+      "salePrice": null,
+      "stock": 0,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "ارسال رایگان",
+        "اورجینال"
+      ],
+      "createdAt": "2026-10-17",
+      "featured": false,
+      "description": "ساعت مچی کاسیو مدل ۲۰۲۶، محصول لوازم جانبی با کیفیت بالا از برند کاسیو.",
+      "variants": [
+        {
+          "id": "p-47-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "ACC-1190-1",
+          "stock": 50,
+          "price": 2010000
+        },
+        {
+          "id": "p-47-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "ACC-1190-2",
+          "stock": 22,
+          "price": 2090000
+        },
+        {
+          "id": "p-47-v3",
+          "color": "مشکی",
+          "size": "L",
+          "sku": "ACC-1190-3",
+          "stock": 31,
+          "price": 2170000
+        }
+      ]
+    },
+    {
+      "id": "p-0048",
+      "name": "آباژور عالی‌نسب سبز زیتونی",
+      "sku": "HOM-9729",
+      "category": "خانه و آشپزخانه",
+      "brand": "عالی‌نسب",
+      "price": 11760000,
+      "salePrice": 8510000,
+      "stock": 62,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-07-22",
+      "featured": false,
+      "description": "آباژور عالی‌نسب سبز زیتونی، محصول خانه و آشپزخانه با کیفیت بالا از برند عالی‌نسب.",
+      "variants": [
+        {
+          "id": "p-48-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "HOM-9729-1",
+          "stock": 58,
+          "price": 11560000
+        },
+        {
+          "id": "p-48-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "HOM-9729-2",
+          "stock": 29,
+          "price": 11730000
+        }
+      ]
+    },
+    {
+      "id": "p-0049",
+      "name": "سرم پوست اوریفلیم نسخه ویژه",
+      "sku": "BEA-7983",
+      "category": "زیبایی و سلامت",
+      "brand": "اوریفلیم",
+      "price": 4940000,
+      "salePrice": null,
+      "stock": 170,
+      "status": "published",
+      "rating": 5,
+      "tags": [
+        "پرفروش",
+        "ارسال رایگان"
+      ],
+      "createdAt": "2026-09-24",
+      "featured": false,
+      "description": "سرم پوست اوریفلیم نسخه ویژه، محصول زیبایی و سلامت با کیفیت بالا از برند اوریفلیم.",
+      "variants": [
+        {
+          "id": "p-49-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "BEA-7983-1",
+          "stock": 34,
+          "price": 5140000
+        },
+        {
+          "id": "p-49-v2",
+          "color": "سفید",
+          "size": "M",
+          "sku": "BEA-7983-2",
+          "stock": 37,
+          "price": 4990000
+        }
+      ]
+    },
+    {
+      "id": "p-0050",
+      "name": "اسپیکر بلوتوثی انکر سبز زیتونی",
+      "sku": "DIG-7369",
+      "category": "دیجیتال",
+      "brand": "انکر",
+      "price": 19070000,
+      "salePrice": 16190000,
+      "stock": 34,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "محدود",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-05-28",
+      "featured": false,
+      "description": "اسپیکر بلوتوثی انکر سبز زیتونی، محصول دیجیتال با کیفیت بالا از برند انکر.",
+      "variants": [
+        {
+          "id": "p-50-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "DIG-7369-1",
+          "stock": 57,
+          "price": 19780000
+        }
+      ]
+    },
+    {
+      "id": "p-0051",
+      "name": "قهوه‌ساز فلر سبز زیتونی",
+      "sku": "HOM-2549",
+      "category": "خانه و آشپزخانه",
+      "brand": "فلر",
+      "price": 6140000,
+      "salePrice": null,
+      "stock": 103,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [
+        "محدود"
+      ],
+      "createdAt": "2026-09-23",
+      "featured": true,
+      "description": "قهوه‌ساز فلر سبز زیتونی، محصول خانه و آشپزخانه با کیفیت بالا از برند فلر.",
+      "variants": [
+        {
+          "id": "p-51-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "HOM-2549-1",
+          "stock": 12,
+          "price": 6610000
+        }
+      ]
+    },
+    {
+      "id": "p-0052",
+      "name": "ماگ سرامیکی بیم سرمه‌ای",
+      "sku": "HOM-7654",
+      "category": "خانه و آشپزخانه",
+      "brand": "بیم",
+      "price": 10320000,
+      "salePrice": null,
+      "stock": 38,
+      "status": "published",
+      "rating": 4.5,
+      "tags": [
+        "ارسال رایگان"
+      ],
+      "createdAt": "2026-06-17",
+      "featured": false,
+      "description": "ماگ سرامیکی بیم سرمه‌ای، محصول خانه و آشپزخانه با کیفیت بالا از برند بیم.",
+      "variants": [
+        {
+          "id": "p-52-v1",
+          "color": "سفید",
+          "size": "S",
+          "sku": "HOM-7654-1",
+          "stock": 4,
+          "price": 10020000
+        },
+        {
+          "id": "p-52-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "HOM-7654-2",
+          "stock": 17,
+          "price": 9820000
+        }
+      ]
+    },
+    {
+      "id": "p-0053",
+      "name": "عینک آفتابی کاسیو سفید",
+      "sku": "ACC-9946",
+      "category": "لوازم جانبی",
+      "brand": "کاسیو",
+      "price": 2910000,
+      "salePrice": null,
+      "stock": 36,
+      "status": "draft",
+      "rating": 4,
+      "tags": [
+        "جدید",
+        "پرفروش",
+        "اورجینال"
+      ],
+      "createdAt": "2026-09-21",
+      "featured": false,
+      "description": "عینک آفتابی کاسیو سفید، محصول لوازم جانبی با کیفیت بالا از برند کاسیو.",
+      "variants": [
+        {
+          "id": "p-53-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "ACC-9946-1",
+          "stock": 54,
+          "price": 3150000
+        },
+        {
+          "id": "p-53-v2",
+          "color": "مشکی",
+          "size": "M",
+          "sku": "ACC-9946-2",
+          "stock": 4,
+          "price": 3070000
+        }
+      ]
+    },
+    {
+      "id": "p-0054",
+      "name": "عینک آفتابی آریا سفید",
+      "sku": "ACC-6928",
+      "category": "لوازم جانبی",
+      "brand": "آریا",
+      "price": 2630000,
+      "salePrice": 2000000,
+      "stock": 109,
+      "status": "published",
+      "rating": 5,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-09-06",
+      "featured": true,
+      "description": "عینک آفتابی آریا سفید، محصول لوازم جانبی با کیفیت بالا از برند آریا.",
+      "variants": [
+        {
+          "id": "p-54-v1",
+          "color": "طوسی",
+          "size": "S",
+          "sku": "ACC-6928-1",
+          "stock": 10,
+          "price": 2790000
+        }
+      ]
+    },
+    {
+      "id": "p-0055",
+      "name": "ساعت مچی آریا سفید",
+      "sku": "ACC-3104",
+      "category": "لوازم جانبی",
+      "brand": "آریا",
+      "price": 1680000,
+      "salePrice": null,
+      "stock": 21,
+      "status": "draft",
+      "rating": 4,
+      "tags": [],
+      "createdAt": "2026-10-03",
+      "featured": false,
+      "description": "ساعت مچی آریا سفید، محصول لوازم جانبی با کیفیت بالا از برند آریا.",
+      "variants": [
+        {
+          "id": "p-55-v1",
+          "color": "سرمه‌ای",
+          "size": "S",
+          "sku": "ACC-3104-1",
+          "stock": 21,
+          "price": 1620000
+        },
+        {
+          "id": "p-55-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "ACC-3104-2",
+          "stock": 47,
+          "price": 1740000
+        },
+        {
+          "id": "p-55-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "ACC-3104-3",
+          "stock": 9,
+          "price": 1760000
+        }
+      ]
+    },
+    {
+      "id": "p-0056",
+      "name": "کفش کالج ونس مشکی",
+      "sku": "SHO-6992",
+      "category": "کفش",
+      "brand": "ونس",
+      "price": 7540000,
+      "salePrice": 6270000,
+      "stock": 0,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-07-02",
+      "featured": false,
+      "description": "کفش کالج ونس مشکی، محصول کفش با کیفیت بالا از برند ونس.",
+      "variants": [
+        {
+          "id": "p-56-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "SHO-6992-1",
+          "stock": 58,
+          "price": 8140000
+        }
+      ]
+    },
+    {
+      "id": "p-0057",
+      "name": "اسپیکر بلوتوثی اپل سری پرو",
+      "sku": "DIG-9203",
+      "category": "دیجیتال",
+      "brand": "اپل",
+      "price": 11630000,
+      "salePrice": null,
+      "stock": 179,
+      "status": "published",
+      "rating": 3,
+      "tags": [],
+      "createdAt": "2026-09-19",
+      "featured": false,
+      "description": "اسپیکر بلوتوثی اپل سری پرو، محصول دیجیتال با کیفیت بالا از برند اپل.",
+      "variants": [
+        {
+          "id": "p-57-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "DIG-9203-1",
+          "stock": 49,
+          "price": 11260000
+        },
+        {
+          "id": "p-57-v2",
+          "color": "طوسی",
+          "size": "M",
+          "sku": "DIG-9203-2",
+          "stock": 39,
+          "price": 12580000
+        },
+        {
+          "id": "p-57-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "DIG-9203-3",
+          "stock": 25,
+          "price": 12230000
+        },
+        {
+          "id": "p-57-v4",
+          "color": "مشکی",
+          "size": "XL",
+          "sku": "DIG-9203-4",
+          "stock": 51,
+          "price": 11830000
+        }
+      ]
+    },
+    {
+      "id": "p-0058",
+      "name": "شارژر سریع سامسونگ سری پرو",
+      "sku": "DIG-6102",
+      "category": "دیجیتال",
+      "brand": "سامسونگ",
+      "price": 28010000,
+      "salePrice": 20010000,
+      "stock": 0,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-09-10",
+      "featured": false,
+      "description": "شارژر سریع سامسونگ سری پرو، محصول دیجیتال با کیفیت بالا از برند سامسونگ.",
+      "variants": [
+        {
+          "id": "p-58-v1",
+          "color": "کرم",
+          "size": "S",
+          "sku": "DIG-6102-1",
+          "stock": 13,
+          "price": 27480000
+        },
+        {
+          "id": "p-58-v2",
+          "color": "مشکی",
+          "size": "M",
+          "sku": "DIG-6102-2",
+          "stock": 44,
+          "price": 30770000
+        },
+        {
+          "id": "p-58-v3",
+          "color": "طوسی",
+          "size": "L",
+          "sku": "DIG-6102-3",
+          "stock": 33,
+          "price": 27460000
+        }
+      ]
+    },
+    {
+      "id": "p-0059",
+      "name": "کتانی نایکی سفید",
+      "sku": "SHO-8876",
+      "category": "کفش",
+      "brand": "نایکی",
+      "price": 4960000,
+      "salePrice": 3740000,
+      "stock": 3,
+      "status": "published",
+      "rating": 4,
+      "tags": [
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-05-16",
+      "featured": false,
+      "description": "کتانی نایکی سفید، محصول کفش با کیفیت بالا از برند نایکی.",
+      "variants": [
+        {
+          "id": "p-59-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "SHO-8876-1",
+          "stock": 2,
+          "price": 4710000
+        },
+        {
+          "id": "p-59-v2",
+          "color": "کرم",
+          "size": "M",
+          "sku": "SHO-8876-2",
+          "stock": 21,
+          "price": 4920000
+        },
+        {
+          "id": "p-59-v3",
+          "color": "کرم",
+          "size": "L",
+          "sku": "SHO-8876-3",
+          "stock": 15,
+          "price": 5320000
+        },
+        {
+          "id": "p-59-v4",
+          "color": "کرم",
+          "size": "XL",
+          "sku": "SHO-8876-4",
+          "stock": 37,
+          "price": 4860000
+        }
+      ]
+    },
+    {
+      "id": "p-0060",
+      "name": "کتانی نایکی طوسی",
+      "sku": "SHO-5441",
+      "category": "کفش",
+      "brand": "نایکی",
+      "price": 9460000,
+      "salePrice": null,
+      "stock": 41,
+      "status": "published",
+      "rating": 3,
+      "tags": [
+        "جدید",
+        "پرفروش",
+        "ارسال رایگان",
+        "تخفیف‌دار"
+      ],
+      "createdAt": "2026-05-02",
+      "featured": false,
+      "description": "کتانی نایکی طوسی، محصول کفش با کیفیت بالا از برند نایکی.",
+      "variants": [
+        {
+          "id": "p-60-v1",
+          "color": "مشکی",
+          "size": "S",
+          "sku": "SHO-5441-1",
+          "stock": 30,
+          "price": 10160000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "rows": [
+    {
+      "id": "facilities-roles-0001",
+      "code": "R-1001",
+      "title": "نگهبان",
+      "users": 48,
+      "permissions": 39,
+      "date": "2026-04-24",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0002",
+      "code": "R-1007",
+      "title": "انباردار",
+      "users": 28,
+      "permissions": 106,
+      "date": "2025-05-18",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0003",
+      "code": "R-1016",
+      "title": "اپراتور",
+      "users": 51,
+      "permissions": 117,
+      "date": "2025-06-06",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0004",
+      "code": "R-1022",
+      "title": "اپراتور",
+      "users": 51,
+      "permissions": 52,
+      "date": "2025-11-23",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0005",
+      "code": "R-1034",
+      "title": "حسابدار",
+      "users": 6,
+      "permissions": 107,
+      "date": "2026-05-26",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0006",
+      "code": "R-1038",
+      "title": "مدیر تولید",
+      "users": 32,
+      "permissions": 106,
+      "date": "2026-08-04",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0007",
+      "code": "R-1048",
+      "title": "نگهبان",
+      "users": 39,
+      "permissions": 33,
+      "date": "2026-03-06",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0008",
+      "code": "R-1054",
+      "title": "نگهبان",
+      "users": 30,
+      "permissions": 44,
+      "date": "2026-11-12",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0009",
+      "code": "R-1058",
+      "title": "مدیر منابع انسانی",
+      "users": 25,
+      "permissions": 69,
+      "date": "2026-03-07",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0010",
+      "code": "R-1064",
+      "title": "کارشناس فروش",
+      "users": 42,
+      "permissions": 67,
+      "date": "2025-07-05",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0011",
+      "code": "R-1072",
+      "title": "اپراتور",
+      "users": 59,
+      "permissions": 115,
+      "date": "2026-10-03",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0012",
+      "code": "R-1080",
+      "title": "اپراتور",
+      "users": 22,
+      "permissions": 46,
+      "date": "2026-08-03",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0013",
+      "code": "R-1089",
+      "title": "مدیر منابع انسانی",
+      "users": 36,
+      "permissions": 92,
+      "date": "2026-07-29",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0014",
+      "code": "R-1094",
+      "title": "انباردار",
+      "users": 44,
+      "permissions": 96,
+      "date": "2026-11-03",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0015",
+      "code": "R-1099",
+      "title": "اپراتور",
+      "users": 60,
+      "permissions": 68,
+      "date": "2026-07-31",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0016",
+      "code": "R-1105",
+      "title": "مدیر منابع انسانی",
+      "users": 58,
+      "permissions": 13,
+      "date": "2025-09-20",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0017",
+      "code": "R-1112",
+      "title": "نگهبان",
+      "users": 1,
+      "permissions": 41,
+      "date": "2026-05-16",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0018",
+      "code": "R-1123",
+      "title": "مدیر تولید",
+      "users": 50,
+      "permissions": 105,
+      "date": "2026-07-03",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0019",
+      "code": "R-1132",
+      "title": "نگهبان",
+      "users": 52,
+      "permissions": 88,
+      "date": "2025-04-05",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0020",
+      "code": "R-1133",
+      "title": "اپراتور",
+      "users": 22,
+      "permissions": 48,
+      "date": "2026-10-13",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0021",
+      "code": "R-1146",
+      "title": "اپراتور",
+      "users": 31,
+      "permissions": 31,
+      "date": "2026-05-19",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0022",
+      "code": "R-1152",
+      "title": "کارشناس فروش",
+      "users": 22,
+      "permissions": 78,
+      "date": "2026-09-04",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0023",
+      "code": "R-1155",
+      "title": "مدیر منابع انسانی",
+      "users": 39,
+      "permissions": 112,
+      "date": "2025-11-16",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0024",
+      "code": "R-1164",
+      "title": "مدیر منابع انسانی",
+      "users": 28,
+      "permissions": 56,
+      "date": "2026-05-15",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0025",
+      "code": "R-1172",
+      "title": "مدیر تولید",
+      "users": 20,
+      "permissions": 109,
+      "date": "2026-09-18",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0026",
+      "code": "R-1181",
+      "title": "مدیر تولید",
+      "users": 29,
+      "permissions": 111,
+      "date": "2025-06-15",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0027",
+      "code": "R-1183",
+      "title": "حسابدار",
+      "users": 40,
+      "permissions": 97,
+      "date": "2025-03-10",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0028",
+      "code": "R-1191",
+      "title": "نگهبان",
+      "users": 22,
+      "permissions": 94,
+      "date": "2026-01-08",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0029",
+      "code": "R-1201",
+      "title": "حسابدار",
+      "users": 6,
+      "permissions": 100,
+      "date": "2025-07-07",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0030",
+      "code": "R-1207",
+      "title": "نگهبان",
+      "users": 55,
+      "permissions": 56,
+      "date": "2026-06-29",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0031",
+      "code": "R-1216",
+      "title": "مدیر منابع انسانی",
+      "users": 44,
+      "permissions": 47,
+      "date": "2026-08-22",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0032",
+      "code": "R-1220",
+      "title": "انباردار",
+      "users": 3,
+      "permissions": 114,
+      "date": "2026-04-28",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0033",
+      "code": "R-1227",
+      "title": "کارشناس فروش",
+      "users": 19,
+      "permissions": 50,
+      "date": "2026-08-21",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0034",
+      "code": "R-1231",
+      "title": "حسابدار",
+      "users": 10,
+      "permissions": 62,
+      "date": "2026-09-26",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0035",
+      "code": "R-1244",
+      "title": "اپراتور",
+      "users": 25,
+      "permissions": 28,
+      "date": "2026-10-02",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0036",
+      "code": "R-1250",
+      "title": "اپراتور",
+      "users": 33,
+      "permissions": 9,
+      "date": "2026-10-11",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0037",
+      "code": "R-1254",
+      "title": "نگهبان",
+      "users": 21,
+      "permissions": 71,
+      "date": "2026-09-10",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0038",
+      "code": "R-1265",
+      "title": "نگهبان",
+      "users": 58,
+      "permissions": 114,
+      "date": "2026-02-19",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0039",
+      "code": "R-1270",
+      "title": "انباردار",
+      "users": 47,
+      "permissions": 78,
+      "date": "2025-06-19",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0040",
+      "code": "R-1279",
+      "title": "مدیر سیستم",
+      "users": 20,
+      "permissions": 96,
+      "date": "2026-04-07",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0041",
+      "code": "R-1286",
+      "title": "کارشناس فروش",
+      "users": 23,
+      "permissions": 33,
+      "date": "2026-06-12",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0042",
+      "code": "R-1292",
+      "title": "نگهبان",
+      "users": 19,
+      "permissions": 116,
+      "date": "2026-05-30",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0043",
+      "code": "R-1294",
+      "title": "مدیر منابع انسانی",
+      "users": 20,
+      "permissions": 51,
+      "date": "2026-11-12",
+      "status": "active"
+    },
+    {
+      "id": "facilities-roles-0044",
+      "code": "R-1304",
+      "title": "حسابدار",
+      "users": 17,
+      "permissions": 117,
+      "date": "2026-01-11",
+      "status": "inactive"
+    },
+    {
+      "id": "facilities-roles-0045",
+      "code": "R-1310",
+      "title": "نگهبان",
+      "users": 46,
+      "permissions": 102,
+      "date": "2025-06-28",
+      "status": "inactive"
+    }
+  ]
+}

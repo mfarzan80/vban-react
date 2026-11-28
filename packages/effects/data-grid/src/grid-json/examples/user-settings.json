@@ -1,0 +1,32 @@
+{
+  "$schema": "./schemas/user-settings.schema.json",
+  "columns": [
+    { "field": "name", "visible": true, "pinned": "right", "width": 300 },
+    { "field": "sku", "visible": true, "pinned": null },
+    { "field": "price", "visible": true, "pinned": null },
+    { "field": "tags", "visible": true, "pinned": null },
+    { "field": "salePrice", "visible": true, "pinned": null },
+    { "field": "stock", "visible": true, "pinned": null },
+    { "field": "status", "visible": true, "pinned": null },
+    { "field": "category", "visible": true, "pinned": null },
+    { "field": "brand", "visible": false, "pinned": null },
+    { "field": "rating", "visible": true, "pinned": null },
+    { "field": "featured", "visible": true, "pinned": null },
+    { "field": "createdAt", "visible": true, "pinned": null },
+    { "field": "description", "visible": false, "pinned": null }
+  ],
+  "sort": [],
+  "filters": {
+    "status": "all",
+    "search": "",
+    "columns": {}
+  },
+  "grouping": { "rowGroups": [], "pivotMode": false },
+  "view": {
+    "density": "comfortable",
+    "pageSize": 10,
+    "page": 0,
+    "floatingFilters": false,
+    "sideBar": null
+  }
+}

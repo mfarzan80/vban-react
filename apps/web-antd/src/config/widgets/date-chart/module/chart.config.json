@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../../widgets/date-chart/chart.schema.json",
+  "title": "روند مؤلفه",
+  "dateField": "date",
+  "rangePicker": {
+    "label": "بازهٔ آخرین تغییر",
+    "placeholder": [
+      "از تاریخ",
+      "تا تاریخ"
+    ],
+    "format": "YYYY/MM/DD",
+    "size": "middle",
+    "allowClear": true,
+    "initialRange": null
+  },
+  "groupBy": "month",
+  "groupByOptions": [
+    "day",
+    "week",
+    "month"
+  ],
+  "summary": {
+    "enabled": true,
+    "items": [
+      {
+        "label": "تعداد کل",
+        "aggregate": "count"
+      }
+    ]
+  },
+  "chart": {
+    "type": "bar",
+    "stack": true,
+    "legend": true,
+    "colors": [
+      "#0ea5e9",
+      "#f59e0b",
+      "#22c55e"
+    ]
+  },
+  "splitBy": {
+    "field": "status",
+    "aggregate": "count",
+    "labels": {
+      "dev": "در حال توسعه",
+      "test": "آزمایشی",
+      "released": "منتشر شده"
+    }
+  }
+}

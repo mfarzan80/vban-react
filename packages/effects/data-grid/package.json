@@ -1,0 +1,36 @@
+{
+  "name": "@vben/data-grid",
+  "version": "5.7.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": [
+    "**/*.css",
+    "./src/features/data-grid/setup.ts"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./format": "./src/utils/format.ts",
+    "./style.css": "./src/style.css"
+  },
+  "dependencies": {
+    "@ag-grid-community/locale": "36.3.0",
+    "@date-fns/tz": "1.5.0",
+    "@vben/icons": "*",
+    "@vben/preferences": "*",
+    "ag-charts-community": "14.3.0",
+    "ag-charts-enterprise": "14.3.0",
+    "ag-grid-community": "36.3.0",
+    "ag-grid-enterprise": "36.3.0",
+    "ag-grid-react": "36.3.0",
+    "ajv": "^8.20.0",
+    "date-fns-jalali": "4.4.0-0",
+    "dayjs": "^1.11.23",
+    "jalaliday": "^3.1.1"
+  },
+  "peerDependencies": {
+    "antd": "^6.7.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

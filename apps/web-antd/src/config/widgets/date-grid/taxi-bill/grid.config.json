@@ -1,0 +1,133 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "taxi-bill",
+  "mode": "view",
+  "entity": {
+    "name": "قبض آژانس",
+    "idField": "id",
+    "titleField": "employee"
+  },
+  "page": {
+    "title": "قبض آژانس",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "employee",
+        "origin",
+        "destination",
+        "agency"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "pending",
+        "label": "در انتظار",
+        "color": "warning"
+      },
+      {
+        "value": "review",
+        "label": "در حال بررسی",
+        "color": "info"
+      },
+      {
+        "value": "approved",
+        "label": "تأیید شده",
+        "color": "success"
+      },
+      {
+        "value": "rejected",
+        "label": "رد شده",
+        "color": "error"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "employee",
+      "header": "استفاده‌کننده",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 160
+    },
+    {
+      "field": "origin",
+      "header": "مبدأ",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "destination",
+      "header": "مقصد",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "agency",
+      "header": "آژانس",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "cost",
+      "header": "مبلغ",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

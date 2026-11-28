@@ -1,0 +1,80 @@
+{
+  "$schema": "./schemas/app.schema.json",
+  "preferences": {
+    "app": {
+      "name": "پرتال کارخانه",
+      "defaultHomePath": "/dashboard/technical"
+    },
+    "copyright": {
+      "companyName": "پرتال کارخانه",
+      "companySiteLink": "",
+      "date": "۱۴۰۵",
+      "enable": true
+    },
+    "sidebar": {
+      "collapsed": false,
+      "width": 240
+    },
+    "tabbar": {
+      "enable": true,
+      "showIcon": true
+    },
+    "widget": {
+      "fullscreen": true,
+      "globalSearch": true,
+      "lockScreen": true,
+      "notification": true,
+      "themeToggle": true
+    }
+  },
+  "header": {
+    "userDropdown": {
+      "description": "admin@factory.ir",
+      "tagText": "مدیر",
+      "menus": [
+        { "text": "اطلاعات کاربری", "icon": "fa-solid:id-card", "path": "/account/profile" },
+        { "text": "تغییر رمز", "icon": "fa-solid:key", "path": "/account/change-password" },
+        { "text": "رابط کاربری", "icon": "fa-solid:palette", "path": "/account/ui" },
+        { "text": "مرکز راهنما", "icon": "fa-solid:circle-question", "path": "/help/center" }
+      ]
+    },
+    "notifications": [
+      {
+        "id": 1,
+        "title": "درخواست مرخصی جدید",
+        "message": "۳ درخواست مرخصی در انتظار تأیید شماست.",
+        "date": "همین الان",
+        "avatar": "https://avatar.vercel.sh/leave?text=HR",
+        "isRead": false,
+        "link": "/admin/leave-requests"
+      },
+      {
+        "id": 2,
+        "title": "توقف خط پرس ۲",
+        "message": "خط پرس ۲ از ساعت ۱۰:۲۰ متوقف شده است.",
+        "date": "۲۰ دقیقه پیش",
+        "avatar": "https://avatar.vercel.sh/press?text=PR",
+        "isRead": false,
+        "link": "/production-stats/units/press-dryer"
+      },
+      {
+        "id": 3,
+        "title": "دستور کار تعمیرات",
+        "message": "دستور کار تعویض بلبرینگ کوره ۱ ثبت شد.",
+        "date": "۲ ساعت پیش",
+        "avatar": "https://avatar.vercel.sh/pm?text=PM",
+        "isRead": false,
+        "link": "/maintenance/work-orders"
+      },
+      {
+        "id": 4,
+        "title": "گزارش روزانه تولید",
+        "message": "گزارش تولید دیروز آماده‌ی بررسی است.",
+        "date": "دیروز",
+        "avatar": "https://avatar.vercel.sh/report?text=RP",
+        "isRead": true,
+        "link": "/dashboard/production"
+      }
+    ]
+  }
+}

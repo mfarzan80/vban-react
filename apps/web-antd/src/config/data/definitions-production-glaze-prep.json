@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-glaze-prep-0001",
+      "code": "DF-1004",
+      "title": "لعاب براق",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "مجید جعفری",
+      "date": "2025-03-07",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-glaze-prep-0002",
+      "code": "DF-1009",
+      "title": "لعاب مات",
+      "description": "—",
+      "active": false,
+      "creator": "مریم طاهری",
+      "date": "2026-07-13",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-production-glaze-prep-0003",
+      "code": "DF-1019",
+      "title": "انگوب",
+      "description": "—",
+      "active": true,
+      "creator": "فاطمه جعفری",
+      "date": "2025-09-19",
+      "status": "active"
+    }
+  ]
+}

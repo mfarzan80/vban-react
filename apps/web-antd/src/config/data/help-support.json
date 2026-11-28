@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "help-support-0001",
+      "code": "TK-1002",
+      "subject": "خطا در ثبت فرم",
+      "requester": "حسین جعفری",
+      "category": "نرم‌افزار",
+      "priority": "کم",
+      "date": "2026-07-22",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0002",
+      "code": "TK-1011",
+      "subject": "خطا در ثبت فرم",
+      "requester": "نرگس قاسمی",
+      "category": "شبکه",
+      "priority": "زیاد",
+      "date": "2026-08-26",
+      "status": "answered"
+    },
+    {
+      "id": "help-support-0003",
+      "code": "TK-1019",
+      "subject": "قطعی شبکه",
+      "requester": "مینا کاظمی",
+      "category": "شبکه",
+      "priority": "متوسط",
+      "date": "2026-10-11",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0004",
+      "code": "TK-1023",
+      "subject": "عدم دسترسی به گزارش",
+      "requester": "زهرا سلطانی",
+      "category": "دسترسی",
+      "priority": "زیاد",
+      "date": "2026-11-14",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0005",
+      "code": "TK-1029",
+      "subject": "درخواست کاربر جدید",
+      "requester": "سعید احمدی",
+      "category": "شبکه",
+      "priority": "متوسط",
+      "date": "2026-10-30",
+      "status": "answered"
+    },
+    {
+      "id": "help-support-0006",
+      "code": "TK-1037",
+      "subject": "خطا در ثبت فرم",
+      "requester": "نازنین رضایی",
+      "category": "نرم‌افزار",
+      "priority": "فوری",
+      "date": "2026-11-07",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0007",
+      "code": "TK-1043",
+      "subject": "درخواست کاربر جدید",
+      "requester": "مینا جعفری",
+      "category": "دسترسی",
+      "priority": "زیاد",
+      "date": "2026-09-19",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0008",
+      "code": "TK-1049",
+      "subject": "خطا در ثبت فرم",
+      "requester": "جواد یزدانی",
+      "category": "نرم‌افزار",
+      "priority": "زیاد",
+      "date": "2026-11-08",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0009",
+      "code": "TK-1061",
+      "subject": "مشکل چاپگر",
+      "requester": "جواد رحیمی",
+      "category": "شبکه",
+      "priority": "متوسط",
+      "date": "2026-09-14",
+      "status": "answered"
+    },
+    {
+      "id": "help-support-0010",
+      "code": "TK-1067",
+      "subject": "درخواست کاربر جدید",
+      "requester": "جواد رضایی",
+      "category": "شبکه",
+      "priority": "فوری",
+      "date": "2026-11-08",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0011",
+      "code": "TK-1072",
+      "subject": "درخواست کاربر جدید",
+      "requester": "بهاره قاسمی",
+      "category": "نرم‌افزار",
+      "priority": "فوری",
+      "date": "2026-11-09",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0012",
+      "code": "TK-1079",
+      "subject": "عدم دسترسی به گزارش",
+      "requester": "مریم حسینی",
+      "category": "شبکه",
+      "priority": "زیاد",
+      "date": "2026-11-24",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0013",
+      "code": "TK-1084",
+      "subject": "کندی سامانه",
+      "requester": "نرگس کاظمی",
+      "category": "نرم‌افزار",
+      "priority": "فوری",
+      "date": "2026-11-02",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0014",
+      "code": "TK-1091",
+      "subject": "کندی سامانه",
+      "requester": "لیلا زمانی",
+      "category": "سخت‌افزار",
+      "priority": "زیاد",
+      "date": "2026-07-13",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0015",
+      "code": "TK-1101",
+      "subject": "خطا در ثبت فرم",
+      "requester": "سعید کریمی",
+      "category": "نرم‌افزار",
+      "priority": "متوسط",
+      "date": "2026-11-12",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0016",
+      "code": "TK-1106",
+      "subject": "خطا در ثبت فرم",
+      "requester": "فاطمه عباسی",
+      "category": "شبکه",
+      "priority": "کم",
+      "date": "2026-11-05",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0017",
+      "code": "TK-1113",
+      "subject": "مشکل چاپگر",
+      "requester": "حسین رحیمی",
+      "category": "شبکه",
+      "priority": "کم",
+      "date": "2026-11-04",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0018",
+      "code": "TK-1125",
+      "subject": "قطعی شبکه",
+      "requester": "سارا موسوی",
+      "category": "شبکه",
+      "priority": "فوری",
+      "date": "2026-08-23",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0019",
+      "code": "TK-1129",
+      "subject": "خطا در ثبت فرم",
+      "requester": "جواد احمدی",
+      "category": "دسترسی",
+      "priority": "کم",
+      "date": "2026-09-06",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0020",
+      "code": "TK-1135",
+      "subject": "درخواست کاربر جدید",
+      "requester": "پرویز صادقی",
+      "category": "شبکه",
+      "priority": "متوسط",
+      "date": "2026-11-06",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0021",
+      "code": "TK-1142",
+      "subject": "عدم دسترسی به گزارش",
+      "requester": "کاوه صادقی",
+      "category": "سخت‌افزار",
+      "priority": "فوری",
+      "date": "2026-10-28",
+      "status": "answered"
+    },
+    {
+      "id": "help-support-0022",
+      "code": "TK-1152",
+      "subject": "خطا در ثبت فرم",
+      "requester": "فاطمه محمدی",
+      "category": "سخت‌افزار",
+      "priority": "زیاد",
+      "date": "2026-08-26",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0023",
+      "code": "TK-1158",
+      "subject": "مشکل چاپگر",
+      "requester": "مینا کریمی",
+      "category": "دسترسی",
+      "priority": "متوسط",
+      "date": "2026-10-31",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0024",
+      "code": "TK-1167",
+      "subject": "کندی سامانه",
+      "requester": "الهام اکبری",
+      "category": "نرم‌افزار",
+      "priority": "زیاد",
+      "date": "2026-09-04",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0025",
+      "code": "TK-1169",
+      "subject": "قطعی شبکه",
+      "requester": "مهدی طاهری",
+      "category": "دسترسی",
+      "priority": "متوسط",
+      "date": "2026-07-16",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0026",
+      "code": "TK-1178",
+      "subject": "قطعی شبکه",
+      "requester": "فاطمه کریمی",
+      "category": "سخت‌افزار",
+      "priority": "فوری",
+      "date": "2026-07-03",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0027",
+      "code": "TK-1182",
+      "subject": "کندی سامانه",
+      "requester": "لیلا فرهادی",
+      "category": "شبکه",
+      "priority": "کم",
+      "date": "2026-10-09",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0028",
+      "code": "TK-1190",
+      "subject": "عدم دسترسی به گزارش",
+      "requester": "زهرا یزدانی",
+      "category": "شبکه",
+      "priority": "کم",
+      "date": "2026-09-27",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0029",
+      "code": "TK-1198",
+      "subject": "درخواست کاربر جدید",
+      "requester": "زهرا رضایی",
+      "category": "سخت‌افزار",
+      "priority": "زیاد",
+      "date": "2026-10-06",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0030",
+      "code": "TK-1205",
+      "subject": "درخواست کاربر جدید",
+      "requester": "نرگس حسینی",
+      "category": "نرم‌افزار",
+      "priority": "زیاد",
+      "date": "2026-09-14",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0031",
+      "code": "TK-1216",
+      "subject": "مشکل چاپگر",
+      "requester": "نرگس شریفی",
+      "category": "شبکه",
+      "priority": "زیاد",
+      "date": "2026-08-17",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0032",
+      "code": "TK-1218",
+      "subject": "درخواست کاربر جدید",
+      "requester": "پرویز طاهری",
+      "category": "دسترسی",
+      "priority": "کم",
+      "date": "2026-08-24",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0033",
+      "code": "TK-1225",
+      "subject": "عدم دسترسی به گزارش",
+      "requester": "علی کریمی",
+      "category": "شبکه",
+      "priority": "متوسط",
+      "date": "2026-11-09",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0034",
+      "code": "TK-1236",
+      "subject": "خطا در ثبت فرم",
+      "requester": "سعید زمانی",
+      "category": "دسترسی",
+      "priority": "زیاد",
+      "date": "2026-10-01",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0035",
+      "code": "TK-1239",
+      "subject": "عدم دسترسی به گزارش",
+      "requester": "نازنین کاظمی",
+      "category": "نرم‌افزار",
+      "priority": "کم",
+      "date": "2026-11-20",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0036",
+      "code": "TK-1248",
+      "subject": "خطا در ثبت فرم",
+      "requester": "سارا یزدانی",
+      "category": "شبکه",
+      "priority": "زیاد",
+      "date": "2026-09-19",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0037",
+      "code": "TK-1256",
+      "subject": "مشکل چاپگر",
+      "requester": "کاوه صادقی",
+      "category": "دسترسی",
+      "priority": "کم",
+      "date": "2026-08-20",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0038",
+      "code": "TK-1259",
+      "subject": "عدم دسترسی به گزارش",
+      "requester": "حمید محمدی",
+      "category": "سخت‌افزار",
+      "priority": "زیاد",
+      "date": "2026-10-14",
+      "status": "answered"
+    },
+    {
+      "id": "help-support-0039",
+      "code": "TK-1272",
+      "subject": "قطعی شبکه",
+      "requester": "یاسر رضایی",
+      "category": "دسترسی",
+      "priority": "کم",
+      "date": "2026-10-13",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0040",
+      "code": "TK-1273",
+      "subject": "مشکل چاپگر",
+      "requester": "مجید رضایی",
+      "category": "دسترسی",
+      "priority": "فوری",
+      "date": "2026-10-06",
+      "status": "open"
+    },
+    {
+      "id": "help-support-0041",
+      "code": "TK-1282",
+      "subject": "مشکل چاپگر",
+      "requester": "الهام یزدانی",
+      "category": "نرم‌افزار",
+      "priority": "متوسط",
+      "date": "2026-08-20",
+      "status": "answered"
+    },
+    {
+      "id": "help-support-0042",
+      "code": "TK-1291",
+      "subject": "قطعی شبکه",
+      "requester": "بهاره شریفی",
+      "category": "سخت‌افزار",
+      "priority": "کم",
+      "date": "2026-07-16",
+      "status": "answered"
+    },
+    {
+      "id": "help-support-0043",
+      "code": "TK-1298",
+      "subject": "قطعی شبکه",
+      "requester": "یاسر عباسی",
+      "category": "نرم‌افزار",
+      "priority": "کم",
+      "date": "2026-09-27",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0044",
+      "code": "TK-1306",
+      "subject": "خطا در ثبت فرم",
+      "requester": "رضا صادقی",
+      "category": "دسترسی",
+      "priority": "فوری",
+      "date": "2026-10-29",
+      "status": "closed"
+    },
+    {
+      "id": "help-support-0045",
+      "code": "TK-1313",
+      "subject": "مشکل چاپگر",
+      "requester": "کاوه طاهری",
+      "category": "شبکه",
+      "priority": "فوری",
+      "date": "2026-06-08",
+      "status": "open"
+    }
+  ]
+}

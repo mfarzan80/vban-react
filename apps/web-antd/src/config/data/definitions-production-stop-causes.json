@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-stop-causes-0001",
+      "code": "DF-1001",
+      "title": "خرابی مکانیکی",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "مینا فرهادی",
+      "date": "2026-05-16",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-production-stop-causes-0002",
+      "code": "DF-1007",
+      "title": "قطعی برق",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "رضا حسینی",
+      "date": "2025-12-13",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-stop-causes-0003",
+      "code": "DF-1014",
+      "title": "کمبود مواد",
+      "description": "—",
+      "active": true,
+      "creator": "پرویز موسوی",
+      "date": "2025-10-27",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-production-stop-causes-0004",
+      "code": "DF-1027",
+      "title": "تعویض قالب",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "کاوه کاظمی",
+      "date": "2026-10-27",
+      "status": "active"
+    }
+  ]
+}

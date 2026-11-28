@@ -1,0 +1,682 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "grid-config.schema.json",
+  "title": "Grid config",
+  "description": "تعریف کامل گرید: حالت، بخش‌ها، امکانات، فهرست‌های انتخابی و ستون‌ها. مستندات: docs/grid-config.md",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "mode",
+    "entity",
+    "page",
+    "options",
+    "columns",
+    "newRow",
+    "duplicate"
+  ],
+  "definitions": {
+    "toggle": {
+      "type": "boolean"
+    },
+    "pin": {
+      "enum": [
+        "left",
+        "right",
+        null
+      ]
+    },
+    "option": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "label"
+      ],
+      "properties": {
+        "value": {
+          "type": "string"
+        },
+        "label": {
+          "type": "string"
+        },
+        "color": {
+          "type": "string"
+        },
+        "icon": {
+          "enum": [
+            "t-shirt",
+            "running",
+            "bag",
+            "headphones",
+            "home",
+            "cosmetic",
+            "box"
+          ]
+        },
+        "code": {
+          "type": "string"
+        }
+      }
+    },
+    "column": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "header",
+        "type"
+      ],
+      "properties": {
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "header": {
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "text",
+            "longText",
+            "number",
+            "currency",
+            "select",
+            "tags",
+            "date",
+            "boolean",
+            "rating"
+          ]
+        },
+        "editable": {
+          "type": "boolean"
+        },
+        "options": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "renderer": {
+          "enum": [
+            "text",
+            "product",
+            "label",
+            "stock",
+            "currency",
+            "salePrice",
+            "tags",
+            "rating",
+            "switch",
+            "date",
+            "number",
+            null
+          ]
+        },
+        "editor": {
+          "enum": [
+            "text",
+            "longText",
+            "number",
+            "select",
+            "tags",
+            "date",
+            "none",
+            null
+          ]
+        },
+        "width": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 40
+        },
+        "minWidth": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 40
+        },
+        "flex": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "hidden": {
+          "type": "boolean"
+        },
+        "pinned": {
+          "$ref": "#/definitions/pin"
+        },
+        "sortable": {
+          "type": "boolean"
+        },
+        "filter": {
+          "enum": [
+            "text",
+            "number",
+            "date",
+            "set",
+            "multi",
+            "none",
+            null
+          ]
+        },
+        "resizable": {
+          "type": "boolean"
+        },
+        "clickToEdit": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "suffix": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "transform": {
+          "enum": [
+            "uppercase",
+            "lowercase",
+            "trim",
+            null
+          ]
+        },
+        "rendererParams": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "subtitleFields": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "thumbnailFrom": {
+              "type": "string"
+            },
+            "placeholder": {
+              "type": "string"
+            }
+          }
+        },
+        "validation": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "required": {
+              "type": "boolean"
+            },
+            "min": {
+              "type": "number"
+            },
+            "max": {
+              "type": "number"
+            },
+            "minLength": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "maxLength": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "integer": {
+              "type": "boolean"
+            },
+            "pattern": {
+              "type": "string"
+            },
+            "lessThanField": {
+              "type": "string"
+            },
+            "unique": {
+              "type": "boolean"
+            },
+            "messages": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "required": {
+                  "type": "string"
+                },
+                "min": {
+                  "type": "string"
+                },
+                "max": {
+                  "type": "string"
+                },
+                "minLength": {
+                  "type": "string"
+                },
+                "maxLength": {
+                  "type": "string"
+                },
+                "integer": {
+                  "type": "string"
+                },
+                "pattern": {
+                  "type": "string"
+                },
+                "lessThanField": {
+                  "type": "string"
+                },
+                "unique": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "form": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "show": {
+              "type": "boolean"
+            },
+            "wide": {
+              "type": "boolean"
+            },
+            "placeholder": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "help": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "export": {
+          "type": "boolean"
+        },
+        "aggFunc": {
+          "enum": [
+            "sum",
+            "avg",
+            "min",
+            "max",
+            "count",
+            null
+          ]
+        }
+      }
+    }
+  },
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "mode": {
+      "enum": [
+        "edit",
+        "view"
+      ]
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "idField",
+        "titleField"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "idField": {
+          "type": "string"
+        },
+        "titleField": {
+          "type": "string"
+        }
+      }
+    },
+    "page": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "primaryAction"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "primaryAction": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "visible",
+            "label"
+          ],
+          "properties": {
+            "visible": {
+              "type": "boolean"
+            },
+            "label": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "features": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "statusTabs": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "field": {
+              "type": "string"
+            },
+            "options": {
+              "type": "string"
+            }
+          }
+        },
+        "search": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "placeholder": {
+              "type": "string"
+            },
+            "fields": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "export": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "formats": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "xlsx",
+                  "csv",
+                  "pdf"
+                ]
+              },
+              "uniqueItems": true
+            }
+          }
+        },
+        "rowSelection": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "bulkActions": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "setStatus",
+                  "duplicate",
+                  "delete"
+                ]
+              },
+              "uniqueItems": true
+            }
+          }
+        },
+        "rowActions": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "duplicate",
+                  "delete"
+                ]
+              },
+              "uniqueItems": true
+            }
+          }
+        },
+        "addRow": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "inline": {
+              "type": "boolean"
+            },
+            "form": {
+              "type": "boolean"
+            }
+          }
+        },
+        "rowDrag": {
+          "$ref": "#/definitions/toggle"
+        },
+        "undoRedo": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1000
+            }
+          }
+        },
+        "submit": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "review": {
+              "type": "boolean"
+            }
+          }
+        },
+        "contextMenu": {
+          "$ref": "#/definitions/toggle"
+        },
+        "columnMenu": {
+          "$ref": "#/definitions/toggle"
+        },
+        "cellSelection": {
+          "$ref": "#/definitions/toggle"
+        },
+        "fillHandle": {
+          "$ref": "#/definitions/toggle"
+        },
+        "clipboard": {
+          "$ref": "#/definitions/toggle"
+        },
+        "sideBar": {
+          "$ref": "#/definitions/toggle"
+        },
+        "grouping": {
+          "$ref": "#/definitions/toggle"
+        },
+        "pivot": {
+          "$ref": "#/definitions/toggle"
+        },
+        "floatingFilters": {
+          "$ref": "#/definitions/toggle"
+        },
+        "masterDetail": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "rowsField": {
+              "type": "string"
+            },
+            "height": {
+              "type": "integer",
+              "minimum": 80
+            },
+            "columns": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "field",
+                  "header"
+                ],
+                "properties": {
+                  "field": {
+                    "type": "string"
+                  },
+                  "header": {
+                    "type": "string"
+                  },
+                  "type": {
+                    "enum": [
+                      "text",
+                      "number",
+                      "currency"
+                    ]
+                  },
+                  "ltr": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "pagination": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "pageSizes": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "integer",
+                "minimum": 1
+              }
+            }
+          }
+        },
+        "density": {
+          "$ref": "#/definitions/toggle"
+        },
+        "rangeStats": {
+          "$ref": "#/definitions/toggle"
+        },
+        "shortcuts": {
+          "$ref": "#/definitions/toggle"
+        },
+        "print": {
+          "$ref": "#/definitions/toggle"
+        },
+        "find": {
+          "$ref": "#/definitions/toggle"
+        },
+        "advancedFilter": {
+          "$ref": "#/definitions/toggle"
+        },
+        "notes": {
+          "$ref": "#/definitions/toggle"
+        }
+      },
+      "description": "اختیاری. امکانات از روی mode تعیین می‌شوند؛ فقط چیزی را که می‌خواهید با پیش‌فرض mode فرق کند اینجا بنویسید."
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "$ref": "#/definitions/option"
+        }
+      }
+    },
+    "columns": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/definitions/column"
+      }
+    },
+    "newRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "defaults"
+      ],
+      "properties": {
+        "defaults": {
+          "type": "object"
+        }
+      }
+    },
+    "duplicate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "titleSuffix",
+        "regenerateUnique"
+      ],
+      "properties": {
+        "titleSuffix": {
+          "type": "string"
+        },
+        "regenerateUnique": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

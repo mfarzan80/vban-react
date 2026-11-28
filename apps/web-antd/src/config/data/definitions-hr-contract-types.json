@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "id": "definitions-hr-contract-types-0001",
+      "code": "DF-1004",
+      "title": "رسمی",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "مریم موسوی",
+      "date": "2025-01-25",
+      "status": "active"
+    },
+    {
+      "id": "definitions-hr-contract-types-0002",
+      "code": "DF-1013",
+      "title": "قراردادی",
+      "description": "—",
+      "active": true,
+      "creator": "مینا احمدی",
+      "date": "2026-05-01",
+      "status": "active"
+    },
+    {
+      "id": "definitions-hr-contract-types-0003",
+      "code": "DF-1014",
+      "title": "پیمانی",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "زهرا طاهری",
+      "date": "2025-10-11",
+      "status": "active"
+    },
+    {
+      "id": "definitions-hr-contract-types-0004",
+      "code": "DF-1022",
+      "title": "ساعتی",
+      "description": "مطابق دستورالعمل",
+      "active": true,
+      "creator": "سعید رضایی",
+      "date": "2025-05-05",
+      "status": "active"
+    },
+    {
+      "id": "definitions-hr-contract-types-0005",
+      "code": "DF-1028",
+      "title": "آزمایشی",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "جواد فرهادی",
+      "date": "2026-09-23",
+      "status": "inactive"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "id": "definitions-general-tags-0001",
+      "code": "DF-1002",
+      "title": "فوری",
+      "description": "—",
+      "active": true,
+      "creator": "حسین حسینی",
+      "date": "2026-05-20",
+      "status": "active"
+    },
+    {
+      "id": "definitions-general-tags-0002",
+      "code": "DF-1009",
+      "title": "صادراتی",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "کاوه فرهادی",
+      "date": "2025-09-11",
+      "status": "active"
+    },
+    {
+      "id": "definitions-general-tags-0003",
+      "code": "DF-1015",
+      "title": "ویژه",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "نرگس یزدانی",
+      "date": "2026-10-15",
+      "status": "active"
+    },
+    {
+      "id": "definitions-general-tags-0004",
+      "code": "DF-1023",
+      "title": "نمونه",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "زهرا سلطانی",
+      "date": "2026-08-24",
+      "status": "active"
+    },
+    {
+      "id": "definitions-general-tags-0005",
+      "code": "DF-1030",
+      "title": "پرفروش",
+      "description": "—",
+      "active": true,
+      "creator": "جواد اکبری",
+      "date": "2026-01-07",
+      "status": "active"
+    }
+  ]
+}

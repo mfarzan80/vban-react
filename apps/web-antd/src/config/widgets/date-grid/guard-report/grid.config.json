@@ -1,0 +1,148 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "guard-report",
+  "mode": "view",
+  "entity": {
+    "name": "گزارش نگهبانی",
+    "idField": "id",
+    "titleField": "event"
+  },
+  "page": {
+    "title": "گزارش نگهبانی",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "event",
+        "guard"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "open",
+        "label": "باز",
+        "color": "warning"
+      },
+      {
+        "value": "closed",
+        "label": "بسته شده",
+        "color": "success"
+      }
+    ],
+    "post": [
+      {
+        "value": "درب اصلی",
+        "label": "درب اصلی"
+      },
+      {
+        "value": "انبار",
+        "label": "انبار"
+      },
+      {
+        "value": "پارکینگ",
+        "label": "پارکینگ"
+      },
+      {
+        "value": "درب شرقی",
+        "label": "درب شرقی"
+      }
+    ],
+    "shift": [
+      {
+        "value": "A",
+        "label": "شیفت صبح"
+      },
+      {
+        "value": "B",
+        "label": "شیفت عصر"
+      },
+      {
+        "value": "C",
+        "label": "شیفت شب"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "event",
+      "header": "رویداد",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "guard",
+      "header": "نگهبان",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "post",
+      "header": "پست",
+      "type": "select",
+      "options": "post",
+      "width": 150
+    },
+    {
+      "field": "shift",
+      "header": "شیفت",
+      "type": "select",
+      "options": "shift",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "stock-item",
+  "mode": "view",
+  "entity": {
+    "name": "کالا",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "کالا",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "name"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "ok",
+        "label": "کافی",
+        "color": "success"
+      },
+      {
+        "value": "low",
+        "label": "رو به اتمام",
+        "color": "warning"
+      },
+      {
+        "value": "out",
+        "label": "ناموجود",
+        "color": "error"
+      }
+    ],
+    "warehouse": [
+      {
+        "value": "انبار مرکزی",
+        "label": "انبار مرکزی"
+      },
+      {
+        "value": "انبار مواد",
+        "label": "انبار مواد"
+      },
+      {
+        "value": "انبار محصول",
+        "label": "انبار محصول"
+      },
+      {
+        "value": "انبار قطعات",
+        "label": "انبار قطعات"
+      }
+    ],
+    "unit": [
+      {
+        "value": "تن",
+        "label": "تن"
+      },
+      {
+        "value": "کیلوگرم",
+        "label": "کیلوگرم"
+      },
+      {
+        "value": "عدد",
+        "label": "عدد"
+      },
+      {
+        "value": "مترمربع",
+        "label": "مترمربع"
+      },
+      {
+        "value": "کارتن",
+        "label": "کارتن"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "name",
+      "header": "کالا",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "warehouse",
+      "header": "انبار",
+      "type": "select",
+      "options": "warehouse",
+      "width": 150
+    },
+    {
+      "field": "quantity",
+      "header": "موجودی",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "unit",
+      "header": "واحد",
+      "type": "select",
+      "options": "unit",
+      "width": 150
+    },
+    {
+      "field": "minStock",
+      "header": "حداقل موجودی",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "آخرین تغییر",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../../widgets/date-chart/chart.schema.json",
+  "title": "روند تامین‌کننده",
+  "dateField": "date",
+  "rangePicker": {
+    "label": "بازهٔ تاریخ ثبت",
+    "placeholder": [
+      "از تاریخ",
+      "تا تاریخ"
+    ],
+    "format": "YYYY/MM/DD",
+    "size": "middle",
+    "allowClear": true,
+    "initialRange": null
+  },
+  "groupBy": "month",
+  "groupByOptions": [
+    "day",
+    "week",
+    "month"
+  ],
+  "summary": {
+    "enabled": true,
+    "items": [
+      {
+        "label": "تعداد کل",
+        "aggregate": "count"
+      }
+    ]
+  },
+  "chart": {
+    "type": "bar",
+    "stack": true,
+    "legend": true,
+    "colors": [
+      "#22c55e",
+      "#94a3b8"
+    ]
+  },
+  "splitBy": {
+    "field": "status",
+    "aggregate": "count",
+    "labels": {
+      "active": "فعال",
+      "inactive": "غیرفعال"
+    }
+  }
+}

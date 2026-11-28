@@ -12,6 +12,7 @@ const pageMap: ComponentRecordType = Object.fromEntries(
 );
 
 const layoutMap: ComponentRecordType = {
+  ActionLogout: lazy(() => import('#/components/menu-action/logout')),
   EmptyMenuPage: () => null,
   IFrameView,
   JsonPage: lazy(() => import('#/components/page-renderer')),

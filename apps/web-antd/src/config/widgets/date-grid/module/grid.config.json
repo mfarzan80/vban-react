@@ -1,0 +1,139 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "module",
+  "mode": "view",
+  "entity": {
+    "name": "مؤلفه",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "مؤلفه",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "name",
+        "owner",
+        "version"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "dev",
+        "label": "در حال توسعه",
+        "color": "info"
+      },
+      {
+        "value": "test",
+        "label": "آزمایشی",
+        "color": "warning"
+      },
+      {
+        "value": "released",
+        "label": "منتشر شده",
+        "color": "success"
+      }
+    ],
+    "kind": [
+      {
+        "value": "ماژول",
+        "label": "ماژول"
+      },
+      {
+        "value": "فرم",
+        "label": "فرم"
+      },
+      {
+        "value": "گزارش",
+        "label": "گزارش"
+      },
+      {
+        "value": "فیلد",
+        "label": "فیلد"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "name",
+      "header": "نام",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 180
+    },
+    {
+      "field": "kind",
+      "header": "نوع",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "owner",
+      "header": "توسعه‌دهنده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "version",
+      "header": "نسخه",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "آخرین تغییر",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

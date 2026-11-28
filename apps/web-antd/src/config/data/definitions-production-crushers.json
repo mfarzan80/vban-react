@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-crushers-0001",
+      "code": "DF-1005",
+      "title": "سنگ‌شکن فکی",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "یاسر احمدی",
+      "date": "2026-08-30",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-crushers-0002",
+      "code": "DF-1012",
+      "title": "سنگ‌شکن چکشی",
+      "description": "—",
+      "active": true,
+      "creator": "جواد طاهری",
+      "date": "2025-04-13",
+      "status": "inactive"
+    }
+  ]
+}

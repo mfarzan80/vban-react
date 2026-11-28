@@ -1,0 +1,191 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "pallet",
+  "mode": "view",
+  "entity": {
+    "name": "پالت",
+    "idField": "id",
+    "titleField": "product"
+  },
+  "page": {
+    "title": "پالت",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "product"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "stored",
+        "label": "در انبار",
+        "color": "info"
+      },
+      {
+        "value": "reserved",
+        "label": "رزرو",
+        "color": "warning"
+      },
+      {
+        "value": "shipped",
+        "label": "ارسال شده",
+        "color": "success"
+      }
+    ],
+    "size": [
+      {
+        "value": "۳۰×۳۰",
+        "label": "۳۰×۳۰"
+      },
+      {
+        "value": "۳۰×۶۰",
+        "label": "۳۰×۶۰"
+      },
+      {
+        "value": "۶۰×۶۰",
+        "label": "۶۰×۶۰"
+      },
+      {
+        "value": "۶۰×۱۲۰",
+        "label": "۶۰×۱۲۰"
+      },
+      {
+        "value": "۸۰×۸۰",
+        "label": "۸۰×۸۰"
+      },
+      {
+        "value": "۲۵×۴۰",
+        "label": "۲۵×۴۰"
+      }
+    ],
+    "grade": [
+      {
+        "value": "درجه یک",
+        "label": "درجه یک"
+      },
+      {
+        "value": "درجه دو",
+        "label": "درجه دو"
+      },
+      {
+        "value": "درجه سه",
+        "label": "درجه سه"
+      }
+    ],
+    "warehouse": [
+      {
+        "value": "انبار مرکزی",
+        "label": "انبار مرکزی"
+      },
+      {
+        "value": "انبار مواد",
+        "label": "انبار مواد"
+      },
+      {
+        "value": "انبار محصول",
+        "label": "انبار محصول"
+      },
+      {
+        "value": "انبار قطعات",
+        "label": "انبار قطعات"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "product",
+      "header": "محصول",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "size",
+      "header": "سایز",
+      "type": "select",
+      "options": "size",
+      "width": 150
+    },
+    {
+      "field": "grade",
+      "header": "درجه",
+      "type": "select",
+      "options": "grade",
+      "width": 150
+    },
+    {
+      "field": "boxes",
+      "header": "تعداد کارتن",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "area",
+      "header": "متراژ (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "warehouse",
+      "header": "محل",
+      "type": "select",
+      "options": "warehouse",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

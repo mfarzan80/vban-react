@@ -1,0 +1,164 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "production-unit",
+  "mode": "view",
+  "entity": {
+    "name": "آمار تولید",
+    "idField": "id",
+    "titleField": "operator"
+  },
+  "page": {
+    "title": "آمار تولید",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "operator"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "normal",
+        "label": "عادی",
+        "color": "success"
+      },
+      {
+        "value": "warning",
+        "label": "هشدار",
+        "color": "warning"
+      },
+      {
+        "value": "stopped",
+        "label": "توقف",
+        "color": "error"
+      }
+    ],
+    "line": [
+      {
+        "value": "خط ۱",
+        "label": "خط ۱"
+      },
+      {
+        "value": "خط ۲",
+        "label": "خط ۲"
+      },
+      {
+        "value": "خط ۳",
+        "label": "خط ۳"
+      },
+      {
+        "value": "خط ۴",
+        "label": "خط ۴"
+      }
+    ],
+    "shift": [
+      {
+        "value": "A",
+        "label": "شیفت صبح"
+      },
+      {
+        "value": "B",
+        "label": "شیفت عصر"
+      },
+      {
+        "value": "C",
+        "label": "شیفت شب"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "line",
+      "header": "خط",
+      "type": "select",
+      "options": "line",
+      "width": 150
+    },
+    {
+      "field": "shift",
+      "header": "شیفت",
+      "type": "select",
+      "options": "shift",
+      "width": 150
+    },
+    {
+      "field": "operator",
+      "header": "سرشیفت",
+      "type": "text",
+      "minWidth": 150,
+      "width": 150
+    },
+    {
+      "field": "output",
+      "header": "تولید (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "waste",
+      "header": "ضایعات (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "downtime",
+      "header": "توقف (دقیقه)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

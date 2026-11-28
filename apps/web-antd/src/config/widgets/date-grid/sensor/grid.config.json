@@ -1,0 +1,161 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "sensor",
+  "mode": "view",
+  "entity": {
+    "name": "سنسور",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "سنسور",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "name"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "normal",
+        "label": "عادی",
+        "color": "success"
+      },
+      {
+        "value": "warning",
+        "label": "هشدار",
+        "color": "warning"
+      },
+      {
+        "value": "alarm",
+        "label": "آلارم",
+        "color": "error"
+      }
+    ],
+    "unit": [
+      {
+        "value": "سنگ شکن",
+        "label": "سنگ شکن"
+      },
+      {
+        "value": "بالمیل",
+        "label": "بالمیل"
+      },
+      {
+        "value": "اسپری",
+        "label": "اسپری"
+      },
+      {
+        "value": "لعاب سازی",
+        "label": "لعاب سازی"
+      },
+      {
+        "value": "پرس و درایر",
+        "label": "پرس و درایر"
+      },
+      {
+        "value": "چاپ و لعاب",
+        "label": "چاپ و لعاب"
+      },
+      {
+        "value": "کوره",
+        "label": "کوره"
+      },
+      {
+        "value": "چمفر",
+        "label": "چمفر"
+      },
+      {
+        "value": "بسته بندی",
+        "label": "بسته بندی"
+      },
+      {
+        "value": "انبار محصول",
+        "label": "انبار محصول"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "name",
+      "header": "سنسور",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "unit",
+      "header": "واحد",
+      "type": "select",
+      "options": "unit",
+      "width": 150
+    },
+    {
+      "field": "value",
+      "header": "مقدار",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "threshold",
+      "header": "حد مجاز",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "زمان ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

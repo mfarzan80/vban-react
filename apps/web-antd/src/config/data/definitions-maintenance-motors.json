@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "definitions-maintenance-motors-0001",
+      "code": "DF-1003",
+      "title": "الکتروموتور ۷۵ کیلووات",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "امیر رحیمی",
+      "date": "2026-11-23",
+      "status": "active"
+    },
+    {
+      "id": "definitions-maintenance-motors-0002",
+      "code": "DF-1009",
+      "title": "الکتروموتور ۱۱۰ کیلووات",
+      "description": "—",
+      "active": false,
+      "creator": "جواد رحیمی",
+      "date": "2026-06-09",
+      "status": "active"
+    },
+    {
+      "id": "definitions-maintenance-motors-0003",
+      "code": "DF-1018",
+      "title": "گیربکس پرس",
+      "description": "—",
+      "active": true,
+      "creator": "نرگس زمانی",
+      "date": "2026-11-25",
+      "status": "active"
+    },
+    {
+      "id": "definitions-maintenance-motors-0004",
+      "code": "DF-1025",
+      "title": "موتور فن کوره",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "الهام موسوی",
+      "date": "2026-11-09",
+      "status": "inactive"
+    }
+  ]
+}

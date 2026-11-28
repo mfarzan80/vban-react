@@ -1,0 +1,119 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "webservice",
+  "mode": "view",
+  "entity": {
+    "name": "وب سرویس",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "وب سرویس",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "name",
+        "endpoint"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "up",
+        "label": "فعال",
+        "color": "success"
+      },
+      {
+        "value": "slow",
+        "label": "کند",
+        "color": "warning"
+      },
+      {
+        "value": "down",
+        "label": "قطع",
+        "color": "error"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "name",
+      "header": "سرویس",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 160
+    },
+    {
+      "field": "endpoint",
+      "header": "آدرس",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "calls",
+      "header": "تعداد فراخوانی",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "latency",
+      "header": "میانگین پاسخ (ms)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

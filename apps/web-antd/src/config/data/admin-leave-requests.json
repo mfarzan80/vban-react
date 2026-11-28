@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "admin-leave-requests-0001",
+      "code": "LV-1002",
+      "employee": "محمد محمدی",
+      "dept": "آزمایشگاه",
+      "kind": "استحقاقی",
+      "days": 3,
+      "date": "2026-10-28",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0002",
+      "code": "LV-1008",
+      "employee": "امیر صادقی",
+      "dept": "اداری",
+      "kind": "استحقاقی",
+      "days": 6,
+      "date": "2026-11-27",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0003",
+      "code": "LV-1015",
+      "employee": "نرگس طاهری",
+      "dept": "انبار",
+      "kind": "استحقاقی",
+      "days": 8,
+      "date": "2026-09-07",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0004",
+      "code": "LV-1025",
+      "employee": "مهدی موسوی",
+      "dept": "مالی",
+      "kind": "آف",
+      "days": 1,
+      "date": "2026-11-12",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0005",
+      "code": "LV-1031",
+      "employee": "پرویز طاهری",
+      "dept": "تولید",
+      "kind": "استعلاجی",
+      "days": 4,
+      "date": "2026-11-14",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0006",
+      "code": "LV-1037",
+      "employee": "لیلا طاهری",
+      "dept": "بازرگانی",
+      "kind": "استحقاقی",
+      "days": 6,
+      "date": "2026-06-20",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0007",
+      "code": "LV-1042",
+      "employee": "یاسر حسینی",
+      "dept": "بازرگانی",
+      "kind": "ساعتی",
+      "days": 1,
+      "date": "2026-10-13",
+      "status": "review"
+    },
+    {
+      "id": "admin-leave-requests-0008",
+      "code": "LV-1050",
+      "employee": "پرویز محمدی",
+      "dept": "اداری",
+      "kind": "ساعتی",
+      "days": 8,
+      "date": "2026-11-13",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0009",
+      "code": "LV-1057",
+      "employee": "یاسر حسینی",
+      "dept": "فروش",
+      "kind": "ساعتی",
+      "days": 7,
+      "date": "2026-09-17",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0010",
+      "code": "LV-1063",
+      "employee": "حمید صادقی",
+      "dept": "نگهبانی",
+      "kind": "استحقاقی",
+      "days": 9,
+      "date": "2026-10-14",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0011",
+      "code": "LV-1074",
+      "employee": "علی فرهادی",
+      "dept": "انبار",
+      "kind": "استحقاقی",
+      "days": 7,
+      "date": "2026-11-24",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0012",
+      "code": "LV-1078",
+      "employee": "رضا محمدی",
+      "dept": "مالی",
+      "kind": "ساعتی",
+      "days": 9,
+      "date": "2026-10-24",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0013",
+      "code": "LV-1084",
+      "employee": "مهدی کاظمی",
+      "dept": "بازرگانی",
+      "kind": "استحقاقی",
+      "days": 3,
+      "date": "2026-11-01",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0014",
+      "code": "LV-1093",
+      "employee": "نرگس کاظمی",
+      "dept": "مالی",
+      "kind": "ساعتی",
+      "days": 6,
+      "date": "2026-09-19",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0015",
+      "code": "LV-1100",
+      "employee": "کاوه اکبری",
+      "dept": "تولید",
+      "kind": "ساعتی",
+      "days": 6,
+      "date": "2026-10-29",
+      "status": "review"
+    },
+    {
+      "id": "admin-leave-requests-0016",
+      "code": "LV-1110",
+      "employee": "رضا شریفی",
+      "dept": "نگهبانی",
+      "kind": "ساعتی",
+      "days": 5,
+      "date": "2026-11-16",
+      "status": "review"
+    },
+    {
+      "id": "admin-leave-requests-0017",
+      "code": "LV-1112",
+      "employee": "نازنین طاهری",
+      "dept": "تولید",
+      "kind": "بدون حقوق",
+      "days": 5,
+      "date": "2026-10-26",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0018",
+      "code": "LV-1120",
+      "employee": "رضا کریمی",
+      "dept": "کنترل کیفیت",
+      "kind": "آف",
+      "days": 2,
+      "date": "2026-09-30",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0019",
+      "code": "LV-1132",
+      "employee": "جواد اکبری",
+      "dept": "فنی",
+      "kind": "بدون حقوق",
+      "days": 6,
+      "date": "2026-11-26",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0020",
+      "code": "LV-1138",
+      "employee": "یاسر اکبری",
+      "dept": "کنترل کیفیت",
+      "kind": "بدون حقوق",
+      "days": 7,
+      "date": "2026-07-11",
+      "status": "review"
+    },
+    {
+      "id": "admin-leave-requests-0021",
+      "code": "LV-1146",
+      "employee": "مریم فرهادی",
+      "dept": "بازرگانی",
+      "kind": "استحقاقی",
+      "days": 7,
+      "date": "2026-09-24",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0022",
+      "code": "LV-1152",
+      "employee": "سارا عباسی",
+      "dept": "نگهبانی",
+      "kind": "استحقاقی",
+      "days": 10,
+      "date": "2026-10-06",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0023",
+      "code": "LV-1155",
+      "employee": "مجید کریمی",
+      "dept": "نگهبانی",
+      "kind": "آف",
+      "days": 6,
+      "date": "2026-11-15",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0024",
+      "code": "LV-1161",
+      "employee": "سارا سلطانی",
+      "dept": "انبار",
+      "kind": "استعلاجی",
+      "days": 7,
+      "date": "2026-10-29",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0025",
+      "code": "LV-1169",
+      "employee": "سعید طاهری",
+      "dept": "نگهبانی",
+      "kind": "استحقاقی",
+      "days": 8,
+      "date": "2026-10-14",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0026",
+      "code": "LV-1181",
+      "employee": "مینا جعفری",
+      "dept": "انبار",
+      "kind": "بدون حقوق",
+      "days": 1,
+      "date": "2026-09-05",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0027",
+      "code": "LV-1186",
+      "employee": "الهام رضایی",
+      "dept": "مالی",
+      "kind": "ساعتی",
+      "days": 3,
+      "date": "2026-10-19",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0028",
+      "code": "LV-1195",
+      "employee": "مریم نوری",
+      "dept": "بازرگانی",
+      "kind": "آف",
+      "days": 6,
+      "date": "2026-09-28",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0029",
+      "code": "LV-1198",
+      "employee": "حسین عباسی",
+      "dept": "اداری",
+      "kind": "بدون حقوق",
+      "days": 5,
+      "date": "2026-11-13",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0030",
+      "code": "LV-1205",
+      "employee": "امیر جعفری",
+      "dept": "مالی",
+      "kind": "بدون حقوق",
+      "days": 3,
+      "date": "2026-10-26",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0031",
+      "code": "LV-1216",
+      "employee": "زهرا طاهری",
+      "dept": "مالی",
+      "kind": "ساعتی",
+      "days": 9,
+      "date": "2026-11-12",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0032",
+      "code": "LV-1218",
+      "employee": "الهام موسوی",
+      "dept": "نگهبانی",
+      "kind": "استعلاجی",
+      "days": 10,
+      "date": "2026-11-05",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0033",
+      "code": "LV-1224",
+      "employee": "مریم زمانی",
+      "dept": "انبار",
+      "kind": "ساعتی",
+      "days": 5,
+      "date": "2026-06-24",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0034",
+      "code": "LV-1234",
+      "employee": "مریم عباسی",
+      "dept": "کنترل کیفیت",
+      "kind": "ساعتی",
+      "days": 8,
+      "date": "2026-08-18",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0035",
+      "code": "LV-1242",
+      "employee": "نرگس کریمی",
+      "dept": "آزمایشگاه",
+      "kind": "ساعتی",
+      "days": 6,
+      "date": "2026-11-18",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0036",
+      "code": "LV-1249",
+      "employee": "بهاره زمانی",
+      "dept": "فنی",
+      "kind": "بدون حقوق",
+      "days": 9,
+      "date": "2026-08-15",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0037",
+      "code": "LV-1252",
+      "employee": "سارا طاهری",
+      "dept": "نگهبانی",
+      "kind": "ساعتی",
+      "days": 8,
+      "date": "2026-11-16",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0038",
+      "code": "LV-1263",
+      "employee": "امیر محمدی",
+      "dept": "آزمایشگاه",
+      "kind": "بدون حقوق",
+      "days": 7,
+      "date": "2026-11-22",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0039",
+      "code": "LV-1266",
+      "employee": "شیما صادقی",
+      "dept": "اداری",
+      "kind": "بدون حقوق",
+      "days": 10,
+      "date": "2026-08-03",
+      "status": "review"
+    },
+    {
+      "id": "admin-leave-requests-0040",
+      "code": "LV-1273",
+      "employee": "سارا رضایی",
+      "dept": "کنترل کیفیت",
+      "kind": "ساعتی",
+      "days": 7,
+      "date": "2026-10-29",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-leave-requests-0041",
+      "code": "LV-1281",
+      "employee": "مینا رحیمی",
+      "dept": "تولید",
+      "kind": "بدون حقوق",
+      "days": 5,
+      "date": "2026-09-28",
+      "status": "review"
+    },
+    {
+      "id": "admin-leave-requests-0042",
+      "code": "LV-1291",
+      "employee": "سارا رضایی",
+      "dept": "تولید",
+      "kind": "استحقاقی",
+      "days": 6,
+      "date": "2026-10-29",
+      "status": "pending"
+    },
+    {
+      "id": "admin-leave-requests-0043",
+      "code": "LV-1294",
+      "employee": "سعید رضایی",
+      "dept": "مالی",
+      "kind": "آف",
+      "days": 4,
+      "date": "2026-06-20",
+      "status": "approved"
+    },
+    {
+      "id": "admin-leave-requests-0044",
+      "code": "LV-1303",
+      "employee": "مهدی موسوی",
+      "dept": "فروش",
+      "kind": "آف",
+      "days": 5,
+      "date": "2026-10-14",
+      "status": "review"
+    },
+    {
+      "id": "admin-leave-requests-0045",
+      "code": "LV-1308",
+      "employee": "علی طاهری",
+      "dept": "فروش",
+      "kind": "ساعتی",
+      "days": 3,
+      "date": "2026-07-27",
+      "status": "rejected"
+    }
+  ]
+}

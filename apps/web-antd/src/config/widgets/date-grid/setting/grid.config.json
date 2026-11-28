@@ -1,0 +1,130 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "setting",
+  "mode": "view",
+  "entity": {
+    "name": "تنظیم",
+    "idField": "id",
+    "titleField": "title"
+  },
+  "page": {
+    "title": "تنظیم",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "title",
+        "value",
+        "updatedBy"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "active",
+        "label": "فعال",
+        "color": "success"
+      },
+      {
+        "value": "inactive",
+        "label": "غیرفعال",
+        "color": "default"
+      }
+    ],
+    "kind": [
+      {
+        "value": "عددی",
+        "label": "عددی"
+      },
+      {
+        "value": "متنی",
+        "label": "متنی"
+      },
+      {
+        "value": "بلی/خیر",
+        "label": "بلی/خیر"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "title",
+      "header": "عنوان",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "value",
+      "header": "مقدار",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "kind",
+      "header": "نوع",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "updatedBy",
+      "header": "آخرین ویرایش توسط",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "آخرین تغییر",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "data-changes.schema.json",
+  "title": "Data changes",
+  "description": "تغییرات روی دیتا: افزوده، ویرایش‌شده، حذف‌شده و جابجایی. همان شکل payload ثبت تغییرات. مستندات: docs/data-changes.md",
+  "type": "object",
+  "additionalProperties": false,
+  "definitions": {
+    "rowId": { "type": "string", "minLength": 1 },
+    "after": { "type": ["string", "null"], "minLength": 1 }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "added": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["row"],
+        "properties": {
+          "row": { "type": "object", "required": ["id"], "properties": { "id": { "$ref": "#/definitions/rowId" } } },
+          "after": { "$ref": "#/definitions/after" },
+          "position": { "enum": ["start", "end"] }
+        },
+        "not": { "required": ["after", "position"] }
+      }
+    },
+    "updated": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "fields"],
+        "properties": {
+          "id": { "$ref": "#/definitions/rowId" },
+          "fields": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["to"],
+              "properties": { "from": {}, "to": {} }
+            }
+          }
+        }
+      }
+    },
+    "removed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id"],
+        "properties": { "id": { "$ref": "#/definitions/rowId" } }
+      }
+    },
+    "moved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "after"],
+        "properties": { "id": { "$ref": "#/definitions/rowId" }, "after": { "$ref": "#/definitions/after" } }
+      }
+    }
+  }
+}

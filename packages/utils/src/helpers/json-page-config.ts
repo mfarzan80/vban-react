@@ -58,17 +58,9 @@ function fields(value: unknown, path: string, rules: Record<string, Validate>) {
   return true;
 }
 
-function blocks(value: unknown, path: string) {
-  const ids = new Set<string>();
-  return list((block, blockPath) => {
-    if (!validateBlock(block, blockPath)) return false;
-    if (isObject(block) && typeof block.id === 'string') {
-      if (ids.has(block.id)) invalid(`${blockPath}.id`);
-      ids.add(block.id);
-    }
-    return true;
-  })(value, path);
-}
+const isSpan = oneOf(1, 2, 3, 4);
+const isLength = (value: unknown) => (isNumber(value) && (value as number) > 0) || (isText(value) && /^\d+(?:\.\d+)?(?:px|rem|em|vh|%)$/.test(value as string));
+const isSlug = (value: unknown) => typeof value === 'string' && /^[a-z0-9]+(?:[-_][a-z0-9]+)*$/i.test(value);
 
 const actionFields = {
   href: isActionHref,
@@ -77,51 +69,45 @@ const actionFields = {
   variant: optional(oneOf('default', 'primary', 'text')),
 };
 
-const blockFields: Record<string, Record<string, Validate>> = {
-  alert: { description: optional(isString), title: isText, tone: optional(oneOf('error', 'info', 'success', 'warning')) },
-  button: actionFields,
-  card: { children: blocks, title: optional(isText) },
-  custom: { component: isText, props: optional(isObject) },
-  grid: { children: blocks, columns: optional(oneOf(1, 2, 3, 4)) },
-  input: { defaultValue: optional(isString), label: isText, placeholder: optional(isString) },
-  statistic: { icon: optional(isIcon), title: isText, value: (value) => isNumber(value) || isString(value) },
-  table: {
-    columns: list((value, path) => fields(value, path, {
-      field: isText,
-      format: optional(oneOf('date', 'dateTime')),
-      title: isText,
-    })),
-    rows: list((value) => isObject(value) && Object.values(value).every(
-      (cell) => cell === null || isBoolean(cell) || isNumber(cell) || isString(cell),
-    )),
-  },
-  text: { text: isText, variant: optional(oneOf('heading', 'muted', 'paragraph')) },
+const widgetFields: Record<string, Validate> = {
+  className: optional(isString),
+  data: optional(isSlug),
+  height: optional(isLength),
+  id: isSlug,
+  preset: optional(isSlug),
+  props: optional(isObject),
+  span: optional(isSpan),
+  syncRangeWith: optional(isSlug),
+  type: isSlug,
 };
 
-function validateBlock(value: unknown, path: string) {
-  if (!isObject(value) || typeof value.type !== 'string' || !Object.hasOwn(blockFields, value.type)) {
-    return invalid(`${path}.type`);
-  }
-  return fields(value, path, {
-    ...blockFields[value.type],
-    className: optional(isString),
-    id: optional(isText),
-    type: isText,
+function layout(value: unknown, path: string) {
+  if (!fields(value, path, {
+    column: list((widget, widgetPath) => fields(widget, widgetPath, widgetFields)),
+    columns: optional(isSpan),
+    gap: optional((gap) => isNumber(gap) && (gap as number) >= 0),
+  })) return false;
+  const widgets = (value as { column: { id: string; syncRangeWith?: string }[] }).column;
+  const ids = new Set<string>();
+  widgets.forEach((widget, index) => {
+    if (ids.has(widget.id)) invalid(`${path}.column[${index}].id`);
+    ids.add(widget.id);
   });
+  widgets.forEach((widget, index) => {
+    if (widget.syncRangeWith !== undefined && (widget.syncRangeWith === widget.id || !ids.has(widget.syncRangeWith))) {
+      invalid(`${path}.column[${index}].syncRangeWith`);
+    }
+  });
+  return true;
 }
 
 function parseJsonPage(value: unknown, path: string): JsonPageConfig {
   if (!fields(value, path, {
     actions: optional(list((item, itemPath) => fields(item, itemPath, actionFields))),
-    autoContentHeight: optional(isBoolean),
-    blocks: optional(blocks),
     className: optional(isString),
-    contentClass: optional(isString),
     description: optional(isString),
-    footer: optional(blocks),
-    footerClass: optional(isString),
-    headerClass: optional(isString),
     icon: optional(isIcon),
+    layout: optional(layout),
     showHeader: optional(isBoolean),
     title: optional(isText),
   })) invalid(path);

@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "admin-personnel-contracts-0001",
+      "code": "CT-1005",
+      "party": "پیمانکاری کریمی",
+      "kind": "آزمایشی",
+      "months": 3,
+      "amount": 2630500000,
+      "date": "2026-10-03",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0002",
+      "code": "CT-1013",
+      "party": "پیمانکاری احمدی",
+      "kind": "خدماتی",
+      "months": 7,
+      "amount": 3197200000,
+      "date": "2026-07-24",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0003",
+      "code": "CT-1015",
+      "party": "امیر رضایی",
+      "kind": "کار معین",
+      "months": 7,
+      "amount": 1650600000,
+      "date": "2026-09-02",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0004",
+      "code": "CT-1024",
+      "party": "پیمانکاری رحیمی",
+      "kind": "خدماتی",
+      "months": 20,
+      "amount": 1915800000,
+      "date": "2026-08-21",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0005",
+      "code": "CT-1029",
+      "party": "نرگس قاسمی",
+      "kind": "خدماتی",
+      "months": 6,
+      "amount": 3090400000,
+      "date": "2026-06-18",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0006",
+      "code": "CT-1041",
+      "party": "پیمانکاری عباسی",
+      "kind": "کار معین",
+      "months": 4,
+      "amount": 1616200000,
+      "date": "2026-11-21",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0007",
+      "code": "CT-1045",
+      "party": "پیمانکاری شریفی",
+      "kind": "خدماتی",
+      "months": 8,
+      "amount": 1079400000,
+      "date": "2026-11-23",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0008",
+      "code": "CT-1049",
+      "party": "علی شریفی",
+      "kind": "خدماتی",
+      "months": 17,
+      "amount": 1341000000,
+      "date": "2026-10-17",
+      "status": "draft"
+    },
+    {
+      "id": "admin-personnel-contracts-0009",
+      "code": "CT-1057",
+      "party": "پیمانکاری سلطانی",
+      "kind": "کار معین",
+      "months": 24,
+      "amount": 935900000,
+      "date": "2026-11-17",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0010",
+      "code": "CT-1063",
+      "party": "پیمانکاری عباسی",
+      "kind": "کار معین",
+      "months": 20,
+      "amount": 4019900000,
+      "date": "2026-10-23",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0011",
+      "code": "CT-1070",
+      "party": "پیمانکاری احمدی",
+      "kind": "کار معین",
+      "months": 16,
+      "amount": 3466800000,
+      "date": "2026-07-19",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0012",
+      "code": "CT-1077",
+      "party": "پیمانکاری رضایی",
+      "kind": "آزمایشی",
+      "months": 13,
+      "amount": 3512000000,
+      "date": "2026-08-06",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0013",
+      "code": "CT-1089",
+      "party": "کاوه طاهری",
+      "kind": "خدماتی",
+      "months": 16,
+      "amount": 2836100000,
+      "date": "2026-09-28",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0014",
+      "code": "CT-1091",
+      "party": "مریم قاسمی",
+      "kind": "خدماتی",
+      "months": 14,
+      "amount": 2967200000,
+      "date": "2026-10-25",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0015",
+      "code": "CT-1098",
+      "party": "پیمانکاری جعفری",
+      "kind": "کار معین",
+      "months": 12,
+      "amount": 3002400000,
+      "date": "2026-08-26",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0016",
+      "code": "CT-1111",
+      "party": "الهام عباسی",
+      "kind": "کار معین",
+      "months": 18,
+      "amount": 4591100000,
+      "date": "2026-11-24",
+      "status": "draft"
+    },
+    {
+      "id": "admin-personnel-contracts-0017",
+      "code": "CT-1118",
+      "party": "لیلا فرهادی",
+      "kind": "خدماتی",
+      "months": 18,
+      "amount": 4853800000,
+      "date": "2026-10-05",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0018",
+      "code": "CT-1121",
+      "party": "نرگس قاسمی",
+      "kind": "پیمانی",
+      "months": 11,
+      "amount": 63300000,
+      "date": "2026-08-13",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0019",
+      "code": "CT-1127",
+      "party": "سعید نوری",
+      "kind": "خدماتی",
+      "months": 19,
+      "amount": 762700000,
+      "date": "2026-09-11",
+      "status": "draft"
+    },
+    {
+      "id": "admin-personnel-contracts-0020",
+      "code": "CT-1136",
+      "party": "پیمانکاری نوری",
+      "kind": "خدماتی",
+      "months": 20,
+      "amount": 1978600000,
+      "date": "2026-09-01",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0021",
+      "code": "CT-1143",
+      "party": "پیمانکاری یزدانی",
+      "kind": "کار معین",
+      "months": 16,
+      "amount": 2636500000,
+      "date": "2026-07-21",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0022",
+      "code": "CT-1148",
+      "party": "فاطمه احمدی",
+      "kind": "خدماتی",
+      "months": 16,
+      "amount": 4623000000,
+      "date": "2026-08-18",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0023",
+      "code": "CT-1158",
+      "party": "مریم طاهری",
+      "kind": "پیمانی",
+      "months": 11,
+      "amount": 2896400000,
+      "date": "2026-11-04",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0024",
+      "code": "CT-1162",
+      "party": "یاسر نوری",
+      "kind": "خدماتی",
+      "months": 11,
+      "amount": 3435200000,
+      "date": "2026-09-23",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0025",
+      "code": "CT-1169",
+      "party": "جواد رضایی",
+      "kind": "آزمایشی",
+      "months": 20,
+      "amount": 3847300000,
+      "date": "2026-10-26",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0026",
+      "code": "CT-1179",
+      "party": "پیمانکاری احمدی",
+      "kind": "کار معین",
+      "months": 22,
+      "amount": 4128100000,
+      "date": "2026-11-15",
+      "status": "draft"
+    },
+    {
+      "id": "admin-personnel-contracts-0027",
+      "code": "CT-1183",
+      "party": "پیمانکاری کریمی",
+      "kind": "پیمانی",
+      "months": 12,
+      "amount": 2099500000,
+      "date": "2026-11-20",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0028",
+      "code": "CT-1190",
+      "party": "پیمانکاری فرهادی",
+      "kind": "آزمایشی",
+      "months": 13,
+      "amount": 2732600000,
+      "date": "2026-10-24",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0029",
+      "code": "CT-1196",
+      "party": "پیمانکاری فرهادی",
+      "kind": "خدماتی",
+      "months": 3,
+      "amount": 428600000,
+      "date": "2026-11-21",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0030",
+      "code": "CT-1204",
+      "party": "علی فرهادی",
+      "kind": "آزمایشی",
+      "months": 22,
+      "amount": 1444900000,
+      "date": "2026-10-30",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0031",
+      "code": "CT-1212",
+      "party": "مجید اکبری",
+      "kind": "پیمانی",
+      "months": 13,
+      "amount": 2760000000,
+      "date": "2026-10-04",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0032",
+      "code": "CT-1217",
+      "party": "پرویز احمدی",
+      "kind": "خدماتی",
+      "months": 20,
+      "amount": 450800000,
+      "date": "2026-11-27",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0033",
+      "code": "CT-1224",
+      "party": "پیمانکاری زمانی",
+      "kind": "کار معین",
+      "months": 8,
+      "amount": 2688600000,
+      "date": "2026-09-07",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0034",
+      "code": "CT-1231",
+      "party": "پیمانکاری عباسی",
+      "kind": "کار معین",
+      "months": 10,
+      "amount": 2106600000,
+      "date": "2026-07-03",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0035",
+      "code": "CT-1241",
+      "party": "فاطمه طاهری",
+      "kind": "خدماتی",
+      "months": 7,
+      "amount": 2914500000,
+      "date": "2026-09-30",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0036",
+      "code": "CT-1249",
+      "party": "پیمانکاری صادقی",
+      "kind": "آزمایشی",
+      "months": 20,
+      "amount": 483000000,
+      "date": "2026-10-31",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0037",
+      "code": "CT-1254",
+      "party": "مهدی محمدی",
+      "kind": "پیمانی",
+      "months": 24,
+      "amount": 4964700000,
+      "date": "2026-10-18",
+      "status": "draft"
+    },
+    {
+      "id": "admin-personnel-contracts-0038",
+      "code": "CT-1261",
+      "party": "پیمانکاری سلطانی",
+      "kind": "خدماتی",
+      "months": 15,
+      "amount": 1859300000,
+      "date": "2026-11-16",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0039",
+      "code": "CT-1272",
+      "party": "زهرا قاسمی",
+      "kind": "خدماتی",
+      "months": 18,
+      "amount": 1582200000,
+      "date": "2026-10-29",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0040",
+      "code": "CT-1278",
+      "party": "پیمانکاری نوری",
+      "kind": "کار معین",
+      "months": 22,
+      "amount": 2230000000,
+      "date": "2026-10-05",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0041",
+      "code": "CT-1285",
+      "party": "فاطمه نوری",
+      "kind": "خدماتی",
+      "months": 8,
+      "amount": 4424400000,
+      "date": "2026-07-22",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0042",
+      "code": "CT-1293",
+      "party": "حمید موسوی",
+      "kind": "آزمایشی",
+      "months": 14,
+      "amount": 1625000000,
+      "date": "2026-09-13",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0043",
+      "code": "CT-1296",
+      "party": "رضا احمدی",
+      "kind": "پیمانی",
+      "months": 12,
+      "amount": 1855600000,
+      "date": "2026-11-28",
+      "status": "expired"
+    },
+    {
+      "id": "admin-personnel-contracts-0044",
+      "code": "CT-1301",
+      "party": "پیمانکاری عباسی",
+      "kind": "آزمایشی",
+      "months": 17,
+      "amount": 450700000,
+      "date": "2026-10-13",
+      "status": "active"
+    },
+    {
+      "id": "admin-personnel-contracts-0045",
+      "code": "CT-1314",
+      "party": "پیمانکاری کاظمی",
+      "kind": "کار معین",
+      "months": 11,
+      "amount": 859700000,
+      "date": "2026-09-02",
+      "status": "active"
+    }
+  ]
+}

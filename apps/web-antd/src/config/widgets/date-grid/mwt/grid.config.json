@@ -1,0 +1,124 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "mwt",
+  "mode": "view",
+  "entity": {
+    "name": "گزارش MWT",
+    "idField": "id",
+    "titleField": "equipment"
+  },
+  "page": {
+    "title": "گزارش MWT",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "equipment"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "normal",
+        "label": "مطلوب",
+        "color": "success"
+      },
+      {
+        "value": "warning",
+        "label": "نیازمند توجه",
+        "color": "warning"
+      },
+      {
+        "value": "critical",
+        "label": "بحرانی",
+        "color": "error"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "equipment",
+      "header": "تجهیز",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "failures",
+      "header": "تعداد خرابی",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "mttr",
+      "header": "MTTR (ساعت)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "mwt",
+      "header": "MWT (ساعت)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "downtime",
+      "header": "توقف (ساعت)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

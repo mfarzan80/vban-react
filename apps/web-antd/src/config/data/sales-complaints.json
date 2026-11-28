@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "sales-complaints-0001",
+      "code": "CP-1000",
+      "customer": "نمایندگی تهران‌شرق",
+      "product": "سرامیک کف نگین",
+      "kind": "اختلاف رنگ",
+      "quantity": 257,
+      "date": "2026-10-26",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0002",
+      "code": "CP-1008",
+      "customer": "صنایع خاک چینی",
+      "product": "کاشی هایلایت ترمه",
+      "kind": "اختلاف رنگ",
+      "quantity": 67,
+      "date": "2026-11-21",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0003",
+      "code": "CP-1019",
+      "customer": "پالت‌سازی آذر",
+      "product": "کاشی هایلایت ترمه",
+      "kind": "اختلاف رنگ",
+      "quantity": 346,
+      "date": "2026-11-07",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0004",
+      "code": "CP-1021",
+      "customer": "بازرگانی نوین",
+      "product": "پرسلان مرمر سفید",
+      "kind": "اختلاف رنگ",
+      "quantity": 65,
+      "date": "2026-10-13",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0005",
+      "code": "CP-1034",
+      "customer": "فروشگاه کاشی مهر",
+      "product": "سرامیک کف نگین",
+      "kind": "کسری بار",
+      "quantity": 101,
+      "date": "2026-10-04",
+      "status": "review"
+    },
+    {
+      "id": "sales-complaints-0006",
+      "code": "CP-1038",
+      "customer": "نمایندگی تهران‌شرق",
+      "product": "پرسلان طوسی مات",
+      "kind": "شکستگی",
+      "quantity": 270,
+      "date": "2026-11-07",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0007",
+      "code": "CP-1046",
+      "customer": "تجارت سپهر",
+      "product": "کاشی دیواری آلما",
+      "kind": "تأخیر ارسال",
+      "quantity": 313,
+      "date": "2026-11-23",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0008",
+      "code": "CP-1054",
+      "customer": "بازرگانی نوین",
+      "product": "کاشی استخری آبی",
+      "kind": "اختلاف ابعاد",
+      "quantity": 64,
+      "date": "2026-11-02",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0009",
+      "code": "CP-1058",
+      "customer": "صنایع خاک چینی",
+      "product": "کاشی سفید براق",
+      "kind": "اختلاف رنگ",
+      "quantity": 189,
+      "date": "2026-11-19",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0010",
+      "code": "CP-1069",
+      "customer": "معدن سیلیس یزد",
+      "product": "پرسلان طوسی مات",
+      "kind": "تأخیر ارسال",
+      "quantity": 340,
+      "date": "2026-11-24",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0011",
+      "code": "CP-1075",
+      "customer": "معدن سیلیس یزد",
+      "product": "کاشی سفید براق",
+      "kind": "اختلاف رنگ",
+      "quantity": 116,
+      "date": "2026-08-11",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0012",
+      "code": "CP-1079",
+      "customer": "لعاب گستر",
+      "product": "کاشی استخری آبی",
+      "kind": "اختلاف ابعاد",
+      "quantity": 138,
+      "date": "2026-10-02",
+      "status": "review"
+    },
+    {
+      "id": "sales-complaints-0013",
+      "code": "CP-1090",
+      "customer": "حمل‌ونقل آسیا",
+      "product": "پرسلان ونیز",
+      "kind": "شکستگی",
+      "quantity": 233,
+      "date": "2026-11-04",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0014",
+      "code": "CP-1095",
+      "customer": "بازرگانی نوین",
+      "product": "کاشی استخری آبی",
+      "kind": "تأخیر ارسال",
+      "quantity": 277,
+      "date": "2026-08-11",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0015",
+      "code": "CP-1098",
+      "customer": "صنایع خاک چینی",
+      "product": "کاشی دیواری آلما",
+      "kind": "تأخیر ارسال",
+      "quantity": 196,
+      "date": "2026-09-15",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0016",
+      "code": "CP-1108",
+      "customer": "بسته‌بندی ایرانیان",
+      "product": "پرسلان مرمر سفید",
+      "kind": "اختلاف ابعاد",
+      "quantity": 176,
+      "date": "2026-11-24",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0017",
+      "code": "CP-1114",
+      "customer": "معدن سیلیس یزد",
+      "product": "کاشی استخری آبی",
+      "kind": "شکستگی",
+      "quantity": 93,
+      "date": "2026-10-10",
+      "status": "review"
+    },
+    {
+      "id": "sales-complaints-0018",
+      "code": "CP-1120",
+      "customer": "سرامیک پارس",
+      "product": "سرامیک پله",
+      "kind": "اختلاف ابعاد",
+      "quantity": 293,
+      "date": "2026-11-15",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0019",
+      "code": "CP-1127",
+      "customer": "مصالح ساختمانی امید",
+      "product": "سرامیک طرح چوب",
+      "kind": "اختلاف رنگ",
+      "quantity": 195,
+      "date": "2026-09-26",
+      "status": "review"
+    },
+    {
+      "id": "sales-complaints-0020",
+      "code": "CP-1134",
+      "customer": "صنایع خاک چینی",
+      "product": "سرامیک پله",
+      "kind": "شکستگی",
+      "quantity": 76,
+      "date": "2026-11-12",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0021",
+      "code": "CP-1145",
+      "customer": "پالت‌سازی آذر",
+      "product": "سرامیک پله",
+      "kind": "شکستگی",
+      "quantity": 60,
+      "date": "2026-10-15",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0022",
+      "code": "CP-1149",
+      "customer": "بسته‌بندی ایرانیان",
+      "product": "کاشی دیواری آلما",
+      "kind": "تأخیر ارسال",
+      "quantity": 101,
+      "date": "2026-10-01",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0023",
+      "code": "CP-1159",
+      "customer": "تجارت سپهر",
+      "product": "کاشی استخری آبی",
+      "kind": "کسری بار",
+      "quantity": 386,
+      "date": "2026-11-06",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0024",
+      "code": "CP-1164",
+      "customer": "معدن سیلیس یزد",
+      "product": "پرسلان مرمر سفید",
+      "kind": "تأخیر ارسال",
+      "quantity": 44,
+      "date": "2026-11-28",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0025",
+      "code": "CP-1170",
+      "customer": "فروشگاه کاشی مهر",
+      "product": "سرامیک طرح چوب",
+      "kind": "شکستگی",
+      "quantity": 219,
+      "date": "2026-10-23",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0026",
+      "code": "CP-1176",
+      "customer": "معدن سیلیس یزد",
+      "product": "سرامیک طرح چوب",
+      "kind": "شکستگی",
+      "quantity": 168,
+      "date": "2026-10-29",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0027",
+      "code": "CP-1182",
+      "customer": "لعاب گستر",
+      "product": "کاشی دیواری آلما",
+      "kind": "اختلاف رنگ",
+      "quantity": 10,
+      "date": "2026-07-25",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0028",
+      "code": "CP-1190",
+      "customer": "معدن سیلیس یزد",
+      "product": "پرسلان طوسی مات",
+      "kind": "اختلاف رنگ",
+      "quantity": 174,
+      "date": "2026-08-15",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0029",
+      "code": "CP-1198",
+      "customer": "گروه صنعتی کیان",
+      "product": "کاشی دیواری آلما",
+      "kind": "اختلاف رنگ",
+      "quantity": 299,
+      "date": "2026-11-05",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0030",
+      "code": "CP-1205",
+      "customer": "سرامیک پارس",
+      "product": "سرامیک پله",
+      "kind": "اختلاف رنگ",
+      "quantity": 196,
+      "date": "2026-09-21",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0031",
+      "code": "CP-1213",
+      "customer": "کاشی آریا",
+      "product": "کاشی هایلایت ترمه",
+      "kind": "شکستگی",
+      "quantity": 263,
+      "date": "2026-07-08",
+      "status": "review"
+    },
+    {
+      "id": "sales-complaints-0032",
+      "code": "CP-1223",
+      "customer": "کاشی آریا",
+      "product": "سرامیک پله",
+      "kind": "شکستگی",
+      "quantity": 87,
+      "date": "2026-10-16",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0033",
+      "code": "CP-1224",
+      "customer": "پخش البرز",
+      "product": "سرامیک کف نگین",
+      "kind": "شکستگی",
+      "quantity": 396,
+      "date": "2026-10-02",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0034",
+      "code": "CP-1235",
+      "customer": "پالت‌سازی آذر",
+      "product": "کاشی استخری آبی",
+      "kind": "شکستگی",
+      "quantity": 327,
+      "date": "2026-11-27",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0035",
+      "code": "CP-1238",
+      "customer": "پخش البرز",
+      "product": "کاشی استخری آبی",
+      "kind": "اختلاف رنگ",
+      "quantity": 350,
+      "date": "2026-10-02",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0036",
+      "code": "CP-1251",
+      "customer": "کاشی آریا",
+      "product": "پرسلان ونیز",
+      "kind": "تأخیر ارسال",
+      "quantity": 57,
+      "date": "2026-08-29",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0037",
+      "code": "CP-1253",
+      "customer": "سرامیک پارس",
+      "product": "پرسلان طوسی مات",
+      "kind": "اختلاف ابعاد",
+      "quantity": 376,
+      "date": "2026-10-10",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0038",
+      "code": "CP-1265",
+      "customer": "نمایندگی تهران‌شرق",
+      "product": "کاشی دیواری آلما",
+      "kind": "شکستگی",
+      "quantity": 15,
+      "date": "2026-07-19",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0039",
+      "code": "CP-1270",
+      "customer": "مصالح ساختمانی امید",
+      "product": "کاشی هایلایت ترمه",
+      "kind": "کسری بار",
+      "quantity": 124,
+      "date": "2026-09-12",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0040",
+      "code": "CP-1274",
+      "customer": "گروه صنعتی کیان",
+      "product": "پرسلان طوسی مات",
+      "kind": "اختلاف ابعاد",
+      "quantity": 365,
+      "date": "2026-10-15",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0041",
+      "code": "CP-1286",
+      "customer": "حمل‌ونقل آسیا",
+      "product": "سرامیک طرح چوب",
+      "kind": "اختلاف رنگ",
+      "quantity": 133,
+      "date": "2026-11-17",
+      "status": "resolved"
+    },
+    {
+      "id": "sales-complaints-0042",
+      "code": "CP-1291",
+      "customer": "سرامیک پارس",
+      "product": "سرامیک پله",
+      "kind": "اختلاف رنگ",
+      "quantity": 231,
+      "date": "2026-09-23",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0043",
+      "code": "CP-1295",
+      "customer": "بسته‌بندی ایرانیان",
+      "product": "کاشی استخری آبی",
+      "kind": "کسری بار",
+      "quantity": 378,
+      "date": "2026-10-20",
+      "status": "open"
+    },
+    {
+      "id": "sales-complaints-0044",
+      "code": "CP-1307",
+      "customer": "صنایع خاک چینی",
+      "product": "پرسلان مرمر سفید",
+      "kind": "کسری بار",
+      "quantity": 220,
+      "date": "2026-11-08",
+      "status": "review"
+    },
+    {
+      "id": "sales-complaints-0045",
+      "code": "CP-1312",
+      "customer": "پالت‌سازی آذر",
+      "product": "کاشی سفید براق",
+      "kind": "اختلاف ابعاد",
+      "quantity": 98,
+      "date": "2026-11-09",
+      "status": "resolved"
+    }
+  ]
+}

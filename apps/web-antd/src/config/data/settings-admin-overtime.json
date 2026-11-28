@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "id": "settings-admin-overtime-0001",
+      "code": "ST-1004",
+      "title": "سقف اضافه کاری ماهانه (ساعت)",
+      "value": "۶۰",
+      "kind": "بلی/خیر",
+      "updatedBy": "مینا محمدی",
+      "date": "2026-06-22",
+      "status": "active"
+    },
+    {
+      "id": "settings-admin-overtime-0002",
+      "code": "ST-1007",
+      "title": "ضریب اضافه کاری تعطیل",
+      "value": "۱٫۴",
+      "kind": "بلی/خیر",
+      "updatedBy": "سعید یزدانی",
+      "date": "2026-10-10",
+      "status": "active"
+    },
+    {
+      "id": "settings-admin-overtime-0003",
+      "code": "ST-1017",
+      "title": "ثبت خودکار از حضور و غیاب",
+      "value": "خیر",
+      "kind": "متنی",
+      "updatedBy": "حمید احمدی",
+      "date": "2026-11-13",
+      "status": "inactive"
+    }
+  ]
+}

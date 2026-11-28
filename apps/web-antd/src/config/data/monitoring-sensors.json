@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "monitoring-sensors-0001",
+      "code": "SN-1004",
+      "name": "سطح مخزن دوغاب",
+      "unit": "بالمیل",
+      "value": 419,
+      "threshold": 901,
+      "date": "2026-11-25",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0002",
+      "code": "SN-1008",
+      "name": "دمای کوره ۲",
+      "unit": "انبار محصول",
+      "value": 153,
+      "threshold": 727,
+      "date": "2026-11-28",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0003",
+      "code": "SN-1014",
+      "name": "سطح مخزن دوغاب",
+      "unit": "کوره",
+      "value": 667,
+      "threshold": 589,
+      "date": "2026-11-07",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0004",
+      "code": "SN-1022",
+      "name": "دمای کوره ۱",
+      "unit": "چمفر",
+      "value": 824,
+      "threshold": 1121,
+      "date": "2026-11-20",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0005",
+      "code": "SN-1033",
+      "name": "سطح مخزن دوغاب",
+      "unit": "پرس و درایر",
+      "value": 1107,
+      "threshold": 601,
+      "date": "2026-11-26",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0006",
+      "code": "SN-1040",
+      "name": "دمای کوره ۱",
+      "unit": "چمفر",
+      "value": 677,
+      "threshold": 576,
+      "date": "2026-11-21",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0007",
+      "code": "SN-1042",
+      "name": "سطح مخزن دوغاب",
+      "unit": "پرس و درایر",
+      "value": 1045,
+      "threshold": 646,
+      "date": "2026-11-17",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0008",
+      "code": "SN-1054",
+      "name": "جریان موتور بالمیل",
+      "unit": "انبار محصول",
+      "value": 27,
+      "threshold": 110,
+      "date": "2026-11-10",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0009",
+      "code": "SN-1059",
+      "name": "دمای کوره ۲",
+      "unit": "چمفر",
+      "value": 1065,
+      "threshold": 460,
+      "date": "2026-11-06",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0010",
+      "code": "SN-1065",
+      "name": "لرزش سنگ‌شکن",
+      "unit": "کوره",
+      "value": 372,
+      "threshold": 839,
+      "date": "2026-11-27",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0011",
+      "code": "SN-1071",
+      "name": "فشار پرس ۱",
+      "unit": "لعاب سازی",
+      "value": 1058,
+      "threshold": 211,
+      "date": "2026-11-16",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0012",
+      "code": "SN-1079",
+      "name": "دمای کوره ۲",
+      "unit": "چاپ و لعاب",
+      "value": 873,
+      "threshold": 553,
+      "date": "2026-11-22",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0013",
+      "code": "SN-1085",
+      "name": "دمای درایر",
+      "unit": "لعاب سازی",
+      "value": 62,
+      "threshold": 162,
+      "date": "2026-11-24",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0014",
+      "code": "SN-1094",
+      "name": "دمای کوره ۲",
+      "unit": "سنگ شکن",
+      "value": 55,
+      "threshold": 560,
+      "date": "2026-11-10",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0015",
+      "code": "SN-1102",
+      "name": "سطح مخزن دوغاب",
+      "unit": "کوره",
+      "value": 923,
+      "threshold": 237,
+      "date": "2026-11-17",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0016",
+      "code": "SN-1111",
+      "name": "فشار پرس ۱",
+      "unit": "اسپری",
+      "value": 1010,
+      "threshold": 896,
+      "date": "2026-11-27",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0017",
+      "code": "SN-1116",
+      "name": "لرزش سنگ‌شکن",
+      "unit": "اسپری",
+      "value": 425,
+      "threshold": 836,
+      "date": "2026-11-06",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0018",
+      "code": "SN-1123",
+      "name": "دمای درایر",
+      "unit": "کوره",
+      "value": 108,
+      "threshold": 386,
+      "date": "2026-11-24",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0019",
+      "code": "SN-1127",
+      "name": "فشار پرس ۱",
+      "unit": "چمفر",
+      "value": 512,
+      "threshold": 348,
+      "date": "2026-11-24",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0020",
+      "code": "SN-1138",
+      "name": "فشار پرس ۱",
+      "unit": "لعاب سازی",
+      "value": 905,
+      "threshold": 620,
+      "date": "2026-10-31",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0021",
+      "code": "SN-1143",
+      "name": "دمای کوره ۱",
+      "unit": "چمفر",
+      "value": 904,
+      "threshold": 767,
+      "date": "2026-11-26",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0022",
+      "code": "SN-1151",
+      "name": "فشار پرس ۱",
+      "unit": "بالمیل",
+      "value": 230,
+      "threshold": 365,
+      "date": "2026-11-18",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0023",
+      "code": "SN-1157",
+      "name": "جریان موتور بالمیل",
+      "unit": "کوره",
+      "value": 237,
+      "threshold": 1064,
+      "date": "2026-11-08",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0024",
+      "code": "SN-1163",
+      "name": "فشار پرس ۱",
+      "unit": "پرس و درایر",
+      "value": 732,
+      "threshold": 415,
+      "date": "2026-11-26",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0025",
+      "code": "SN-1171",
+      "name": "دمای درایر",
+      "unit": "کوره",
+      "value": 450,
+      "threshold": 1019,
+      "date": "2026-11-26",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0026",
+      "code": "SN-1178",
+      "name": "جریان موتور بالمیل",
+      "unit": "بالمیل",
+      "value": 708,
+      "threshold": 999,
+      "date": "2026-11-18",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0027",
+      "code": "SN-1188",
+      "name": "دمای کوره ۱",
+      "unit": "لعاب سازی",
+      "value": 656,
+      "threshold": 1215,
+      "date": "2026-11-10",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0028",
+      "code": "SN-1195",
+      "name": "دمای درایر",
+      "unit": "چمفر",
+      "value": 258,
+      "threshold": 651,
+      "date": "2026-11-10",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0029",
+      "code": "SN-1199",
+      "name": "جریان موتور بالمیل",
+      "unit": "سنگ شکن",
+      "value": 65,
+      "threshold": 662,
+      "date": "2026-11-26",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0030",
+      "code": "SN-1209",
+      "name": "رطوبت اسپری",
+      "unit": "چمفر",
+      "value": 553,
+      "threshold": 904,
+      "date": "2026-11-15",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0031",
+      "code": "SN-1215",
+      "name": "لرزش سنگ‌شکن",
+      "unit": "چمفر",
+      "value": 238,
+      "threshold": 241,
+      "date": "2026-11-15",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0032",
+      "code": "SN-1220",
+      "name": "سطح مخزن دوغاب",
+      "unit": "چاپ و لعاب",
+      "value": 105,
+      "threshold": 970,
+      "date": "2026-11-26",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0033",
+      "code": "SN-1227",
+      "name": "سطح مخزن دوغاب",
+      "unit": "پرس و درایر",
+      "value": 1189,
+      "threshold": 987,
+      "date": "2026-11-25",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0034",
+      "code": "SN-1231",
+      "name": "دمای کوره ۱",
+      "unit": "کوره",
+      "value": 1192,
+      "threshold": 747,
+      "date": "2026-11-12",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0035",
+      "code": "SN-1240",
+      "name": "فشار پرس ۱",
+      "unit": "چاپ و لعاب",
+      "value": 790,
+      "threshold": 1107,
+      "date": "2026-11-18",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0036",
+      "code": "SN-1249",
+      "name": "دمای درایر",
+      "unit": "چمفر",
+      "value": 892,
+      "threshold": 934,
+      "date": "2026-11-10",
+      "status": "warning"
+    },
+    {
+      "id": "monitoring-sensors-0037",
+      "code": "SN-1256",
+      "name": "فشار پرس ۱",
+      "unit": "اسپری",
+      "value": 175,
+      "threshold": 146,
+      "date": "2026-11-21",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0038",
+      "code": "SN-1262",
+      "name": "دمای کوره ۱",
+      "unit": "انبار محصول",
+      "value": 59,
+      "threshold": 1236,
+      "date": "2026-11-19",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0039",
+      "code": "SN-1266",
+      "name": "رطوبت اسپری",
+      "unit": "اسپری",
+      "value": 254,
+      "threshold": 785,
+      "date": "2026-11-17",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0040",
+      "code": "SN-1273",
+      "name": "لرزش سنگ‌شکن",
+      "unit": "سنگ شکن",
+      "value": 228,
+      "threshold": 505,
+      "date": "2026-11-21",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0041",
+      "code": "SN-1286",
+      "name": "رطوبت اسپری",
+      "unit": "پرس و درایر",
+      "value": 239,
+      "threshold": 496,
+      "date": "2026-11-26",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0042",
+      "code": "SN-1292",
+      "name": "لرزش سنگ‌شکن",
+      "unit": "بسته بندی",
+      "value": 253,
+      "threshold": 1089,
+      "date": "2026-11-13",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0043",
+      "code": "SN-1300",
+      "name": "جریان موتور بالمیل",
+      "unit": "اسپری",
+      "value": 351,
+      "threshold": 977,
+      "date": "2026-11-22",
+      "status": "alarm"
+    },
+    {
+      "id": "monitoring-sensors-0044",
+      "code": "SN-1305",
+      "name": "رطوبت اسپری",
+      "unit": "بالمیل",
+      "value": 251,
+      "threshold": 1077,
+      "date": "2026-11-20",
+      "status": "normal"
+    },
+    {
+      "id": "monitoring-sensors-0045",
+      "code": "SN-1313",
+      "name": "رطوبت اسپری",
+      "unit": "چمفر",
+      "value": 449,
+      "threshold": 750,
+      "date": "2026-11-18",
+      "status": "warning"
+    }
+  ]
+}

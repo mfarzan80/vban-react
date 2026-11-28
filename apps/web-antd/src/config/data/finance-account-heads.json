@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "finance-account-heads-0001",
+      "code": "AC-1006",
+      "title": "صندوق",
+      "level": "کل",
+      "nature": "بستانکار",
+      "balance": 482600000,
+      "date": "2026-11-03",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0002",
+      "code": "AC-1012",
+      "title": "فروش",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 26898100000,
+      "date": "2026-03-29",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0003",
+      "code": "AC-1016",
+      "title": "بهای تمام‌شده",
+      "level": "تفصیلی",
+      "nature": "بدهکار",
+      "balance": 22930900000,
+      "date": "2025-12-19",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0004",
+      "code": "AC-1024",
+      "title": "فروش",
+      "level": "کل",
+      "nature": "بدهکار",
+      "balance": 72539100000,
+      "date": "2025-12-21",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0005",
+      "code": "AC-1029",
+      "title": "صندوق",
+      "level": "معین",
+      "nature": "بدهکار",
+      "balance": 25414600000,
+      "date": "2026-02-27",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0006",
+      "code": "AC-1037",
+      "title": "دارایی ثابت",
+      "level": "تفصیلی",
+      "nature": "بدهکار",
+      "balance": 51096700000,
+      "date": "2026-09-05",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0007",
+      "code": "AC-1042",
+      "title": "موجودی مواد",
+      "level": "تفصیلی",
+      "nature": "بدهکار",
+      "balance": 71368700000,
+      "date": "2026-06-28",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0008",
+      "code": "AC-1049",
+      "title": "هزینه انرژی",
+      "level": "کل",
+      "nature": "بستانکار",
+      "balance": 7961800000,
+      "date": "2025-11-25",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0009",
+      "code": "AC-1061",
+      "title": "دارایی ثابت",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 36300300000,
+      "date": "2026-10-11",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0010",
+      "code": "AC-1065",
+      "title": "بهای تمام‌شده",
+      "level": "کل",
+      "nature": "بستانکار",
+      "balance": 34029800000,
+      "date": "2026-06-26",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0011",
+      "code": "AC-1074",
+      "title": "حساب‌های دریافتنی",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 67455300000,
+      "date": "2026-03-04",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0012",
+      "code": "AC-1079",
+      "title": "موجودی مواد",
+      "level": "کل",
+      "nature": "بدهکار",
+      "balance": 70062800000,
+      "date": "2026-11-24",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0013",
+      "code": "AC-1089",
+      "title": "حساب‌های دریافتنی",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 21305200000,
+      "date": "2025-10-30",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0014",
+      "code": "AC-1096",
+      "title": "هزینه انرژی",
+      "level": "معین",
+      "nature": "بدهکار",
+      "balance": 12308000000,
+      "date": "2026-08-11",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0015",
+      "code": "AC-1099",
+      "title": "هزینه حقوق",
+      "level": "تفصیلی",
+      "nature": "بدهکار",
+      "balance": 60308800000,
+      "date": "2026-07-11",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0016",
+      "code": "AC-1109",
+      "title": "بهای تمام‌شده",
+      "level": "معین",
+      "nature": "بدهکار",
+      "balance": 76392600000,
+      "date": "2025-11-01",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0017",
+      "code": "AC-1114",
+      "title": "صندوق",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 84312500000,
+      "date": "2025-09-18",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0018",
+      "code": "AC-1124",
+      "title": "دارایی ثابت",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 39058700000,
+      "date": "2025-08-16",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0019",
+      "code": "AC-1132",
+      "title": "صندوق",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 74835900000,
+      "date": "2026-04-06",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0020",
+      "code": "AC-1135",
+      "title": "بانک ملت",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 33555800000,
+      "date": "2026-08-10",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0021",
+      "code": "AC-1146",
+      "title": "دارایی ثابت",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 64108400000,
+      "date": "2026-01-07",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0022",
+      "code": "AC-1152",
+      "title": "هزینه انرژی",
+      "level": "تفصیلی",
+      "nature": "بدهکار",
+      "balance": 63176200000,
+      "date": "2026-05-26",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0023",
+      "code": "AC-1160",
+      "title": "صندوق",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 17850300000,
+      "date": "2025-10-27",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0024",
+      "code": "AC-1167",
+      "title": "بانک ملت",
+      "level": "معین",
+      "nature": "بدهکار",
+      "balance": 74429400000,
+      "date": "2026-06-04",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0025",
+      "code": "AC-1168",
+      "title": "فروش",
+      "level": "معین",
+      "nature": "بدهکار",
+      "balance": 86553300000,
+      "date": "2026-05-23",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0026",
+      "code": "AC-1178",
+      "title": "دارایی ثابت",
+      "level": "کل",
+      "nature": "بستانکار",
+      "balance": 36583700000,
+      "date": "2026-07-04",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0027",
+      "code": "AC-1186",
+      "title": "هزینه انرژی",
+      "level": "معین",
+      "nature": "بدهکار",
+      "balance": 51478500000,
+      "date": "2026-08-26",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0028",
+      "code": "AC-1193",
+      "title": "هزینه انرژی",
+      "level": "تفصیلی",
+      "nature": "بدهکار",
+      "balance": 51096800000,
+      "date": "2025-12-11",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0029",
+      "code": "AC-1200",
+      "title": "حساب‌های دریافتنی",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 26502600000,
+      "date": "2026-07-08",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0030",
+      "code": "AC-1205",
+      "title": "حساب‌های پرداختنی",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 82567400000,
+      "date": "2025-05-10",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0031",
+      "code": "AC-1215",
+      "title": "موجودی مواد",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 1577300000,
+      "date": "2026-03-10",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0032",
+      "code": "AC-1223",
+      "title": "هزینه انرژی",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 63079300000,
+      "date": "2026-08-19",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0033",
+      "code": "AC-1225",
+      "title": "موجودی مواد",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 58509300000,
+      "date": "2025-05-17",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0034",
+      "code": "AC-1237",
+      "title": "بانک ملت",
+      "level": "کل",
+      "nature": "بدهکار",
+      "balance": 11353200000,
+      "date": "2026-04-23",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0035",
+      "code": "AC-1244",
+      "title": "هزینه حقوق",
+      "level": "کل",
+      "nature": "بستانکار",
+      "balance": 18662700000,
+      "date": "2026-01-07",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0036",
+      "code": "AC-1248",
+      "title": "هزینه حقوق",
+      "level": "کل",
+      "nature": "بستانکار",
+      "balance": 41820900000,
+      "date": "2025-03-01",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0037",
+      "code": "AC-1255",
+      "title": "هزینه انرژی",
+      "level": "کل",
+      "nature": "بدهکار",
+      "balance": 33495500000,
+      "date": "2026-08-31",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0038",
+      "code": "AC-1262",
+      "title": "موجودی مواد",
+      "level": "کل",
+      "nature": "بدهکار",
+      "balance": 27058000000,
+      "date": "2026-09-10",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0039",
+      "code": "AC-1271",
+      "title": "هزینه حقوق",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 46985000000,
+      "date": "2025-06-26",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0040",
+      "code": "AC-1276",
+      "title": "هزینه انرژی",
+      "level": "تفصیلی",
+      "nature": "بدهکار",
+      "balance": 3733500000,
+      "date": "2026-04-18",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0041",
+      "code": "AC-1283",
+      "title": "حساب‌های دریافتنی",
+      "level": "معین",
+      "nature": "بدهکار",
+      "balance": 81384500000,
+      "date": "2025-04-26",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0042",
+      "code": "AC-1289",
+      "title": "حساب‌های پرداختنی",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 38401000000,
+      "date": "2026-11-26",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0043",
+      "code": "AC-1300",
+      "title": "بهای تمام‌شده",
+      "level": "تفصیلی",
+      "nature": "بستانکار",
+      "balance": 19670000000,
+      "date": "2025-07-25",
+      "status": "inactive"
+    },
+    {
+      "id": "finance-account-heads-0044",
+      "code": "AC-1304",
+      "title": "حساب‌های پرداختنی",
+      "level": "کل",
+      "nature": "بستانکار",
+      "balance": 46791100000,
+      "date": "2026-05-05",
+      "status": "active"
+    },
+    {
+      "id": "finance-account-heads-0045",
+      "code": "AC-1308",
+      "title": "هزینه حقوق",
+      "level": "معین",
+      "nature": "بستانکار",
+      "balance": 28221500000,
+      "date": "2026-06-26",
+      "status": "active"
+    }
+  ]
+}

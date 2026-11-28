@@ -1,0 +1,47 @@
+{
+  "$schema": "../../../../widgets/date-grid/widget.schema.json",
+  "title": "فهرست پالت",
+  "gridSettings": {
+    "view": {
+      "density": "compact",
+      "pageSize": 10,
+      "page": 0
+    },
+    "sort": [
+      {
+        "field": "date",
+        "direction": "desc"
+      }
+    ]
+  },
+  "rangePicker": {
+    "field": "date",
+    "label": "بازهٔ تاریخ ثبت",
+    "placeholder": [
+      "از تاریخ",
+      "تا تاریخ"
+    ],
+    "format": "YYYY/MM/DD",
+    "size": "middle",
+    "allowClear": true,
+    "initialRange": null
+  },
+  "modal": {
+    "title": "جزئیات پالت",
+    "width": 680,
+    "closeText": "بستن",
+    "columns": 2,
+    "emptyText": "—",
+    "fields": [
+      "code",
+      "product",
+      "size",
+      "grade",
+      "boxes",
+      "area",
+      "warehouse",
+      "date",
+      "status"
+    ]
+  }
+}

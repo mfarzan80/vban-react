@@ -1,0 +1,142 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "lab-test",
+  "mode": "view",
+  "entity": {
+    "name": "آزمون",
+    "idField": "id",
+    "titleField": "material"
+  },
+  "page": {
+    "title": "آزمون",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "material",
+        "tester"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "pass",
+        "label": "قبول",
+        "color": "success"
+      },
+      {
+        "value": "fail",
+        "label": "مردود",
+        "color": "error"
+      },
+      {
+        "value": "review",
+        "label": "در انتظار تکرار",
+        "color": "warning"
+      }
+    ],
+    "test": [
+      {
+        "value": "رطوبت",
+        "label": "رطوبت"
+      },
+      {
+        "value": "دانه‌بندی",
+        "label": "دانه‌بندی"
+      },
+      {
+        "value": "ویسکوزیته",
+        "label": "ویسکوزیته"
+      },
+      {
+        "value": "چگالی",
+        "label": "چگالی"
+      },
+      {
+        "value": "جذب آب",
+        "label": "جذب آب"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "material",
+      "header": "ماده",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "test",
+      "header": "آزمون",
+      "type": "select",
+      "options": "test",
+      "width": 150
+    },
+    {
+      "field": "result",
+      "header": "نتیجه",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "tester",
+      "header": "آزمایشگر",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "letter",
+  "mode": "view",
+  "entity": {
+    "name": "نامه",
+    "idField": "id",
+    "titleField": "subject"
+  },
+  "page": {
+    "title": "نامه",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "subject",
+        "sender",
+        "receiver"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "draft",
+        "label": "پیش‌نویس",
+        "color": "default"
+      },
+      {
+        "value": "sent",
+        "label": "ارسال شده",
+        "color": "info"
+      },
+      {
+        "value": "read",
+        "label": "خوانده شده",
+        "color": "success"
+      },
+      {
+        "value": "archived",
+        "label": "بایگانی",
+        "color": "warning"
+      }
+    ],
+    "kind": [
+      {
+        "value": "in",
+        "label": "وارده"
+      },
+      {
+        "value": "out",
+        "label": "صادره"
+      },
+      {
+        "value": "internal",
+        "label": "داخلی"
+      }
+    ],
+    "priority": [
+      {
+        "value": "کم",
+        "label": "کم"
+      },
+      {
+        "value": "متوسط",
+        "label": "متوسط"
+      },
+      {
+        "value": "زیاد",
+        "label": "زیاد"
+      },
+      {
+        "value": "فوری",
+        "label": "فوری"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "subject",
+      "header": "موضوع",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "sender",
+      "header": "فرستنده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "receiver",
+      "header": "گیرنده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "kind",
+      "header": "نوع",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "priority",
+      "header": "فوریت",
+      "type": "select",
+      "options": "priority",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

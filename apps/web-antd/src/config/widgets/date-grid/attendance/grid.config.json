@@ -1,0 +1,162 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "attendance",
+  "mode": "view",
+  "entity": {
+    "name": "کارکرد",
+    "idField": "id",
+    "titleField": "employee"
+  },
+  "page": {
+    "title": "کارکرد",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "employee"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "final",
+        "label": "نهایی",
+        "color": "success"
+      },
+      {
+        "value": "draft",
+        "label": "پیش‌نویس",
+        "color": "default"
+      }
+    ],
+    "dept": [
+      {
+        "value": "تولید",
+        "label": "تولید"
+      },
+      {
+        "value": "فنی",
+        "label": "فنی"
+      },
+      {
+        "value": "اداری",
+        "label": "اداری"
+      },
+      {
+        "value": "فروش",
+        "label": "فروش"
+      },
+      {
+        "value": "بازرگانی",
+        "label": "بازرگانی"
+      },
+      {
+        "value": "مالی",
+        "label": "مالی"
+      },
+      {
+        "value": "آزمایشگاه",
+        "label": "آزمایشگاه"
+      },
+      {
+        "value": "انبار",
+        "label": "انبار"
+      },
+      {
+        "value": "کنترل کیفیت",
+        "label": "کنترل کیفیت"
+      },
+      {
+        "value": "نگهبانی",
+        "label": "نگهبانی"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "employee",
+      "header": "درخواست‌کننده",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "dept",
+      "header": "واحد",
+      "type": "select",
+      "options": "dept",
+      "width": 150
+    },
+    {
+      "field": "workDays",
+      "header": "روز کارکرد",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "overtime",
+      "header": "اضافه کار (ساعت)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "absence",
+      "header": "غیبت (روز)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,487 @@
+{
+  "$schema": "./schemas/grid-config.schema.json",
+  "id": "products",
+  "mode": "view",
+  "entity": {
+    "name": "محصول",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "فهرست محصولات",
+    "primaryAction": {
+      "visible": true,
+      "label": "افزودن محصول"
+    }
+  },
+  "features": {
+    "search": {
+      "placeholder": "جستجوی نام، کد کالا یا برند…",
+      "fields": [
+        "name",
+        "sku",
+        "brand"
+      ]
+    },
+    "masterDetail": {
+      "rowsField": "variants",
+      "height": 220,
+      "columns": [
+        {
+          "field": "sku",
+          "header": "کد تنوع",
+          "ltr": true
+        },
+        {
+          "field": "color",
+          "header": "رنگ"
+        },
+        {
+          "field": "size",
+          "header": "سایز"
+        },
+        {
+          "field": "stock",
+          "header": "موجودی",
+          "type": "number"
+        },
+        {
+          "field": "price",
+          "header": "قیمت",
+          "type": "currency"
+        }
+      ]
+    }
+  },
+  "options": {
+    "status": [
+      {
+        "value": "published",
+        "label": "منتشر شده",
+        "color": "info"
+      },
+      {
+        "value": "draft",
+        "label": "پیش‌نویس",
+        "color": "default"
+      },
+      {
+        "value": "archived",
+        "label": "بایگانی",
+        "color": "warning"
+      }
+    ],
+    "category": [
+      {
+        "value": "پوشاک",
+        "label": "پوشاک",
+        "icon": "t-shirt",
+        "color": "#00A76F",
+        "code": "APP"
+      },
+      {
+        "value": "کفش",
+        "label": "کفش",
+        "icon": "running",
+        "color": "#8E33FF",
+        "code": "SHO"
+      },
+      {
+        "value": "لوازم جانبی",
+        "label": "لوازم جانبی",
+        "icon": "bag",
+        "color": "#FFAB00",
+        "code": "ACC"
+      },
+      {
+        "value": "دیجیتال",
+        "label": "دیجیتال",
+        "icon": "headphones",
+        "color": "#00B8D9",
+        "code": "DIG"
+      },
+      {
+        "value": "خانه و آشپزخانه",
+        "label": "خانه و آشپزخانه",
+        "icon": "home",
+        "color": "#FF5630",
+        "code": "HOM"
+      },
+      {
+        "value": "زیبایی و سلامت",
+        "label": "زیبایی و سلامت",
+        "icon": "cosmetic",
+        "color": "#C684FF",
+        "code": "BEA"
+      }
+    ],
+    "brand": [
+      {
+        "value": "ال‌سی‌من",
+        "label": "ال‌سی‌من"
+      },
+      {
+        "value": "جین‌وست",
+        "label": "جین‌وست"
+      },
+      {
+        "value": "کوتون",
+        "label": "کوتون"
+      },
+      {
+        "value": "زارا",
+        "label": "زارا"
+      },
+      {
+        "value": "نایکی",
+        "label": "نایکی"
+      },
+      {
+        "value": "آدیداس",
+        "label": "آدیداس"
+      },
+      {
+        "value": "ونس",
+        "label": "ونس"
+      },
+      {
+        "value": "کفش ملی",
+        "label": "کفش ملی"
+      },
+      {
+        "value": "چرم مشهد",
+        "label": "چرم مشهد"
+      },
+      {
+        "value": "دیجی‌استایل",
+        "label": "دیجی‌استایل"
+      },
+      {
+        "value": "آریا",
+        "label": "آریا"
+      },
+      {
+        "value": "کاسیو",
+        "label": "کاسیو"
+      },
+      {
+        "value": "سامسونگ",
+        "label": "سامسونگ"
+      },
+      {
+        "value": "شیائومی",
+        "label": "شیائومی"
+      },
+      {
+        "value": "اپل",
+        "label": "اپل"
+      },
+      {
+        "value": "انکر",
+        "label": "انکر"
+      },
+      {
+        "value": "فلر",
+        "label": "فلر"
+      },
+      {
+        "value": "پارس‌خزر",
+        "label": "پارس‌خزر"
+      },
+      {
+        "value": "عالی‌نسب",
+        "label": "عالی‌نسب"
+      },
+      {
+        "value": "بیم",
+        "label": "بیم"
+      },
+      {
+        "value": "سینره",
+        "label": "سینره"
+      },
+      {
+        "value": "اوریفلیم",
+        "label": "اوریفلیم"
+      },
+      {
+        "value": "لافارر",
+        "label": "لافارر"
+      },
+      {
+        "value": "آردن",
+        "label": "آردن"
+      }
+    ],
+    "tags": [
+      {
+        "value": "جدید",
+        "label": "جدید"
+      },
+      {
+        "value": "پرفروش",
+        "label": "پرفروش"
+      },
+      {
+        "value": "ارسال رایگان",
+        "label": "ارسال رایگان"
+      },
+      {
+        "value": "تخفیف‌دار",
+        "label": "تخفیف‌دار"
+      },
+      {
+        "value": "محدود",
+        "label": "محدود"
+      },
+      {
+        "value": "اورجینال",
+        "label": "اورجینال"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "name",
+      "header": "محصول",
+      "type": "text",
+      "editable": true,
+      "renderer": "product",
+      "rendererParams": {
+        "subtitleFields": [
+          "category",
+          "brand"
+        ],
+        "thumbnailFrom": "category",
+        "placeholder": "نام محصول را وارد کنید"
+      },
+      "flex": 2,
+      "minWidth": 240,
+      "filter": "text",
+      "validation": {
+        "required": true,
+        "minLength": 3,
+        "maxLength": 80,
+        "messages": {
+          "required": "نام محصول الزامی است"
+        }
+      },
+      "form": {
+        "show": true,
+        "wide": true,
+        "placeholder": "مثلاً: هدفون بی‌سیم شیائومی"
+      }
+    },
+    {
+      "field": "sku",
+      "header": "کد کالا",
+      "type": "text",
+      "editable": true,
+      "width": 140,
+      "transform": "uppercase",
+      "filter": "text",
+      "validation": {
+        "required": true,
+        "pattern": "^[A-Z]{2,4}-\\d{3,5}$",
+        "unique": true,
+        "messages": {
+          "required": "کد کالا الزامی است",
+          "pattern": "قالب کد کالا باید مانند APP-1234 باشد (حروف لاتین بزرگ)",
+          "unique": "این SKU در محصول دیگری استفاده شده است"
+        }
+      },
+      "form": {
+        "show": true,
+        "placeholder": "APP-1234"
+      }
+    },
+    {
+      "field": "category",
+      "header": "دسته",
+      "type": "select",
+      "options": "category",
+      "editable": true,
+      "width": 160,
+      "filter": "set",
+      "validation": {
+        "required": true,
+        "messages": {
+          "required": "دسته را انتخاب کنید"
+        }
+      },
+      "form": {
+        "show": true
+      }
+    },
+    {
+      "field": "brand",
+      "header": "برند",
+      "type": "select",
+      "options": "brand",
+      "editable": true,
+      "width": 140,
+      "filter": "multi",
+      "form": {
+        "show": true
+      }
+    },
+    {
+      "field": "price",
+      "header": "قیمت",
+      "type": "currency",
+      "editable": true,
+      "width": 170,
+      "suffix": "تومان",
+      "validation": {
+        "required": true,
+        "min": 1000,
+        "integer": true,
+        "messages": {
+          "required": "قیمت الزامی است",
+          "min": "قیمت باید دست‌کم ۱٬۰۰۰ تومان باشد"
+        }
+      },
+      "form": {
+        "show": true
+      },
+      "aggFunc": "avg"
+    },
+    {
+      "field": "salePrice",
+      "header": "قیمت ویژه",
+      "type": "currency",
+      "renderer": "salePrice",
+      "editable": true,
+      "width": 190,
+      "suffix": "تومان",
+      "validation": {
+        "min": 0,
+        "integer": true,
+        "lessThanField": "price",
+        "messages": {
+          "lessThanField": "قیمت ویژه باید کمتر از قیمت اصلی باشد"
+        }
+      },
+      "form": {
+        "show": true,
+        "help": "اختیاری؛ کمتر از قیمت اصلی"
+      },
+      "aggFunc": "avg"
+    },
+    {
+      "field": "stock",
+      "header": "موجودی",
+      "type": "number",
+      "renderer": "stock",
+      "editable": true,
+      "width": 160,
+      "suffix": "عدد",
+      "validation": {
+        "required": true,
+        "min": 0,
+        "integer": true,
+        "messages": {
+          "required": "موجودی را وارد کنید",
+          "min": "موجودی باید عدد صحیح و نامنفی باشد"
+        }
+      },
+      "form": {
+        "show": true
+      },
+      "aggFunc": "sum"
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "editable": true,
+      "width": 140,
+      "filter": "set",
+      "form": {
+        "show": true
+      }
+    },
+    {
+      "field": "tags",
+      "header": "برچسب‌ها",
+      "type": "tags",
+      "options": "tags",
+      "editable": true,
+      "width": 210,
+      "sortable": false,
+      "form": {
+        "show": true,
+        "wide": true
+      }
+    },
+    {
+      "field": "rating",
+      "header": "امتیاز",
+      "type": "rating",
+      "editable": true,
+      "width": 150,
+      "form": {
+        "show": true
+      },
+      "aggFunc": "avg"
+    },
+    {
+      "field": "featured",
+      "header": "ویژه",
+      "type": "boolean",
+      "editable": true,
+      "width": 100,
+      "form": {
+        "show": true
+      }
+    },
+    {
+      "field": "createdAt",
+      "header": "تاریخ ایجاد",
+      "type": "date",
+      "editable": true,
+      "width": 160,
+      "form": {
+        "show": true
+      }
+    },
+    {
+      "field": "description",
+      "header": "توضیحات",
+      "type": "longText",
+      "editable": true,
+      "hidden": true,
+      "width": 280,
+      "form": {
+        "show": true,
+        "wide": true
+      }
+    }
+  ],
+  "newRow": {
+    "defaults": {
+      "name": "",
+      "sku": "",
+      "category": "",
+      "brand": "",
+      "price": null,
+      "salePrice": null,
+      "stock": null,
+      "status": "draft",
+      "rating": 0,
+      "tags": [],
+      "createdAt": "$today",
+      "featured": false,
+      "description": "",
+      "variants": []
+    }
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": [
+      "sku"
+    ]
+  }
+}

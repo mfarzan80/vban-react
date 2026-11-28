@@ -1,0 +1,188 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "insurance",
+  "mode": "view",
+  "entity": {
+    "name": "بیمه تکمیلی",
+    "idField": "id",
+    "titleField": "employee"
+  },
+  "page": {
+    "title": "بیمه تکمیلی",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "employee"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "pending",
+        "label": "در انتظار",
+        "color": "warning"
+      },
+      {
+        "value": "review",
+        "label": "در حال بررسی",
+        "color": "info"
+      },
+      {
+        "value": "approved",
+        "label": "تأیید شده",
+        "color": "success"
+      },
+      {
+        "value": "rejected",
+        "label": "رد شده",
+        "color": "error"
+      }
+    ],
+    "dept": [
+      {
+        "value": "تولید",
+        "label": "تولید"
+      },
+      {
+        "value": "فنی",
+        "label": "فنی"
+      },
+      {
+        "value": "اداری",
+        "label": "اداری"
+      },
+      {
+        "value": "فروش",
+        "label": "فروش"
+      },
+      {
+        "value": "بازرگانی",
+        "label": "بازرگانی"
+      },
+      {
+        "value": "مالی",
+        "label": "مالی"
+      },
+      {
+        "value": "آزمایشگاه",
+        "label": "آزمایشگاه"
+      },
+      {
+        "value": "انبار",
+        "label": "انبار"
+      },
+      {
+        "value": "کنترل کیفیت",
+        "label": "کنترل کیفیت"
+      },
+      {
+        "value": "نگهبانی",
+        "label": "نگهبانی"
+      }
+    ],
+    "plan": [
+      {
+        "value": "پایه",
+        "label": "پایه"
+      },
+      {
+        "value": "طلایی",
+        "label": "طلایی"
+      },
+      {
+        "value": "ممتاز",
+        "label": "ممتاز"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "employee",
+      "header": "درخواست‌کننده",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "dept",
+      "header": "واحد",
+      "type": "select",
+      "options": "dept",
+      "width": 150
+    },
+    {
+      "field": "plan",
+      "header": "طرح",
+      "type": "select",
+      "options": "plan",
+      "width": 150
+    },
+    {
+      "field": "dependents",
+      "header": "افراد تحت تکفل",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "claim",
+      "header": "مبلغ خسارت",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

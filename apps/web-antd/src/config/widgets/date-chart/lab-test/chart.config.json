@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../../widgets/date-chart/chart.schema.json",
+  "title": "روند آزمون",
+  "dateField": "date",
+  "rangePicker": {
+    "label": "بازهٔ تاریخ ثبت",
+    "placeholder": [
+      "از تاریخ",
+      "تا تاریخ"
+    ],
+    "format": "YYYY/MM/DD",
+    "size": "middle",
+    "allowClear": true,
+    "initialRange": null
+  },
+  "groupBy": "week",
+  "groupByOptions": [
+    "day",
+    "week",
+    "month"
+  ],
+  "summary": {
+    "enabled": true,
+    "items": [
+      {
+        "label": "تعداد کل",
+        "aggregate": "count"
+      }
+    ]
+  },
+  "chart": {
+    "type": "bar",
+    "stack": true,
+    "legend": true,
+    "colors": [
+      "#22c55e",
+      "#ef4444",
+      "#f59e0b"
+    ]
+  },
+  "splitBy": {
+    "field": "status",
+    "aggregate": "count",
+    "labels": {
+      "pass": "قبول",
+      "fail": "مردود",
+      "review": "در انتظار تکرار"
+    }
+  }
+}

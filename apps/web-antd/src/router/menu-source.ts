@@ -4,7 +4,7 @@ import { parseMenuConfig } from '@vben/utils';
 import { create } from 'zustand';
 
 import { hasMenuView } from './route-components';
-import rawMenu from './routes/menu.json?raw';
+import rawMenu from '../config/menu.json?raw';
 
 function readMenu(raw: string): MenuEntry[] | undefined {
   try {
@@ -18,7 +18,7 @@ const useMenuConfig = create<{ entries: MenuEntry[] }>()(() => ({ entries: readM
 const getMenuConfig = () => useMenuConfig.getState().entries;
 
 if (import.meta.hot) {
-  import.meta.hot.accept('./routes/menu.json?raw', (updated) => {
+  import.meta.hot.accept('../config/menu.json?raw', (updated) => {
     if (!updated) return;
     const entries = readMenu(updated.default);
     if (entries) useMenuConfig.setState({ entries });

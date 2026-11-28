@@ -47,13 +47,16 @@ npm run dev
 apps/
   web-antd/                 برنامه‌ی اصلی (React + antd)
     src/
-      adapter/              اتصال کامپوننت‌های antd به فرم‌ساز و جدول
-      api/                  درخواست‌ها (request.ts + core/system/examples)
+      adapter/              اتصال کامپوننت‌های antd به فرم‌ساز
+      api/                  درخواست‌ها (request.ts + core)
+      components/           page-render (چیدمان صفحه از JSON) و اقدام‌های منو
+      config/               app.json، menu.json، پیش‌تنظیم ویجت‌ها و داده‌های ماکت
+      widgets/              ویجت‌ها (date-grid، date-chart) و رجیستری آن‌ها
       layouts/              چیدمان پایه و احراز هویت برنامه
       locales/langs/fa-IR/  ترجمه‌های اختصاصی برنامه
       router/               مسیرها، نگهبان دسترسی و تولید مسیرهای پویا
       store/                store احراز هویت
-      views/                صفحات
+      views/_core/          صفحات ورود و خطا
       preferences.ts        تنظیمات اختصاصی برنامه
   backend-mock/             سرور ماک (Hono + JWT + داده‌ی فارسی faker)
 packages/
@@ -74,6 +77,7 @@ packages/
       popup-ui/             مودال و کشو با API (useVbenModal / useVbenDrawer)
   effects/
     access/                 تولید مسیرهای قابل دسترس، useAccess، AccessControl
+    data-grid/              گرید AG Grid پیکربندی‌شونده با JSON (منتقل‌شده از ag-grid-minimal، با تم Vben)
     common-ui/              صفحات ورود، خطا، داشبورد، پروفایل، Page، ...
     hooks/                  useRoute، useTabs، useRefresh، ...
     layouts/                BasicLayout، AuthPageLayout و ابزارک‌های سربرگ
@@ -99,55 +103,79 @@ export const overridesPreferences = defineOverridesPreferences({
 
 تنظیمات کاربر در `localStorage` ذخیره می‌شود؛ پس از تغییر پیش‌فرض‌ها از «پاک کردن حافظه و خروج» در کشوی تنظیمات استفاده کنید. در کامپوننت‌ها از `usePreferences()` و خارج از React از `preferences` و `updatePreferences()` استفاده کنید.
 
-### مسیرها و منو
+### پیکربندی با JSON
 
-منو و مسیر صفحات در [menu.json](apps/web-antd/src/router/routes/menu.json) تعریف می‌شوند. با ذخیرهٔ فایل هنگام اجرای `npm run dev`، صفحه‌های باز بدون رفرش به‌روز می‌شوند. نسخهٔ ساخته‌شده تنظیمات زمان ساخت را دارد.
+کل پرتال از فایل‌های پوشهٔ [apps/web-antd/src/config](apps/web-antd/src/config) ساخته می‌شود:
+
+| فایل | نقش |
+| --- | --- |
+| [app.json](apps/web-antd/src/config/app.json) | هدر و پنل: `preferences` (هر بخش از تنظیمات Vben مانند `app`، `theme`، `sidebar`، `tabbar`، `widget`، `copyright`)، `header.userDropdown` (توضیح، برچسب و گزینه‌های منوی کاربر با `path` یا `href`) و `header.notifications` |
+| [menu.json](apps/web-antd/src/config/menu.json) | درخت منو و چیدمان هر صفحه (`page.layout`) |
+| `widgets/<type>/<preset>/*.json` | پیش‌تنظیم هر ویجت؛ چند صفحه می‌توانند از یک پیش‌تنظیم استفاده کنند |
+| `data/<name>.json` | داده‌های ماکت هر صفحه با شکل `{ "rows": [...] }`؛ هر فایل یک chunk جداست و فقط هنگام باز شدن صفحه بارگذاری می‌شود |
+
+تنظیمات ذخیره‌شدهٔ کاربر در مرورگر بر `app.json → preferences` اولویت دارند؛ برای دیدن تغییر، از «پاک کردن حافظه و خروج» استفاده کنید. با `npm run dev` تغییر `menu.json` بدون رفرش اعمال می‌شود.
+
+#### صفحه: layout و ویجت‌ها
+
+همهٔ صفحات با page-render ساخته می‌شوند. ویجت‌ها به ترتیب در یک شبکهٔ `columns` ستونی (۱ تا ۴؛ در موبایل همیشه ۱) قرار می‌گیرند و هر ویجت با `span` عرض خود را تعیین می‌کند:
 
 ```json
 {
-  "name": "Reports",
-  "path": "/reports",
-  "meta": { "title": "گزارش‌ها", "icon": "fa-solid:file-lines", "order": 10 },
+  "name": "AdminLeaveRequests",
+  "path": "leave-requests",
+  "meta": { "title": "درخواست مرخصی", "icon": "fa-solid:umbrella-beach" },
   "page": {
-    "description": "خلاصهٔ گزارش‌های سامانه",
-    "actions": [
-      { "label": "رفتن به داشبورد", "href": "/dashboard/analytics", "icon": "fa-solid:chart-area" }
-    ],
-    "blocks": [
-      {
-        "type": "grid",
-        "columns": 2,
-        "children": [
-          { "type": "card", "children": [{ "type": "statistic", "title": "گزارش‌های فعال", "value": 12 }] },
-          { "type": "card", "children": [{ "type": "text", "text": "گزارش‌ها روزانه به‌روز می‌شوند." }] }
-        ]
-      },
-      {
-        "type": "table",
-        "columns": [
-          { "field": "name", "title": "گزارش" },
-          { "field": "date", "title": "تاریخ", "format": "date" }
-        ],
-        "rows": [{ "name": "گزارش ماهانه", "date": "2026-11-27" }]
-      }
-    ]
+    "description": "فهرست، جست‌وجو و روند درخواست‌ها",
+    "layout": {
+      "columns": 2,
+      "gap": 16,
+      "column": [
+        { "id": "list-1", "type": "date-grid", "span": 2, "preset": "hr-leave", "data": "admin-leave-requests",
+          "props": { "widget": { "title": "درخواست مرخصی" } } },
+        { "id": "chart-1", "type": "date-chart", "span": 2, "preset": "hr-leave", "data": "admin-leave-requests",
+          "syncRangeWith": "list-1", "height": 440 }
+      ]
+    }
   }
 }
-
 ```
-- نمونه را به آرایهٔ فایل اضافه کنید تا مسیر `/reports` از JSON ساخته شود. برای نمایش یک صفحهٔ موجود، `component` را با مسیر آن در `views` مشخص کنید، مانند `"/dashboard/analytics"`. هر مسیر یکی از `page` یا `component` را می‌پذیرد.
-- برای آیکون منو و زبانه از `meta.icon` و برای آیکون سربرگ از `page.icon` استفاده کنید. سبک آیکون را با `fa-solid:`، `fa-regular:` یا `fa-brands:` مشخص کنید. [مستندات Font Awesome](https://docs.fontawesome.com/web/setup/host-yourself/webfonts/)
-- برای هر گزینه، `meta.title` را مستقیم به فارسی بنویسید. متن نشان در `meta.badge` و عنوان سفارشی زبانه در `meta.newTabTitle` نیز فارسی‌اند. شناسه‌ها، مسیرها و کدهای فنی مقدار اصلی خود را دارند. [راهنمای PDF ویرایش منو](docs/menu-json-guide-fa.pdf)
-- نوع پیش‌فرض `menu` است. برای ساخت گروه از `catalog` و `children`، برای لینک خارجی از `link` و `meta.link`، برای iframe از `embedded` و `meta.iframeSrc` و برای مجوز دکمه از `button` و `authCode` استفاده کنید. مسیر نسبی فرزند به مسیر والد اضافه می‌شود. `redirect` یک آدرس داخلی مطلق است.
-- `status` به‌طور پیش‌فرض ۱ است. مقدار ۰ گره و فرزندانش را از ناوبری و دسترسی خارج می‌کند. `id` اختیاری است و در نبود آن، `name` شناسهٔ فهرست مجوزهاست. `meta.authority` نقش‌های مجاز را تعیین می‌کند.
-- `meta` تنظیمات آیکون، نشان، ترتیب، مسیر فعال، مسیرنما، چیدمان، پارامترهای ناوبری، نمایش ۴۰۳ و رفتار زبانه مانند `affixTab`، `keepAlive`، `hideInTab` و `maxNumOfOpenTab` را می‌پذیرد. فهرست مدیریت منو نمای فقط‌خواندنی همین درخت را نمایش می‌دهد.
 
-#### محتوای صفحه از JSON
+- `id` در صفحه یکتاست. `type` نوع ویجت، `preset` پوشهٔ پیش‌تنظیم و `data` نام فایل داده است. `height` ارتفاع قاب ویجت (پیش‌فرض گرید ۶۰۰ و نمودار ۴۴۰) است.
+- `props` هر ویژگی فایل‌های پیش‌تنظیم را بازنویسی می‌کند (ادغام عمیق؛ آرایه‌ها جایگزین می‌شوند): برای گرید `props.grid` روی `grid.config.json` و `props.widget` روی `widget.config.json`، برای نمودار `props.chart` روی `chart.config.json`.
+- `syncRangeWith` بازهٔ تاریخ ویجت را با ویجت دیگری از همان صفحه یکی می‌کند؛ تغییر تاریخ در یکی، دیگری را هم فیلتر می‌کند.
+- `title`، `description`، `icon`، `actions` و `showHeader` سربرگ صفحه را تنظیم می‌کنند.
+- خطای JSON ویجت به‌جای خود ویجت با نام فایل و مسیر فیلد نمایش داده می‌شود.
 
-- عنوان سربرگ از `meta.title` می‌آید و با `page.title` قابل تغییر است. `description` و `actions` محتوای سربرگ، `blocks` محتوای اصلی و `footer` محتوای پاورقی را می‌سازند. برای پنهان کردن سربرگ از `showHeader: false` استفاده کنید.
-- بلوک‌های `text`، `alert`، `button`، `input`، `statistic` و `table` برای محتوا و `card` و `grid` برای چیدمان هستند. کارت و شبکه آرایهٔ `children` می‌پذیرند. با `id` ثابت روی یک بلوک، افزودن یا جابه‌جایی بلوک‌های هم‌سطح وضعیت ورودی آن را حفظ می‌کند.
-- برای شخصی‌سازی ظاهر از `className` روی بلوک و از `className`، `headerClass`، `contentClass` و `footerClass` روی صفحه استفاده کنید. ستون جدول با `format: "date"` یا `format: "dateTime"` تاریخ را در رابط کاربری به تقویم جلالی نمایش می‌دهد.
-- برای کامپوننت اختصاصی از `{"type":"custom","component":"IconGallery","props":{"icons":["fa-solid:house"]}}` استفاده کنید. نام کامپوننت را در رجیستری ثبت کنید. صفحهٔ آیکون‌ها در `/demos/features/icons` از همین الگو استفاده می‌کند. [رجیستری اجزای صفحه](apps/web-antd/src/components/page-renderer/registry.tsx)
+#### ویجت date-grid
+
+بازهٔ تاریخ جلالی + گرید AG Grid (فقط‌خواندنی، با جست‌وجو، زبانه‌های وضعیت، فیلتر، خروجی) + مودال جزئیات با کلیک روی ردیف.
+
+- `grid.config.json`: ستون‌ها، فهرست‌های انتخابی و امکانات گرید ([schema](packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json)). `mode` باید `view` باشد.
+- `widget.config.json`: `title`، `gridSettings` (تنظیمات اولیهٔ کاربر: تراکم، اندازهٔ صفحه، مرتب‌سازی)، `rangePicker` (`field` ستون تاریخ، برچسب، قالب، `initialRange` با دو تاریخ میلادی یا `null`) و `modal` (عنوان، عرض، ترتیب `fields`) ([schema](apps/web-antd/src/widgets/date-grid/widget.schema.json)).
+
+#### ویجت date-chart
+
+بازهٔ تاریخ جلالی + گروه‌بندی روزانه/هفتگی/ماهانه + نمودار ECharts + کاشی‌های خلاصه. `chart.config.json` ([schema](apps/web-antd/src/widgets/date-chart/chart.schema.json)):
+
+- `dateField`، `rangePicker`، `groupBy` و `groupByOptions`.
+- `chart.type`: `bar`، `line`، `area` یا `pie`؛ به‌همراه `stack`، `smooth`، `legend` و `colors`.
+- `series`: هر سری با `label`، `aggregate` (`count`، `sum`، `avg`، `min`، `max`) و `field` عددی.
+- `splitBy`: یک سری برای هر مقدار یک فیلد (مثلاً وضعیت) با `labels` فارسی؛ نمودار دایره‌ای به آن نیاز دارد.
+- `summary.items`: کاشی‌های خلاصه با همان تجمیع‌ها و `suffix`.
+
+ویجت جدید را در یک پوشه زیر `src/widgets` بسازید و در [registry.ts](apps/web-antd/src/widgets/registry.ts) ثبت کنید.
+
+#### منو
+
+- نوع پیش‌فرض `menu` است. برای گروه از `catalog` و `children`، لینک خارجی `link` با `meta.link`، iframe با `embedded` و `meta.iframeSrc`، مجوز دکمه با `button` و `authCode`، و برای اقدام از `"type": "action"` با `"action": "logout"` استفاده کنید. مسیر نسبی فرزند به مسیر والد اضافه می‌شود.
+- `meta.title` فارسی است (حروف و اعداد لاتین کنار متن فارسی مجازند، مانند «گزارش MWT»). آیکون‌ها با `fa-solid:`، `fa-regular:` یا `fa-brands:` مشخص می‌شوند. ترتیب منو همان ترتیب آرایه است مگر `meta.order` تعیین شود.
+- `status: 0` گره را پنهان می‌کند و `meta.authority` نقش‌های مجاز را تعیین می‌کند.
+- `npm test` همهٔ صفحات `menu.json` را با فایل‌های پیش‌تنظیم و داده‌شان اعتبارسنجی می‌کند.
+
+#### لایسنس AG Grid
+
+گرید از ماژول‌های Enterprise استفاده می‌کند. کلید لایسنس را در `VITE_AG_GRID_LICENSE_KEY` (فایل `.env.local`) قرار دهید؛ بدون کلید همهٔ امکانات کار می‌کنند ولی واترمارک و پیام کنسول نسخهٔ آزمایشی نمایش داده می‌شود.
 
 #### فونت آیکون‌ها
 

@@ -1,0 +1,163 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "production-plan",
+  "mode": "view",
+  "entity": {
+    "name": "برنامه تولید",
+    "idField": "id",
+    "titleField": "product"
+  },
+  "page": {
+    "title": "برنامه تولید",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "product"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "planned",
+        "label": "برنامه‌ریزی شده",
+        "color": "default"
+      },
+      {
+        "value": "running",
+        "label": "در حال تولید",
+        "color": "info"
+      },
+      {
+        "value": "done",
+        "label": "تکمیل",
+        "color": "success"
+      },
+      {
+        "value": "delayed",
+        "label": "با تأخیر",
+        "color": "error"
+      }
+    ],
+    "line": [
+      {
+        "value": "خط ۱",
+        "label": "خط ۱"
+      },
+      {
+        "value": "خط ۲",
+        "label": "خط ۲"
+      },
+      {
+        "value": "خط ۳",
+        "label": "خط ۳"
+      },
+      {
+        "value": "خط ۴",
+        "label": "خط ۴"
+      }
+    ],
+    "shift": [
+      {
+        "value": "A",
+        "label": "شیفت صبح"
+      },
+      {
+        "value": "B",
+        "label": "شیفت عصر"
+      },
+      {
+        "value": "C",
+        "label": "شیفت شب"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "product",
+      "header": "محصول",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "line",
+      "header": "خط",
+      "type": "select",
+      "options": "line",
+      "width": 150
+    },
+    {
+      "field": "shift",
+      "header": "شیفت",
+      "type": "select",
+      "options": "shift",
+      "width": 150
+    },
+    {
+      "field": "planned",
+      "header": "برنامه (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "produced",
+      "header": "تولید شده (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

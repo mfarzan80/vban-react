@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-stop-types-0001",
+      "code": "DF-1003",
+      "title": "برنامه‌ریزی شده",
+      "description": "مطابق دستورالعمل",
+      "active": true,
+      "creator": "لیلا نوری",
+      "date": "2026-10-25",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-production-stop-types-0002",
+      "code": "DF-1013",
+      "title": "اضطراری",
+      "description": "—",
+      "active": true,
+      "creator": "حمید سلطانی",
+      "date": "2026-03-16",
+      "status": "inactive"
+    }
+  ]
+}

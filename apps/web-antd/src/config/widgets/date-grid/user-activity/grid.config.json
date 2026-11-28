@@ -1,0 +1,149 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "user-activity",
+  "mode": "view",
+  "entity": {
+    "name": "فعالیت",
+    "idField": "id",
+    "titleField": "ip"
+  },
+  "page": {
+    "title": "فعالیت",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "ip"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "success",
+        "label": "موفق",
+        "color": "success"
+      },
+      {
+        "value": "failed",
+        "label": "ناموفق",
+        "color": "error"
+      }
+    ],
+    "action": [
+      {
+        "value": "ورود به سامانه",
+        "label": "ورود به سامانه"
+      },
+      {
+        "value": "تغییر رمز",
+        "label": "تغییر رمز"
+      },
+      {
+        "value": "تغییر تنظیمات ظاهری",
+        "label": "تغییر تنظیمات ظاهری"
+      },
+      {
+        "value": "ویرایش اطلاعات",
+        "label": "ویرایش اطلاعات"
+      },
+      {
+        "value": "مشاهده گزارش",
+        "label": "مشاهده گزارش"
+      }
+    ],
+    "device": [
+      {
+        "value": "کروم / ویندوز",
+        "label": "کروم / ویندوز"
+      },
+      {
+        "value": "فایرفاکس / لینوکس",
+        "label": "فایرفاکس / لینوکس"
+      },
+      {
+        "value": "موبایل اندروید",
+        "label": "موبایل اندروید"
+      },
+      {
+        "value": "سافاری / آیفون",
+        "label": "سافاری / آیفون"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "action",
+      "header": "فعالیت",
+      "type": "select",
+      "options": "action",
+      "flex": 2,
+      "minWidth": 180
+    },
+    {
+      "field": "device",
+      "header": "دستگاه",
+      "type": "select",
+      "options": "device",
+      "width": 150
+    },
+    {
+      "field": "ip",
+      "header": "IP",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "زمان",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

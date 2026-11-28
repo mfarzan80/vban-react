@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "guard-traffic-0001",
+      "code": "TR-1006",
+      "person": "بهاره عباسی",
+      "kind": "in",
+      "type": "پیمانکار",
+      "gate": "درب شرقی",
+      "date": "2026-11-23",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0002",
+      "code": "TR-1008",
+      "person": "علی عباسی",
+      "kind": "out",
+      "type": "پرسنل",
+      "gate": "درب اصلی",
+      "date": "2026-11-17",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0003",
+      "code": "TR-1016",
+      "person": "سارا نوری",
+      "kind": "in",
+      "type": "پیمانکار",
+      "gate": "درب شرقی",
+      "date": "2026-11-17",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0004",
+      "code": "TR-1024",
+      "person": "فاطمه کاظمی",
+      "kind": "in",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-11",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0005",
+      "code": "TR-1032",
+      "person": "سارا اکبری",
+      "kind": "out",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-27",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0006",
+      "code": "TR-1035",
+      "person": "حسین زمانی",
+      "kind": "in",
+      "type": "پیمانکار",
+      "gate": "درب اصلی",
+      "date": "2026-11-25",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0007",
+      "code": "TR-1046",
+      "person": "حسین صادقی",
+      "kind": "in",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-26",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0008",
+      "code": "TR-1055",
+      "person": "بهاره احمدی",
+      "kind": "out",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-02",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0009",
+      "code": "TR-1059",
+      "person": "مهدی رضایی",
+      "kind": "out",
+      "type": "پرسنل",
+      "gate": "درب شرقی",
+      "date": "2026-11-19",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0010",
+      "code": "TR-1063",
+      "person": "مینا رضایی",
+      "kind": "in",
+      "type": "پرسنل",
+      "gate": "درب شرقی",
+      "date": "2026-11-13",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0011",
+      "code": "TR-1073",
+      "person": "شیما سلطانی",
+      "kind": "out",
+      "type": "راننده",
+      "gate": "درب انبار",
+      "date": "2026-11-20",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0012",
+      "code": "TR-1083",
+      "person": "شیما رضایی",
+      "kind": "out",
+      "type": "پرسنل",
+      "gate": "درب انبار",
+      "date": "2026-11-28",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0013",
+      "code": "TR-1086",
+      "person": "یاسر عباسی",
+      "kind": "out",
+      "type": "پرسنل",
+      "gate": "درب انبار",
+      "date": "2026-11-18",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0014",
+      "code": "TR-1091",
+      "person": "حمید موسوی",
+      "kind": "in",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-26",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0015",
+      "code": "TR-1103",
+      "person": "علی یزدانی",
+      "kind": "in",
+      "type": "راننده",
+      "gate": "درب اصلی",
+      "date": "2026-11-27",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0016",
+      "code": "TR-1107",
+      "person": "فاطمه جعفری",
+      "kind": "in",
+      "type": "مهمان",
+      "gate": "درب شرقی",
+      "date": "2026-11-10",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0017",
+      "code": "TR-1114",
+      "person": "رضا نوری",
+      "kind": "out",
+      "type": "پرسنل",
+      "gate": "درب شرقی",
+      "date": "2026-11-16",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0018",
+      "code": "TR-1124",
+      "person": "مریم جعفری",
+      "kind": "out",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-28",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0019",
+      "code": "TR-1129",
+      "person": "زهرا موسوی",
+      "kind": "out",
+      "type": "مهمان",
+      "gate": "درب شرقی",
+      "date": "2026-11-23",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0020",
+      "code": "TR-1137",
+      "person": "زهرا فرهادی",
+      "kind": "in",
+      "type": "پیمانکار",
+      "gate": "درب انبار",
+      "date": "2026-11-28",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0021",
+      "code": "TR-1142",
+      "person": "نازنین رضایی",
+      "kind": "in",
+      "type": "پرسنل",
+      "gate": "درب شرقی",
+      "date": "2026-11-28",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0022",
+      "code": "TR-1150",
+      "person": "کاوه نوری",
+      "kind": "in",
+      "type": "مهمان",
+      "gate": "درب اصلی",
+      "date": "2026-11-08",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0023",
+      "code": "TR-1154",
+      "person": "محمد یزدانی",
+      "kind": "in",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-23",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0024",
+      "code": "TR-1163",
+      "person": "محمد محمدی",
+      "kind": "in",
+      "type": "مهمان",
+      "gate": "درب شرقی",
+      "date": "2026-11-13",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0025",
+      "code": "TR-1174",
+      "person": "فاطمه کاظمی",
+      "kind": "in",
+      "type": "پرسنل",
+      "gate": "درب اصلی",
+      "date": "2026-11-16",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0026",
+      "code": "TR-1180",
+      "person": "شیما موسوی",
+      "kind": "in",
+      "type": "پرسنل",
+      "gate": "درب شرقی",
+      "date": "2026-11-19",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0027",
+      "code": "TR-1184",
+      "person": "نرگس فرهادی",
+      "kind": "in",
+      "type": "پرسنل",
+      "gate": "درب اصلی",
+      "date": "2026-11-17",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0028",
+      "code": "TR-1194",
+      "person": "مریم رحیمی",
+      "kind": "out",
+      "type": "مهمان",
+      "gate": "درب اصلی",
+      "date": "2026-11-13",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0029",
+      "code": "TR-1198",
+      "person": "الهام کریمی",
+      "kind": "out",
+      "type": "مهمان",
+      "gate": "درب شرقی",
+      "date": "2026-11-26",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0030",
+      "code": "TR-1207",
+      "person": "بهاره قاسمی",
+      "kind": "out",
+      "type": "مهمان",
+      "gate": "درب اصلی",
+      "date": "2026-11-18",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0031",
+      "code": "TR-1210",
+      "person": "الهام کاظمی",
+      "kind": "out",
+      "type": "مهمان",
+      "gate": "درب انبار",
+      "date": "2026-11-28",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0032",
+      "code": "TR-1218",
+      "person": "مریم سلطانی",
+      "kind": "in",
+      "type": "مهمان",
+      "gate": "درب شرقی",
+      "date": "2026-11-14",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0033",
+      "code": "TR-1226",
+      "person": "بهاره کاظمی",
+      "kind": "in",
+      "type": "مهمان",
+      "gate": "درب اصلی",
+      "date": "2026-11-19",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0034",
+      "code": "TR-1235",
+      "person": "پرویز عباسی",
+      "kind": "in",
+      "type": "پیمانکار",
+      "gate": "درب شرقی",
+      "date": "2026-11-23",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0035",
+      "code": "TR-1241",
+      "person": "رضا محمدی",
+      "kind": "in",
+      "type": "مهمان",
+      "gate": "درب انبار",
+      "date": "2026-11-28",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0036",
+      "code": "TR-1246",
+      "person": "جواد موسوی",
+      "kind": "in",
+      "type": "مهمان",
+      "gate": "درب اصلی",
+      "date": "2026-11-27",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0037",
+      "code": "TR-1258",
+      "person": "محمد کاظمی",
+      "kind": "out",
+      "type": "پیمانکار",
+      "gate": "درب اصلی",
+      "date": "2026-11-21",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0038",
+      "code": "TR-1260",
+      "person": "یاسر سلطانی",
+      "kind": "in",
+      "type": "راننده",
+      "gate": "درب انبار",
+      "date": "2026-11-22",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0039",
+      "code": "TR-1267",
+      "person": "رضا صادقی",
+      "kind": "out",
+      "type": "پرسنل",
+      "gate": "درب اصلی",
+      "date": "2026-11-20",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0040",
+      "code": "TR-1276",
+      "person": "سعید شریفی",
+      "kind": "out",
+      "type": "پیمانکار",
+      "gate": "درب انبار",
+      "date": "2026-11-14",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0041",
+      "code": "TR-1283",
+      "person": "پرویز رحیمی",
+      "kind": "in",
+      "type": "پرسنل",
+      "gate": "درب اصلی",
+      "date": "2026-11-20",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0042",
+      "code": "TR-1292",
+      "person": "نازنین رضایی",
+      "kind": "out",
+      "type": "راننده",
+      "gate": "درب شرقی",
+      "date": "2026-11-03",
+      "status": "denied"
+    },
+    {
+      "id": "guard-traffic-0043",
+      "code": "TR-1296",
+      "person": "محمد احمدی",
+      "kind": "in",
+      "type": "راننده",
+      "gate": "درب انبار",
+      "date": "2026-11-18",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0044",
+      "code": "TR-1307",
+      "person": "حسین جعفری",
+      "kind": "out",
+      "type": "مهمان",
+      "gate": "درب شرقی",
+      "date": "2026-11-07",
+      "status": "allowed"
+    },
+    {
+      "id": "guard-traffic-0045",
+      "code": "TR-1310",
+      "person": "نازنین شریفی",
+      "kind": "out",
+      "type": "راننده",
+      "gate": "درب اصلی",
+      "date": "2026-11-15",
+      "status": "allowed"
+    }
+  ]
+}

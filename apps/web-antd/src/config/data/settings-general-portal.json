@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "id": "settings-general-portal-0001",
+      "code": "ST-1005",
+      "title": "عنوان پورتال",
+      "value": "پرتال کارخانه",
+      "kind": "بلی/خیر",
+      "updatedBy": "یاسر احمدی",
+      "date": "2026-05-15",
+      "status": "inactive"
+    },
+    {
+      "id": "settings-general-portal-0002",
+      "code": "ST-1012",
+      "title": "زبان پیش‌فرض",
+      "value": "فارسی",
+      "kind": "عددی",
+      "updatedBy": "جواد موسوی",
+      "date": "2026-10-21",
+      "status": "inactive"
+    },
+    {
+      "id": "settings-general-portal-0003",
+      "code": "ST-1020",
+      "title": "مدت اعتبار نشست (دقیقه)",
+      "value": "۶۰",
+      "kind": "بلی/خیر",
+      "updatedBy": "حسین کاظمی",
+      "date": "2026-11-06",
+      "status": "inactive"
+    },
+    {
+      "id": "settings-general-portal-0004",
+      "code": "ST-1025",
+      "title": "فعال بودن واترمارک",
+      "value": "خیر",
+      "kind": "عددی",
+      "updatedBy": "حسین زمانی",
+      "date": "2026-09-24",
+      "status": "active"
+    },
+    {
+      "id": "settings-general-portal-0005",
+      "code": "ST-1032",
+      "title": "نسخه سامانه",
+      "value": "۵٫۷",
+      "kind": "بلی/خیر",
+      "updatedBy": "محمد رضایی",
+      "date": "2026-09-14",
+      "status": "active"
+    }
+  ]
+}

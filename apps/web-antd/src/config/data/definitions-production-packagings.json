@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-packagings-0001",
+      "code": "DF-1006",
+      "title": "بسته‌بندی ۱",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "زهرا طاهری",
+      "date": "2025-11-16",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-packagings-0002",
+      "code": "DF-1011",
+      "title": "بسته‌بندی ۲",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "مریم قاسمی",
+      "date": "2026-02-15",
+      "status": "active"
+    }
+  ]
+}

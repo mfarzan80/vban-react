@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "id": "definitions-maintenance-machinery-0001",
+      "code": "DF-1000",
+      "title": "پرس هیدرولیک",
+      "description": "—",
+      "active": true,
+      "creator": "حمید زمانی",
+      "date": "2025-12-18",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-maintenance-machinery-0002",
+      "code": "DF-1008",
+      "title": "بالمیل",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": false,
+      "creator": "الهام اکبری",
+      "date": "2026-11-27",
+      "status": "active"
+    },
+    {
+      "id": "definitions-maintenance-machinery-0003",
+      "code": "DF-1020",
+      "title": "کوره رولری",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "حسین اکبری",
+      "date": "2026-01-16",
+      "status": "active"
+    },
+    {
+      "id": "definitions-maintenance-machinery-0004",
+      "code": "DF-1027",
+      "title": "دستگاه چاپ",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "پرویز صادقی",
+      "date": "2026-06-18",
+      "status": "active"
+    },
+    {
+      "id": "definitions-maintenance-machinery-0005",
+      "code": "DF-1031",
+      "title": "لیفتراک",
+      "description": "استفاده در فرم‌ها",
+      "active": false,
+      "creator": "لیلا کریمی",
+      "date": "2026-09-09",
+      "status": "active"
+    }
+  ]
+}

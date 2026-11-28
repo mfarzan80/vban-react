@@ -1,0 +1,115 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "definition",
+  "mode": "view",
+  "entity": {
+    "name": "مورد",
+    "idField": "id",
+    "titleField": "title"
+  },
+  "page": {
+    "title": "مورد",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "title",
+        "description",
+        "creator"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "active",
+        "label": "فعال",
+        "color": "success"
+      },
+      {
+        "value": "inactive",
+        "label": "غیرفعال",
+        "color": "default"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "title",
+      "header": "عنوان",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 180
+    },
+    {
+      "field": "description",
+      "header": "توضیحات",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "active",
+      "header": "فعال",
+      "type": "boolean",
+      "width": 150
+    },
+    {
+      "field": "creator",
+      "header": "ایجادکننده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ایجاد",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

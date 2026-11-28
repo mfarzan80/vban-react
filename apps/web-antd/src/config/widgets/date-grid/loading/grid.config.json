@@ -1,0 +1,126 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "loading",
+  "mode": "view",
+  "entity": {
+    "name": "بارگیری",
+    "idField": "id",
+    "titleField": "order"
+  },
+  "page": {
+    "title": "بارگیری",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "order",
+        "driver",
+        "plate",
+        "destination"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "waiting",
+        "label": "در انتظار",
+        "color": "warning"
+      },
+      {
+        "value": "loading",
+        "label": "در حال بارگیری",
+        "color": "info"
+      },
+      {
+        "value": "done",
+        "label": "خارج شده",
+        "color": "success"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "order",
+      "header": "شماره سفارش",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "driver",
+      "header": "راننده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "plate",
+      "header": "پلاک",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "destination",
+      "header": "مقصد",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "quantity",
+      "header": "متراژ (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

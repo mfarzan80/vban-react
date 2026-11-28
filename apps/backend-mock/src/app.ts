@@ -5,7 +5,6 @@ import type { MockEnv } from './types';
 
 import { auth } from './routes/auth';
 import { misc } from './routes/misc';
-import { system } from './routes/system';
 import { useResponseError } from './utils/response';
 
 export const app = new Hono<MockEnv>().basePath('/api');
@@ -21,7 +20,6 @@ app.use(
 );
 
 app.route('/', auth);
-app.route('/', system);
 app.route('/', misc);
 
 app.get('/', (c) =>

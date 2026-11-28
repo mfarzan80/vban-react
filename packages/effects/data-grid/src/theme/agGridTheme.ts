@@ -1,0 +1,128 @@
+import type { Mode } from './tokens';
+
+import { iconSetQuartzBold, themeQuartz } from 'ag-grid-community';
+
+import { alpha, error, fontFamily, primary, radius } from './tokens';
+
+export type Density = 'comfortable' | 'compact';
+
+export const ROW_HEIGHT: Record<Density, number> = { comfortable: 52, compact: 40 };
+export const HEADER_HEIGHT = 48;
+
+const v = (name: string, opacity?: number) => (opacity === undefined ? `hsl(var(--${name}))` : `hsl(var(--${name}) / ${opacity})`);
+
+/**
+ * AG Grid theme built on Vben's CSS variables: header and surfaces follow the
+ * card/accent tokens, the accent colour follows the active primary colour.
+ */
+export function createGridTheme(mode: Mode, density: Density) {
+  const isLight = mode === 'light';
+  const divider = v('border');
+
+  return themeQuartz.withPart(iconSetQuartzBold).withParams({
+    fontFamily,
+    fontSize: 14,
+    headerFontSize: 14,
+    headerFontWeight: 600,
+    accentColor: primary.main,
+    foregroundColor: v('foreground'),
+    textColor: v('foreground'),
+    subtleTextColor: v('muted-foreground'),
+    backgroundColor: v('card'),
+    chromeBackgroundColor: v('accent'),
+    borderColor: divider,
+    borderRadius: radius.md,
+    wrapperBorder: false,
+    wrapperBorderRadius: 0,
+    spacing: 8,
+    cellHorizontalPadding: 16,
+    rowHeight: ROW_HEIGHT[density],
+    headerHeight: HEADER_HEIGHT,
+    listItemHeight: 34,
+    autoHeightMinBodyHeight: 320,
+    headerBackgroundColor: v('accent'),
+    headerTextColor: v('muted-foreground'),
+    headerRowBorder: false,
+    headerColumnBorder: false,
+    headerColumnResizeHandleColor: divider,
+    headerColumnResizeHandleHeight: '30%',
+    headerColumnResizeHandleWidth: 2,
+    headerCellHoverBackgroundColor: v('accent-hover'),
+    rowBorder: { style: 'solid', width: 1, color: divider },
+    columnBorder: false,
+    pinnedColumnBorder: { style: 'solid', width: 1, color: divider },
+    pinnedRowBorder: { style: 'solid', width: 1, color: divider },
+    pinnedRowFontWeight: 600,
+    rowHoverColor: v('accent', 0.7),
+    selectedRowBackgroundColor: v('primary', isLight ? 0.08 : 0.16),
+    oddRowBackgroundColor: 'transparent',
+    iconColor: v('muted-foreground'),
+    iconSize: 16,
+    iconButtonHoverBackgroundColor: v('accent-hover'),
+    iconButtonBorderRadius: 999,
+    checkboxBorderRadius: 4,
+    checkboxBorderWidth: 1.5,
+    checkboxUncheckedBorderColor: v('muted-foreground'),
+    checkboxCheckedBackgroundColor: primary.main,
+    checkboxCheckedBorderColor: primary.main,
+    checkboxIndeterminateBackgroundColor: primary.main,
+    checkboxIndeterminateBorderColor: primary.main,
+    inputBorder: { style: 'solid', width: 1, color: v('border') },
+    inputBorderRadius: radius.sm,
+    inputFocusBorder: { style: 'solid', width: 1, color: primary.main },
+    inputFocusShadow: `0 0 0 2px ${v('primary', 0.16)}`,
+    inputHeight: 32,
+    inputInvalidBorder: { style: 'solid', width: 1, color: error.main },
+    inputPlaceholderTextColor: v('input-placeholder'),
+    invalidColor: error.main,
+    focusShadow: `0 0 0 2px ${v('primary', 0.24)}`,
+    cellEditingBorder: { style: 'solid', width: 2, color: primary.main },
+    cellEditingShadow: 'var(--mnl-shadow-z8)',
+    rangeSelectionBorderColor: primary.main,
+    rangeSelectionBackgroundColor: alpha(primary.main, 0.08),
+    rangeSelectionHighlightColor: alpha(primary.main, 0.2),
+    rangeHeaderHighlightColor: alpha(primary.main, 0.12),
+    rowDragIndicatorColor: primary.main,
+    rowDragIndicatorWidth: 2,
+    dragHandleColor: v('muted-foreground', 0.6),
+    menuBackgroundColor: v('popover'),
+    menuBorder: { style: 'solid', width: 1, color: divider },
+    menuShadow: 'var(--mnl-shadow-dropdown)',
+    menuSeparatorColor: divider,
+    menuTextColor: v('foreground'),
+    popupShadow: 'var(--mnl-shadow-dropdown)',
+    cardShadow: 'var(--mnl-shadow-card)',
+    dialogShadow: 'var(--mnl-shadow-dropdown)',
+    dialogBorder: false,
+    dropdownShadow: 'var(--mnl-shadow-dropdown)',
+    tooltipBackgroundColor: isLight ? 'rgba(0, 0, 0, 0.85)' : v('popover'),
+    tooltipTextColor: '#FFFFFF',
+    tooltipBorder: false,
+    panelBackgroundColor: v('card'),
+    panelTitleBarBackgroundColor: v('accent'),
+    sideBarBackgroundColor: v('card'),
+    sideButtonBarBackgroundColor: v('card'),
+    sideButtonSelectedBackgroundColor: v('accent'),
+    sideButtonSelectedUnderlineColor: primary.main,
+    sidePanelBorder: { style: 'solid', width: 1, color: divider },
+    toolPanelSeparatorBorder: { style: 'solid', width: 1, color: divider },
+    statusBarLabelColor: v('muted-foreground'),
+    statusBarValueColor: v('foreground'),
+    statusBarValueFontWeight: 600,
+    columnDropCellBackgroundColor: v('accent'),
+    columnDropCellBorder: false,
+    columnDropCellTextColor: v('foreground'),
+    tabSelectedUnderlineColor: primary.main,
+    tabSelectedTextColor: primary.main,
+    tabTextColor: v('muted-foreground'),
+    scrollbarThumbColor: v('muted-foreground', 0.4),
+    scrollbarTrackColor: 'transparent',
+    dragAndDropImageBackgroundColor: v('card'),
+    dragAndDropImageShadow: 'var(--mnl-shadow-z16)',
+    dragAndDropImageBorder: false,
+    valueChangeValueHighlightBackgroundColor: alpha(primary.main, 0.2),
+    rowLoadingSkeletonEffectColor: v('accent-dark'),
+    modalOverlayBackgroundColor: v('background', 0.6),
+    toggleButtonOnBackgroundColor: primary.main,
+  });
+}

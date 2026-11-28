@@ -1,0 +1,139 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "voucher",
+  "mode": "view",
+  "entity": {
+    "name": "سند مالی",
+    "idField": "id",
+    "titleField": "description"
+  },
+  "page": {
+    "title": "سند مالی",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "description"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "draft",
+        "label": "یادداشت",
+        "color": "default"
+      },
+      {
+        "value": "temporary",
+        "label": "موقت",
+        "color": "warning"
+      },
+      {
+        "value": "final",
+        "label": "قطعی",
+        "color": "success"
+      }
+    ],
+    "kind": [
+      {
+        "value": "عمومی",
+        "label": "عمومی"
+      },
+      {
+        "value": "افتتاحیه",
+        "label": "افتتاحیه"
+      },
+      {
+        "value": "اختتامیه",
+        "label": "اختتامیه"
+      },
+      {
+        "value": "اصلاحی",
+        "label": "اصلاحی"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "description",
+      "header": "شرح",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "kind",
+      "header": "نوع سند",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "debit",
+      "header": "بدهکار",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "credit",
+      "header": "بستانکار",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

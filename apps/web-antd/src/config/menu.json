@@ -1,0 +1,6185 @@
+[
+  {
+    "id": 1,
+    "name": "QuickAccess",
+    "path": "/quick-access",
+    "meta": {
+      "icon": "fa-solid:bolt",
+      "title": "دسترسی سریع"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 2,
+        "name": "QuickAccess1",
+        "path": "access-1",
+        "meta": {
+          "icon": "fa-solid:star",
+          "title": "دسترسی ۱"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «دسترسی ۱»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "task",
+                "data": "quick-access-access-1",
+                "props": {
+                  "widget": {
+                    "title": "دسترسی ۱",
+                    "modal": {
+                      "title": "جزئیات — دسترسی ۱"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "task",
+                "data": "quick-access-access-1",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند دسترسی ۱"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 3,
+        "name": "QuickAccess2",
+        "path": "access-2",
+        "meta": {
+          "icon": "fa-solid:star",
+          "title": "دسترسی ۲"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «دسترسی ۲»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "task",
+                "data": "quick-access-access-2",
+                "props": {
+                  "widget": {
+                    "title": "دسترسی ۲",
+                    "modal": {
+                      "title": "جزئیات — دسترسی ۲"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "task",
+                "data": "quick-access-access-2",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند دسترسی ۲"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dashboard",
+    "path": "/dashboard",
+    "meta": {
+      "icon": "fa-solid:gauge-high",
+      "title": "داشبورد"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 5,
+        "name": "DashboardTechnical",
+        "path": "technical",
+        "meta": {
+          "icon": "fa-solid:screwdriver-wrench",
+          "title": "داشبورد فنی",
+          "affixTab": true
+        },
+        "page": {
+          "description": "نمای کلی فنی با نمودار و فهرست آخرین موارد",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "work-order",
+                "data": "dashboard-technical",
+                "props": {
+                  "chart": {
+                    "title": "روند دستور کار"
+                  }
+                }
+              },
+              {
+                "id": "chart-2",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "work-order",
+                "data": "dashboard-technical",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "chart": {
+                    "title": "سهم وضعیت‌ها",
+                    "chart": {
+                      "type": "pie",
+                      "legend": true
+                    },
+                    "splitBy": {
+                      "field": "status",
+                      "aggregate": "count",
+                      "labels": {
+                        "open": "باز",
+                        "running": "در حال انجام",
+                        "done": "بسته شده",
+                        "cancelled": "لغو"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "work-order",
+                "data": "dashboard-technical",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "widget": {
+                    "title": "آخرین موارد دستور کار"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 6,
+        "name": "DashboardProduction",
+        "path": "production",
+        "meta": {
+          "icon": "fa-solid:industry",
+          "title": "داشبورد تولید"
+        },
+        "page": {
+          "description": "نمای کلی تولید با نمودار و فهرست آخرین موارد",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "production-unit",
+                "data": "dashboard-production",
+                "props": {
+                  "chart": {
+                    "title": "روند آمار تولید"
+                  }
+                }
+              },
+              {
+                "id": "chart-2",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "production-unit",
+                "data": "dashboard-production",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "chart": {
+                    "title": "سهم وضعیت‌ها",
+                    "chart": {
+                      "type": "pie",
+                      "legend": true
+                    },
+                    "splitBy": {
+                      "field": "status",
+                      "aggregate": "count",
+                      "labels": {
+                        "normal": "عادی",
+                        "warning": "هشدار",
+                        "stopped": "توقف"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "production-unit",
+                "data": "dashboard-production",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "widget": {
+                    "title": "آخرین موارد آمار تولید"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 7,
+        "name": "DashboardSales",
+        "path": "sales",
+        "meta": {
+          "icon": "fa-solid:chart-line",
+          "title": "داشبورد فروش"
+        },
+        "page": {
+          "description": "نمای کلی فروش با نمودار و فهرست آخرین موارد",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "sales-order",
+                "data": "dashboard-sales",
+                "props": {
+                  "chart": {
+                    "title": "روند سفارش"
+                  }
+                }
+              },
+              {
+                "id": "chart-2",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "sales-order",
+                "data": "dashboard-sales",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "chart": {
+                    "title": "سهم وضعیت‌ها",
+                    "chart": {
+                      "type": "pie",
+                      "legend": true
+                    },
+                    "splitBy": {
+                      "field": "status",
+                      "aggregate": "count",
+                      "labels": {
+                        "registered": "ثبت شده",
+                        "confirmed": "تأیید شده",
+                        "loading": "در حال بارگیری",
+                        "delivered": "تحویل شده",
+                        "cancelled": "لغو شده"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "sales-order",
+                "data": "dashboard-sales",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "widget": {
+                    "title": "آخرین موارد سفارش"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 8,
+        "name": "DashboardSystem",
+        "path": "system",
+        "meta": {
+          "icon": "fa-solid:server",
+          "title": "داشبورد سامانه"
+        },
+        "page": {
+          "description": "نمای کلی سامانه با نمودار و فهرست آخرین موارد",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "system-log",
+                "data": "dashboard-system",
+                "props": {
+                  "chart": {
+                    "title": "روند رویداد سامانه"
+                  }
+                }
+              },
+              {
+                "id": "chart-2",
+                "type": "date-chart",
+                "span": 1,
+                "preset": "system-log",
+                "data": "dashboard-system",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "chart": {
+                    "title": "سهم وضعیت‌ها",
+                    "chart": {
+                      "type": "pie",
+                      "legend": true
+                    },
+                    "splitBy": {
+                      "field": "status",
+                      "aggregate": "count",
+                      "labels": {
+                        "info": "اطلاع",
+                        "warning": "هشدار",
+                        "error": "خطا"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "system-log",
+                "data": "dashboard-system",
+                "syncRangeWith": "chart-1",
+                "props": {
+                  "widget": {
+                    "title": "آخرین موارد رویداد سامانه"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Admin",
+    "path": "/admin",
+    "meta": {
+      "icon": "fa-solid:building-user",
+      "title": "اداری"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 10,
+        "name": "AdminPersonnel",
+        "path": "personnel",
+        "meta": {
+          "icon": "fa-solid:users",
+          "title": "پرسنل کارخانه"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «پرسنل کارخانه»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "personnel",
+                "data": "admin-personnel",
+                "props": {
+                  "widget": {
+                    "title": "پرسنل کارخانه",
+                    "modal": {
+                      "title": "جزئیات — پرسنل کارخانه"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "personnel",
+                "data": "admin-personnel",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند پرسنل کارخانه"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 11,
+        "name": "AdminLetters",
+        "path": "letters",
+        "meta": {
+          "icon": "fa-solid:envelope-open-text",
+          "title": "مکاتبات نامه ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «مکاتبات نامه ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "letter",
+                "data": "admin-letters",
+                "props": {
+                  "widget": {
+                    "title": "مکاتبات نامه ها",
+                    "modal": {
+                      "title": "جزئیات — مکاتبات نامه ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "letter",
+                "data": "admin-letters",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند مکاتبات نامه ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 12,
+        "name": "AdminLeaveRequests",
+        "path": "leave-requests",
+        "meta": {
+          "icon": "fa-solid:umbrella-beach",
+          "title": "درخواست مرخصی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «درخواست مرخصی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "hr-leave",
+                "data": "admin-leave-requests",
+                "props": {
+                  "widget": {
+                    "title": "درخواست مرخصی",
+                    "modal": {
+                      "title": "جزئیات — درخواست مرخصی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "hr-leave",
+                "data": "admin-leave-requests",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند درخواست مرخصی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 13,
+        "name": "AdminOvertime",
+        "path": "overtime",
+        "meta": {
+          "icon": "fa-solid:business-time",
+          "title": "درخواست اضافه کاری"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «درخواست اضافه کاری»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "hr-overtime",
+                "data": "admin-overtime",
+                "props": {
+                  "widget": {
+                    "title": "درخواست اضافه کاری",
+                    "modal": {
+                      "title": "جزئیات — درخواست اضافه کاری"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "hr-overtime",
+                "data": "admin-overtime",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند درخواست اضافه کاری"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 14,
+        "name": "AdminLoans",
+        "path": "loans",
+        "meta": {
+          "icon": "fa-solid:hand-holding-dollar",
+          "title": "وام/مساعده"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «وام/مساعده»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "hr-loan",
+                "data": "admin-loans",
+                "props": {
+                  "widget": {
+                    "title": "وام/مساعده",
+                    "modal": {
+                      "title": "جزئیات — وام/مساعده"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "hr-loan",
+                "data": "admin-loans",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند وام/مساعده"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 15,
+        "name": "AdminShiftSwap",
+        "path": "shift-swap",
+        "meta": {
+          "icon": "fa-solid:right-left",
+          "title": "تعویض شیفت"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «تعویض شیفت»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "hr-shift-swap",
+                "data": "admin-shift-swap",
+                "props": {
+                  "widget": {
+                    "title": "تعویض شیفت",
+                    "modal": {
+                      "title": "جزئیات — تعویض شیفت"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "hr-shift-swap",
+                "data": "admin-shift-swap",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند تعویض شیفت"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 16,
+        "name": "AdminMissions",
+        "path": "missions",
+        "meta": {
+          "icon": "fa-solid:plane-departure",
+          "title": "ماموریت ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «ماموریت ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "hr-mission",
+                "data": "admin-missions",
+                "props": {
+                  "widget": {
+                    "title": "ماموریت ها",
+                    "modal": {
+                      "title": "جزئیات — ماموریت ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "hr-mission",
+                "data": "admin-missions",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند ماموریت ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 17,
+        "name": "AdminOffRequests",
+        "path": "off-requests",
+        "meta": {
+          "icon": "fa-solid:calendar-xmark",
+          "title": "درخواست آف"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «درخواست آف»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "hr-leave",
+                "data": "admin-off-requests",
+                "props": {
+                  "widget": {
+                    "title": "درخواست آف",
+                    "modal": {
+                      "title": "جزئیات — درخواست آف"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "hr-leave",
+                "data": "admin-off-requests",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند درخواست آف"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 18,
+        "name": "AdminEvaluation",
+        "path": "evaluation",
+        "meta": {
+          "icon": "fa-solid:clipboard-check",
+          "title": "ارزشیابی کارکنان"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «ارزشیابی کارکنان»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "evaluation",
+                "data": "admin-evaluation",
+                "props": {
+                  "widget": {
+                    "title": "ارزشیابی کارکنان",
+                    "modal": {
+                      "title": "جزئیات — ارزشیابی کارکنان"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "evaluation",
+                "data": "admin-evaluation",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند ارزشیابی کارکنان"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 19,
+        "name": "AdminInsurance",
+        "path": "insurance",
+        "meta": {
+          "icon": "fa-solid:shield-heart",
+          "title": "بیمه تکمیلی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «بیمه تکمیلی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "insurance",
+                "data": "admin-insurance",
+                "props": {
+                  "widget": {
+                    "title": "بیمه تکمیلی",
+                    "modal": {
+                      "title": "جزئیات — بیمه تکمیلی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "insurance",
+                "data": "admin-insurance",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند بیمه تکمیلی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 20,
+        "name": "AdminSickLeave",
+        "path": "sick-leave",
+        "meta": {
+          "icon": "fa-solid:notes-medical",
+          "title": "استعلاجی ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «استعلاجی ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "hr-leave",
+                "data": "admin-sick-leave",
+                "props": {
+                  "widget": {
+                    "title": "استعلاجی ها",
+                    "modal": {
+                      "title": "جزئیات — استعلاجی ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "hr-leave",
+                "data": "admin-sick-leave",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند استعلاجی ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 21,
+        "name": "AdminJobInvitations",
+        "path": "job-invitations",
+        "meta": {
+          "icon": "fa-solid:user-plus",
+          "title": "دعوت به کار"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «دعوت به کار»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "recruitment",
+                "data": "admin-job-invitations",
+                "props": {
+                  "widget": {
+                    "title": "دعوت به کار",
+                    "modal": {
+                      "title": "جزئیات — دعوت به کار"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "recruitment",
+                "data": "admin-job-invitations",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند دعوت به کار"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 22,
+        "name": "AdminTaxiBills",
+        "path": "taxi-bills",
+        "meta": {
+          "icon": "fa-solid:taxi",
+          "title": "قبوض آژانس"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «قبوض آژانس»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "taxi-bill",
+                "data": "admin-taxi-bills",
+                "props": {
+                  "widget": {
+                    "title": "قبوض آژانس",
+                    "modal": {
+                      "title": "جزئیات — قبوض آژانس"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "taxi-bill",
+                "data": "admin-taxi-bills",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند قبوض آژانس"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 23,
+        "name": "AdminContractorContracts",
+        "path": "contractor-contracts",
+        "meta": {
+          "icon": "fa-solid:file-signature",
+          "title": "قراردادهای پیمانی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «قراردادهای پیمانی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "contract",
+                "data": "admin-contractor-contracts",
+                "props": {
+                  "widget": {
+                    "title": "قراردادهای پیمانی",
+                    "modal": {
+                      "title": "جزئیات — قراردادهای پیمانی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "contract",
+                "data": "admin-contractor-contracts",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند قراردادهای پیمانی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 24,
+        "name": "AdminGuardReports",
+        "path": "guard-reports",
+        "meta": {
+          "icon": "fa-solid:user-shield",
+          "title": "گزارش نگهبانی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «گزارش نگهبانی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "guard-report",
+                "data": "admin-guard-reports",
+                "props": {
+                  "widget": {
+                    "title": "گزارش نگهبانی",
+                    "modal": {
+                      "title": "جزئیات — گزارش نگهبانی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "guard-report",
+                "data": "admin-guard-reports",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند گزارش نگهبانی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 25,
+        "name": "AdminPersonnelContracts",
+        "path": "personnel-contracts",
+        "meta": {
+          "icon": "fa-solid:file-contract",
+          "title": "قراردادهای پرسنل"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «قراردادهای پرسنل»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "contract",
+                "data": "admin-personnel-contracts",
+                "props": {
+                  "widget": {
+                    "title": "قراردادهای پرسنل",
+                    "modal": {
+                      "title": "جزئیات — قراردادهای پرسنل"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "contract",
+                "data": "admin-personnel-contracts",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند قراردادهای پرسنل"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 26,
+        "name": "AdminPayslips",
+        "path": "payslips",
+        "meta": {
+          "icon": "fa-solid:money-check-dollar",
+          "title": "فیش حقوقی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «فیش حقوقی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "payslip",
+                "data": "admin-payslips",
+                "props": {
+                  "widget": {
+                    "title": "فیش حقوقی",
+                    "modal": {
+                      "title": "جزئیات — فیش حقوقی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "payslip",
+                "data": "admin-payslips",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند فیش حقوقی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Sales",
+    "path": "/sales",
+    "meta": {
+      "icon": "fa-solid:cart-shopping",
+      "title": "فروش"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 28,
+        "name": "SalesDealers",
+        "path": "dealers",
+        "meta": {
+          "icon": "fa-solid:handshake",
+          "title": "نمایندگان"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «نمایندگان»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "dealer",
+                "data": "sales-dealers",
+                "props": {
+                  "widget": {
+                    "title": "نمایندگان",
+                    "modal": {
+                      "title": "جزئیات — نمایندگان"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "dealer",
+                "data": "sales-dealers",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند نمایندگان"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 29,
+        "name": "SalesOrders",
+        "path": "orders",
+        "meta": {
+          "icon": "fa-solid:file-invoice",
+          "title": "سفارشات"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «سفارشات»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "sales-order",
+                "data": "sales-orders",
+                "props": {
+                  "widget": {
+                    "title": "سفارشات",
+                    "modal": {
+                      "title": "جزئیات — سفارشات"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "sales-order",
+                "data": "sales-orders",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند سفارشات"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 30,
+        "name": "SalesLoadings",
+        "path": "loadings",
+        "meta": {
+          "icon": "fa-solid:truck-ramp-box",
+          "title": "بارگیری ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «بارگیری ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "loading",
+                "data": "sales-loadings",
+                "props": {
+                  "widget": {
+                    "title": "بارگیری ها",
+                    "modal": {
+                      "title": "جزئیات — بارگیری ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "loading",
+                "data": "sales-loadings",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند بارگیری ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 31,
+        "name": "SalesProducts",
+        "path": "products",
+        "meta": {
+          "icon": "fa-solid:boxes-stacked",
+          "title": "محصولات"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «محصولات»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "product",
+                "data": "sales-products",
+                "props": {
+                  "widget": {
+                    "title": "محصولات",
+                    "modal": {
+                      "title": "جزئیات — محصولات"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "product",
+                "data": "sales-products",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند محصولات"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 32,
+        "name": "SalesCatalogs",
+        "path": "catalogs",
+        "meta": {
+          "icon": "fa-solid:book-open",
+          "title": "کاتالوگ ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «کاتالوگ ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "document",
+                "data": "sales-catalogs",
+                "props": {
+                  "widget": {
+                    "title": "کاتالوگ ها",
+                    "modal": {
+                      "title": "جزئیات — کاتالوگ ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "document",
+                "data": "sales-catalogs",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند کاتالوگ ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 33,
+        "name": "Sales3dLayout",
+        "path": "3d-layout",
+        "meta": {
+          "icon": "fa-solid:cube",
+          "title": "چیدمان سه بعدی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «چیدمان سه بعدی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "document",
+                "data": "sales-3d-layout",
+                "props": {
+                  "widget": {
+                    "title": "چیدمان سه بعدی",
+                    "modal": {
+                      "title": "جزئیات — چیدمان سه بعدی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "document",
+                "data": "sales-3d-layout",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند چیدمان سه بعدی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 34,
+        "name": "SalesComplaints",
+        "path": "complaints",
+        "meta": {
+          "icon": "fa-solid:face-frown",
+          "title": "شکایت مشتری"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «شکایت مشتری»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "complaint",
+                "data": "sales-complaints",
+                "props": {
+                  "widget": {
+                    "title": "شکایت مشتری",
+                    "modal": {
+                      "title": "جزئیات — شکایت مشتری"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "complaint",
+                "data": "sales-complaints",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند شکایت مشتری"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "ProductionPlan",
+    "path": "/production-plan",
+    "meta": {
+      "icon": "fa-solid:calendar-days",
+      "title": "برنامه تولید"
+    },
+    "page": {
+      "description": "فهرست، جست‌وجو و روند «برنامه تولید»",
+      "layout": {
+        "columns": 2,
+        "gap": 16,
+        "column": [
+          {
+            "id": "list-1",
+            "type": "date-grid",
+            "span": 2,
+            "preset": "production-plan",
+            "data": "production-plan",
+            "props": {
+              "widget": {
+                "title": "برنامه تولید",
+                "modal": {
+                  "title": "جزئیات — برنامه تولید"
+                }
+              }
+            }
+          },
+          {
+            "id": "chart-1",
+            "type": "date-chart",
+            "span": 2,
+            "preset": "production-plan",
+            "data": "production-plan",
+            "syncRangeWith": "list-1",
+            "props": {
+              "chart": {
+                "title": "روند برنامه تولید"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 36,
+    "name": "Commerce",
+    "path": "/commerce",
+    "meta": {
+      "icon": "fa-solid:briefcase",
+      "title": "اتوماسیون بازرگانی"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 37,
+        "name": "CommerceSuppliers",
+        "path": "suppliers",
+        "meta": {
+          "icon": "fa-solid:truck-field",
+          "title": "تامین کنندگان"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «تامین کنندگان»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "supplier",
+                "data": "commerce-suppliers",
+                "props": {
+                  "widget": {
+                    "title": "تامین کنندگان",
+                    "modal": {
+                      "title": "جزئیات — تامین کنندگان"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "supplier",
+                "data": "commerce-suppliers",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند تامین کنندگان"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 38,
+        "name": "CommerceRequests",
+        "path": "requests",
+        "meta": {
+          "icon": "fa-solid:clipboard-list",
+          "title": "درخواستها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «درخواستها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "purchase-request",
+                "data": "commerce-requests",
+                "props": {
+                  "widget": {
+                    "title": "درخواستها",
+                    "modal": {
+                      "title": "جزئیات — درخواستها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "purchase-request",
+                "data": "commerce-requests",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند درخواستها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 39,
+        "name": "CommerceInquiries",
+        "path": "inquiries",
+        "meta": {
+          "icon": "fa-solid:magnifying-glass-dollar",
+          "title": "استعلام ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «استعلام ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "inquiry",
+                "data": "commerce-inquiries",
+                "props": {
+                  "widget": {
+                    "title": "استعلام ها",
+                    "modal": {
+                      "title": "جزئیات — استعلام ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "inquiry",
+                "data": "commerce-inquiries",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند استعلام ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Finance",
+    "path": "/finance",
+    "meta": {
+      "icon": "fa-solid:coins",
+      "title": "اتوماسیون مالی"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 41,
+        "name": "FinanceAccountHeads",
+        "path": "account-heads",
+        "meta": {
+          "icon": "fa-solid:sitemap",
+          "title": "سرفصلها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «سرفصلها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "account-head",
+                "data": "finance-account-heads",
+                "props": {
+                  "widget": {
+                    "title": "سرفصلها",
+                    "modal": {
+                      "title": "جزئیات — سرفصلها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "account-head",
+                "data": "finance-account-heads",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند سرفصلها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 42,
+        "name": "FinanceVouchers",
+        "path": "vouchers",
+        "meta": {
+          "icon": "fa-solid:receipt",
+          "title": "اسناد مالی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «اسناد مالی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "voucher",
+                "data": "finance-vouchers",
+                "props": {
+                  "widget": {
+                    "title": "اسناد مالی",
+                    "modal": {
+                      "title": "جزئیات — اسناد مالی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "voucher",
+                "data": "finance-vouchers",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند اسناد مالی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "ProductionStats",
+    "path": "/production-stats",
+    "meta": {
+      "icon": "fa-solid:chart-column",
+      "title": "آمار تولید"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 44,
+        "name": "ProductionUnits",
+        "path": "units",
+        "meta": {
+          "icon": "fa-solid:industry",
+          "title": "واحدهای تولیدی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 45,
+            "name": "UnitCrusher",
+            "path": "crusher",
+            "meta": {
+              "icon": "fa-solid:hammer",
+              "title": "سنگ شکن"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «سنگ شکن»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-crusher",
+                    "props": {
+                      "widget": {
+                        "title": "سنگ شکن",
+                        "modal": {
+                          "title": "جزئیات — سنگ شکن"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-crusher",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند سنگ شکن"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 46,
+            "name": "UnitBallMill",
+            "path": "ball-mill",
+            "meta": {
+              "icon": "fa-solid:circle-notch",
+              "title": "بالمیل"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «بالمیل»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-ball-mill",
+                    "props": {
+                      "widget": {
+                        "title": "بالمیل",
+                        "modal": {
+                          "title": "جزئیات — بالمیل"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-ball-mill",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند بالمیل"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 47,
+            "name": "UnitSpray",
+            "path": "spray",
+            "meta": {
+              "icon": "fa-solid:spray-can",
+              "title": "اسپری"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «اسپری»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-spray",
+                    "props": {
+                      "widget": {
+                        "title": "اسپری",
+                        "modal": {
+                          "title": "جزئیات — اسپری"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-spray",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند اسپری"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 48,
+            "name": "UnitGlazePrep",
+            "path": "glaze-prep",
+            "meta": {
+              "icon": "fa-solid:flask",
+              "title": "لعاب سازی"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «لعاب سازی»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-glaze-prep",
+                    "props": {
+                      "widget": {
+                        "title": "لعاب سازی",
+                        "modal": {
+                          "title": "جزئیات — لعاب سازی"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-glaze-prep",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند لعاب سازی"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 49,
+            "name": "UnitPressDryer",
+            "path": "press-dryer",
+            "meta": {
+              "icon": "fa-solid:compress",
+              "title": "پرس و درایر"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «پرس و درایر»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-press-dryer",
+                    "props": {
+                      "widget": {
+                        "title": "پرس و درایر",
+                        "modal": {
+                          "title": "جزئیات — پرس و درایر"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-press-dryer",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند پرس و درایر"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 50,
+            "name": "UnitPrintGlaze",
+            "path": "print-glaze",
+            "meta": {
+              "icon": "fa-solid:print",
+              "title": "چاپ و لعاب"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «چاپ و لعاب»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-print-glaze",
+                    "props": {
+                      "widget": {
+                        "title": "چاپ و لعاب",
+                        "modal": {
+                          "title": "جزئیات — چاپ و لعاب"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-print-glaze",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند چاپ و لعاب"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 51,
+            "name": "UnitKiln",
+            "path": "kiln",
+            "meta": {
+              "icon": "fa-solid:fire",
+              "title": "کوره"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «کوره»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-kiln",
+                    "props": {
+                      "widget": {
+                        "title": "کوره",
+                        "modal": {
+                          "title": "جزئیات — کوره"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-kiln",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند کوره"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 52,
+            "name": "UnitChamfer",
+            "path": "chamfer",
+            "meta": {
+              "icon": "fa-solid:ruler-combined",
+              "title": "چمفر"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «چمفر»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-chamfer",
+                    "props": {
+                      "widget": {
+                        "title": "چمفر",
+                        "modal": {
+                          "title": "جزئیات — چمفر"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-chamfer",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند چمفر"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 53,
+            "name": "UnitPackaging",
+            "path": "packaging",
+            "meta": {
+              "icon": "fa-solid:box",
+              "title": "بسته بندی"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «بسته بندی»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-packaging",
+                    "props": {
+                      "widget": {
+                        "title": "بسته بندی",
+                        "modal": {
+                          "title": "جزئیات — بسته بندی"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-packaging",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند بسته بندی"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 54,
+            "name": "UnitProductStore",
+            "path": "product-store",
+            "meta": {
+              "icon": "fa-solid:warehouse",
+              "title": "انبار محصول"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «انبار محصول»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "stock-move",
+                    "data": "production-stats-units-product-store",
+                    "props": {
+                      "widget": {
+                        "title": "انبار محصول",
+                        "modal": {
+                          "title": "جزئیات — انبار محصول"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "stock-move",
+                    "data": "production-stats-units-product-store",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند انبار محصول"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 55,
+            "name": "UnitForklift",
+            "path": "forklift",
+            "meta": {
+              "icon": "fa-solid:dolly",
+              "title": "واحد لیفتراک"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «واحد لیفتراک»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "stock-move",
+                    "data": "production-stats-units-forklift",
+                    "props": {
+                      "widget": {
+                        "title": "واحد لیفتراک",
+                        "modal": {
+                          "title": "جزئیات — واحد لیفتراک"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "stock-move",
+                    "data": "production-stats-units-forklift",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند واحد لیفتراک"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 56,
+            "name": "UnitDryPowder",
+            "path": "dry-powder",
+            "meta": {
+              "icon": "fa-solid:wind",
+              "title": "پودر خشک"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «پودر خشک»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-dry-powder",
+                    "props": {
+                      "widget": {
+                        "title": "پودر خشک",
+                        "modal": {
+                          "title": "جزئیات — پودر خشک"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "production-unit",
+                    "data": "production-stats-units-dry-powder",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند پودر خشک"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Lab",
+    "path": "/lab",
+    "meta": {
+      "icon": "fa-solid:flask-vial",
+      "title": "آزمایشگاه"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 58,
+        "name": "LabFormulas",
+        "path": "formulas",
+        "meta": {
+          "icon": "fa-solid:vials",
+          "title": "فرمولها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «فرمولها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "formula",
+                "data": "lab-formulas",
+                "props": {
+                  "widget": {
+                    "title": "فرمولها",
+                    "modal": {
+                      "title": "جزئیات — فرمولها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "formula",
+                "data": "lab-formulas",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند فرمولها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 59,
+        "name": "LabMaterialHistory",
+        "path": "material-history",
+        "meta": {
+          "icon": "fa-solid:clock-rotate-left",
+          "title": "تاریخچه مواد"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «تاریخچه مواد»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "lab-test",
+                "data": "lab-material-history",
+                "props": {
+                  "widget": {
+                    "title": "تاریخچه مواد",
+                    "modal": {
+                      "title": "جزئیات — تاریخچه مواد"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "lab-test",
+                "data": "lab-material-history",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند تاریخچه مواد"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 60,
+        "name": "LabMaterialStore",
+        "path": "material-store",
+        "meta": {
+          "icon": "fa-solid:warehouse",
+          "title": "انبار مواد"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «انبار مواد»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "lab-material-store",
+                "props": {
+                  "widget": {
+                    "title": "انبار مواد",
+                    "modal": {
+                      "title": "جزئیات — انبار مواد"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "lab-material-store",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند انبار مواد"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Identities",
+    "path": "/identities",
+    "meta": {
+      "icon": "fa-solid:id-card",
+      "title": "شناسنامه ها"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 62,
+        "name": "IdentityDesign",
+        "path": "design",
+        "meta": {
+          "icon": "fa-solid:palette",
+          "title": "شناسنامه طرح"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «شناسنامه طرح»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "design-id",
+                "data": "identities-design",
+                "props": {
+                  "widget": {
+                    "title": "شناسنامه طرح",
+                    "modal": {
+                      "title": "جزئیات — شناسنامه طرح"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "design-id",
+                "data": "identities-design",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند شناسنامه طرح"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 63,
+        "name": "IdentityPallet",
+        "path": "pallet",
+        "meta": {
+          "icon": "fa-solid:pallet",
+          "title": "شناسنامه پالت"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «شناسنامه پالت»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "pallet",
+                "data": "identities-pallet",
+                "props": {
+                  "widget": {
+                    "title": "شناسنامه پالت",
+                    "modal": {
+                      "title": "جزئیات — شناسنامه پالت"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "pallet",
+                "data": "identities-pallet",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند شناسنامه پالت"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Maintenance",
+    "path": "/maintenance",
+    "meta": {
+      "icon": "fa-solid:screwdriver-wrench",
+      "title": "نگهداری تعمیرات"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 65,
+        "name": "MaintenancePlans",
+        "path": "plans",
+        "meta": {
+          "icon": "fa-solid:calendar-check",
+          "title": "برنامه ریزی ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «برنامه ریزی ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "pm-plan",
+                "data": "maintenance-plans",
+                "props": {
+                  "widget": {
+                    "title": "برنامه ریزی ها",
+                    "modal": {
+                      "title": "جزئیات — برنامه ریزی ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "pm-plan",
+                "data": "maintenance-plans",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند برنامه ریزی ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 66,
+        "name": "MaintenanceRequests",
+        "path": "requests",
+        "meta": {
+          "icon": "fa-solid:triangle-exclamation",
+          "title": "درخواست تعمیرات"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «درخواست تعمیرات»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "maintenance-request",
+                "data": "maintenance-requests",
+                "props": {
+                  "widget": {
+                    "title": "درخواست تعمیرات",
+                    "modal": {
+                      "title": "جزئیات — درخواست تعمیرات"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "maintenance-request",
+                "data": "maintenance-requests",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند درخواست تعمیرات"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 67,
+        "name": "MaintenanceWorkOrders",
+        "path": "work-orders",
+        "meta": {
+          "icon": "fa-solid:clipboard-list",
+          "title": "دستور کارها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «دستور کارها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "work-order",
+                "data": "maintenance-work-orders",
+                "props": {
+                  "widget": {
+                    "title": "دستور کارها",
+                    "modal": {
+                      "title": "جزئیات — دستور کارها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "work-order",
+                "data": "maintenance-work-orders",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند دستور کارها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 68,
+        "name": "MaintenanceGeneral",
+        "path": "general",
+        "meta": {
+          "icon": "fa-solid:layer-group",
+          "title": "عمومی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 69,
+            "name": "MaintenancePersonnel",
+            "path": "personnel",
+            "meta": {
+              "icon": "fa-solid:users-gear",
+              "title": "پرسنل"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «پرسنل»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "personnel",
+                    "data": "maintenance-general-personnel",
+                    "props": {
+                      "widget": {
+                        "title": "پرسنل",
+                        "modal": {
+                          "title": "جزئیات — پرسنل"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "personnel",
+                    "data": "maintenance-general-personnel",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند پرسنل"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 70,
+            "name": "MaintenanceEquipment",
+            "path": "equipment",
+            "meta": {
+              "icon": "fa-solid:gears",
+              "title": "تجهیزات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «تجهیزات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "equipment",
+                    "data": "maintenance-general-equipment",
+                    "props": {
+                      "widget": {
+                        "title": "تجهیزات",
+                        "modal": {
+                          "title": "جزئیات — تجهیزات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "equipment",
+                    "data": "maintenance-general-equipment",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند تجهیزات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 71,
+            "name": "MaintenanceSpareParts",
+            "path": "spare-parts",
+            "meta": {
+              "icon": "fa-solid:toolbox",
+              "title": "انبار قطعات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «انبار قطعات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "stock-item",
+                    "data": "maintenance-general-spare-parts",
+                    "props": {
+                      "widget": {
+                        "title": "انبار قطعات",
+                        "modal": {
+                          "title": "جزئیات — انبار قطعات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "stock-item",
+                    "data": "maintenance-general-spare-parts",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند انبار قطعات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 72,
+            "name": "MaintenanceDocuments",
+            "path": "documents",
+            "meta": {
+              "icon": "fa-solid:folder-open",
+              "title": "آرشیو مستندات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «آرشیو مستندات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "document",
+                    "data": "maintenance-general-documents",
+                    "props": {
+                      "widget": {
+                        "title": "آرشیو مستندات",
+                        "modal": {
+                          "title": "جزئیات — آرشیو مستندات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "document",
+                    "data": "maintenance-general-documents",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند آرشیو مستندات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Guard",
+    "path": "/guard",
+    "meta": {
+      "icon": "fa-solid:shield-halved",
+      "title": "نگهبانی"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 74,
+        "name": "GuardTraffic",
+        "path": "traffic",
+        "meta": {
+          "icon": "fa-solid:door-open",
+          "title": "ترددها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «ترددها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "traffic",
+                "data": "guard-traffic",
+                "props": {
+                  "widget": {
+                    "title": "ترددها",
+                    "modal": {
+                      "title": "جزئیات — ترددها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "traffic",
+                "data": "guard-traffic",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند ترددها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 75,
+        "name": "GuardVehicles",
+        "path": "vehicles",
+        "meta": {
+          "icon": "fa-solid:truck",
+          "title": "ماشین ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «ماشین ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "vehicle",
+                "data": "guard-vehicles",
+                "props": {
+                  "widget": {
+                    "title": "ماشین ها",
+                    "modal": {
+                      "title": "جزئیات — ماشین ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "vehicle",
+                "data": "guard-vehicles",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند ماشین ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 76,
+        "name": "GuardTaxiBills",
+        "path": "taxi-bills",
+        "meta": {
+          "icon": "fa-solid:taxi",
+          "title": "قبوض آژانس"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «قبوض آژانس»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "taxi-bill",
+                "data": "guard-taxi-bills",
+                "props": {
+                  "widget": {
+                    "title": "قبوض آژانس",
+                    "modal": {
+                      "title": "جزئیات — قبوض آژانس"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "taxi-bill",
+                "data": "guard-taxi-bills",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند قبوض آژانس"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Warehouse",
+    "path": "/warehouse",
+    "meta": {
+      "icon": "fa-solid:warehouse",
+      "title": "انبار"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 78,
+        "name": "WarehouseItems",
+        "path": "items",
+        "meta": {
+          "icon": "fa-solid:boxes-stacked",
+          "title": "انبار کالا"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «انبار کالا»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "stock-item",
+                "data": "warehouse-items",
+                "props": {
+                  "widget": {
+                    "title": "انبار کالا",
+                    "modal": {
+                      "title": "جزئیات — انبار کالا"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "stock-item",
+                "data": "warehouse-items",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند انبار کالا"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 79,
+        "name": "WarehouseClearance",
+        "path": "clearance",
+        "meta": {
+          "icon": "fa-solid:file-export",
+          "title": "ترخیص کالا"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «ترخیص کالا»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "warehouse-clearance",
+                "props": {
+                  "widget": {
+                    "title": "ترخیص کالا",
+                    "modal": {
+                      "title": "جزئیات — ترخیص کالا"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "warehouse-clearance",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند ترخیص کالا"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 80,
+        "name": "WarehouseIn",
+        "path": "in",
+        "meta": {
+          "icon": "fa-solid:arrow-right-to-bracket",
+          "title": "ورود انبار"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «ورود انبار»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "warehouse-in",
+                "props": {
+                  "widget": {
+                    "title": "ورود انبار",
+                    "modal": {
+                      "title": "جزئیات — ورود انبار"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "warehouse-in",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند ورود انبار"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 81,
+        "name": "WarehouseOut",
+        "path": "out",
+        "meta": {
+          "icon": "fa-solid:arrow-right-from-bracket",
+          "title": "خروج انبار"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «خروج انبار»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "warehouse-out",
+                "props": {
+                  "widget": {
+                    "title": "خروج انبار",
+                    "modal": {
+                      "title": "جزئیات — خروج انبار"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "stock-move",
+                "data": "warehouse-out",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند خروج انبار"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Monitoring",
+    "path": "/monitoring",
+    "meta": {
+      "icon": "fa-solid:display",
+      "title": "مانیتورینگ"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 83,
+        "name": "MonitoringSensors",
+        "path": "sensors",
+        "meta": {
+          "icon": "fa-solid:temperature-half",
+          "title": "سنسورها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «سنسورها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "sensor",
+                "data": "monitoring-sensors",
+                "props": {
+                  "widget": {
+                    "title": "سنسورها",
+                    "modal": {
+                      "title": "جزئیات — سنسورها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "sensor",
+                "data": "monitoring-sensors",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند سنسورها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 84,
+        "name": "MonitoringDaily",
+        "path": "daily-report",
+        "meta": {
+          "icon": "fa-solid:calendar-day",
+          "title": "گزارش روزانه"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «گزارش روزانه»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "production-unit",
+                "data": "monitoring-daily-report",
+                "props": {
+                  "widget": {
+                    "title": "گزارش روزانه",
+                    "modal": {
+                      "title": "جزئیات — گزارش روزانه"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "production-unit",
+                "data": "monitoring-daily-report",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند گزارش روزانه"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Facilities",
+    "path": "/facilities",
+    "meta": {
+      "icon": "fa-solid:toolbox",
+      "title": "امکانات"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 86,
+        "name": "FacilityUsers",
+        "path": "users",
+        "meta": {
+          "icon": "fa-solid:user-gear",
+          "title": "کاربران"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «کاربران»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "user",
+                "data": "facilities-users",
+                "props": {
+                  "widget": {
+                    "title": "کاربران",
+                    "modal": {
+                      "title": "جزئیات — کاربران"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "user",
+                "data": "facilities-users",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند کاربران"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 87,
+        "name": "FacilityRoles",
+        "path": "roles",
+        "meta": {
+          "icon": "fa-solid:user-lock",
+          "title": "سطوح دسترسی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «سطوح دسترسی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "role",
+                "data": "facilities-roles",
+                "props": {
+                  "widget": {
+                    "title": "سطوح دسترسی",
+                    "modal": {
+                      "title": "جزئیات — سطوح دسترسی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "role",
+                "data": "facilities-roles",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند سطوح دسترسی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 88,
+        "name": "FacilityLogs",
+        "path": "logs",
+        "meta": {
+          "icon": "fa-solid:list-check",
+          "title": "لاگها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «لاگها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "system-log",
+                "data": "facilities-logs",
+                "props": {
+                  "widget": {
+                    "title": "لاگها",
+                    "modal": {
+                      "title": "جزئیات — لاگها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "system-log",
+                "data": "facilities-logs",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند لاگها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 89,
+        "name": "FacilityMessages",
+        "path": "messages",
+        "meta": {
+          "icon": "fa-solid:envelope",
+          "title": "پیامها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «پیامها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "message",
+                "data": "facilities-messages",
+                "props": {
+                  "widget": {
+                    "title": "پیامها",
+                    "modal": {
+                      "title": "جزئیات — پیامها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "message",
+                "data": "facilities-messages",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند پیامها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 90,
+        "name": "FacilityGeneral",
+        "path": "general",
+        "meta": {
+          "icon": "fa-solid:layer-group",
+          "title": "عمومی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 91,
+            "name": "FacilityChat",
+            "path": "chat",
+            "meta": {
+              "icon": "fa-solid:comments",
+              "title": "چت"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «چت»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "message",
+                    "data": "facilities-general-chat",
+                    "props": {
+                      "widget": {
+                        "title": "چت",
+                        "modal": {
+                          "title": "جزئیات — چت"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "message",
+                    "data": "facilities-general-chat",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند چت"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 92,
+            "name": "FacilityPhoneBook",
+            "path": "phone-book",
+            "meta": {
+              "icon": "fa-solid:address-book",
+              "title": "دفترچه تلفن"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «دفترچه تلفن»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "contact",
+                    "data": "facilities-general-phone-book",
+                    "props": {
+                      "widget": {
+                        "title": "دفترچه تلفن",
+                        "modal": {
+                          "title": "جزئیات — دفترچه تلفن"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "contact",
+                    "data": "facilities-general-phone-book",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند دفترچه تلفن"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 93,
+            "name": "FacilityCalendar",
+            "path": "calendar",
+            "meta": {
+              "icon": "fa-solid:calendar",
+              "title": "تقویم"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «تقویم»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "meeting",
+                    "data": "facilities-general-calendar",
+                    "props": {
+                      "widget": {
+                        "title": "تقویم",
+                        "modal": {
+                          "title": "جزئیات — تقویم"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "meeting",
+                    "data": "facilities-general-calendar",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند تقویم"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 94,
+            "name": "FacilityMeetings",
+            "path": "meetings",
+            "meta": {
+              "icon": "fa-solid:people-group",
+              "title": "جلسات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «جلسات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "meeting",
+                    "data": "facilities-general-meetings",
+                    "props": {
+                      "widget": {
+                        "title": "جلسات",
+                        "modal": {
+                          "title": "جزئیات — جلسات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "meeting",
+                    "data": "facilities-general-meetings",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند جلسات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Development",
+    "path": "/development",
+    "meta": {
+      "icon": "fa-solid:code",
+      "title": "توسعه"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 96,
+        "name": "DevModules",
+        "path": "modules",
+        "meta": {
+          "icon": "fa-solid:puzzle-piece",
+          "title": "ماژولها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «ماژولها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "module",
+                "data": "development-modules",
+                "props": {
+                  "widget": {
+                    "title": "ماژولها",
+                    "modal": {
+                      "title": "جزئیات — ماژولها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "module",
+                "data": "development-modules",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند ماژولها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 97,
+        "name": "DevForms",
+        "path": "forms",
+        "meta": {
+          "icon": "fa-solid:rectangle-list",
+          "title": "فرم ها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «فرم ها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "module",
+                "data": "development-forms",
+                "props": {
+                  "widget": {
+                    "title": "فرم ها",
+                    "modal": {
+                      "title": "جزئیات — فرم ها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "module",
+                "data": "development-forms",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند فرم ها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 98,
+        "name": "DevReportBuilder",
+        "path": "report-builder",
+        "meta": {
+          "icon": "fa-solid:chart-pie",
+          "title": "گزارش ساز"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «گزارش ساز»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "module",
+                "data": "development-report-builder",
+                "props": {
+                  "widget": {
+                    "title": "گزارش ساز",
+                    "modal": {
+                      "title": "جزئیات — گزارش ساز"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "module",
+                "data": "development-report-builder",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند گزارش ساز"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 99,
+        "name": "DevFieldBuilder",
+        "path": "field-builder",
+        "meta": {
+          "icon": "fa-solid:i-cursor",
+          "title": "فیلد ساز"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «فیلد ساز»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "module",
+                "data": "development-field-builder",
+                "props": {
+                  "widget": {
+                    "title": "فیلد ساز",
+                    "modal": {
+                      "title": "جزئیات — فیلد ساز"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "module",
+                "data": "development-field-builder",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند فیلد ساز"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 100,
+        "name": "DevWebServices",
+        "path": "web-services",
+        "meta": {
+          "icon": "fa-solid:plug",
+          "title": "وب سرویسها"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «وب سرویسها»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "webservice",
+                "data": "development-web-services",
+                "props": {
+                  "widget": {
+                    "title": "وب سرویسها",
+                    "modal": {
+                      "title": "جزئیات — وب سرویسها"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "webservice",
+                "data": "development-web-services",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند وب سرویسها"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 101,
+        "name": "DevBackups",
+        "path": "backups",
+        "meta": {
+          "icon": "fa-solid:database",
+          "title": "کپی پشتیبان"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «کپی پشتیبان»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "backup",
+                "data": "development-backups",
+                "props": {
+                  "widget": {
+                    "title": "کپی پشتیبان",
+                    "modal": {
+                      "title": "جزئیات — کپی پشتیبان"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "backup",
+                "data": "development-backups",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند کپی پشتیبان"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Reports",
+    "path": "/reports",
+    "meta": {
+      "icon": "fa-solid:file-lines",
+      "title": "گزارشات"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 103,
+        "name": "ReportsTechnical",
+        "path": "technical",
+        "meta": {
+          "icon": "fa-solid:screwdriver-wrench",
+          "title": "گزارشات فنی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 104,
+            "name": "ReportMwt",
+            "path": "mwt",
+            "meta": {
+              "icon": "fa-solid:stopwatch",
+              "title": "گزارش MWT"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «گزارش MWT»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "mwt",
+                    "data": "reports-technical-mwt",
+                    "props": {
+                      "widget": {
+                        "title": "گزارش MWT",
+                        "modal": {
+                          "title": "جزئیات — گزارش MWT"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "mwt",
+                    "data": "reports-technical-mwt",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند گزارش MWT"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "ReportPersonnelWork",
+        "path": "personnel-work",
+        "meta": {
+          "icon": "fa-solid:user-clock",
+          "title": "گزارش کارکرد پرسنل"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «گزارش کارکرد پرسنل»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "attendance",
+                "data": "reports-personnel-work",
+                "props": {
+                  "widget": {
+                    "title": "گزارش کارکرد پرسنل",
+                    "modal": {
+                      "title": "جزئیات — گزارش کارکرد پرسنل"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "attendance",
+                "data": "reports-personnel-work",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند گزارش کارکرد پرسنل"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 106,
+        "name": "ReportsHr",
+        "path": "hr",
+        "meta": {
+          "icon": "fa-solid:id-badge",
+          "title": "گزارشات کارگزینی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 107,
+            "name": "ReportDismissals",
+            "path": "dismissals",
+            "meta": {
+              "icon": "fa-solid:user-minus",
+              "title": "گزارش وضعیت اخراجی ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «گزارش وضعیت اخراجی ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "personnel-exit",
+                    "data": "reports-hr-dismissals",
+                    "props": {
+                      "widget": {
+                        "title": "گزارش وضعیت اخراجی ها",
+                        "modal": {
+                          "title": "جزئیات — گزارش وضعیت اخراجی ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "personnel-exit",
+                    "data": "reports-hr-dismissals",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند گزارش وضعیت اخراجی ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 108,
+            "name": "ReportHirings",
+            "path": "hirings",
+            "meta": {
+              "icon": "fa-solid:user-check",
+              "title": "گزارش استخدامی ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «گزارش استخدامی ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "recruitment",
+                    "data": "reports-hr-hirings",
+                    "props": {
+                      "widget": {
+                        "title": "گزارش استخدامی ها",
+                        "modal": {
+                          "title": "جزئیات — گزارش استخدامی ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "recruitment",
+                    "data": "reports-hr-hirings",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند گزارش استخدامی ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 109,
+        "name": "ReportSystem",
+        "path": "system",
+        "meta": {
+          "icon": "fa-solid:server",
+          "title": "گزارشات سامانه"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «گزارشات سامانه»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "system-log",
+                "data": "reports-system",
+                "props": {
+                  "widget": {
+                    "title": "گزارشات سامانه",
+                    "modal": {
+                      "title": "جزئیات — گزارشات سامانه"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "system-log",
+                "data": "reports-system",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند گزارشات سامانه"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Definitions",
+    "path": "/definitions",
+    "meta": {
+      "icon": "fa-solid:book",
+      "title": "تعاریف پایه"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 111,
+        "name": "DefinitionsHr",
+        "path": "hr",
+        "meta": {
+          "icon": "fa-solid:id-badge",
+          "title": "کارگزینی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 112,
+            "name": "DefHrContractTypes",
+            "path": "contract-types",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "انواع قراردادها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «انواع قراردادها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-hr-contract-types",
+                    "props": {
+                      "widget": {
+                        "title": "انواع قراردادها",
+                        "modal": {
+                          "title": "جزئیات — انواع قراردادها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-hr-contract-types",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند انواع قراردادها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 113,
+            "name": "DefHrMilitaryStatus",
+            "path": "military-status",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "وضعیت سربازی"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «وضعیت سربازی»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-hr-military-status",
+                    "props": {
+                      "widget": {
+                        "title": "وضعیت سربازی",
+                        "modal": {
+                          "title": "جزئیات — وضعیت سربازی"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-hr-military-status",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند وضعیت سربازی"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 114,
+        "name": "DefinitionsMaintenance",
+        "path": "maintenance",
+        "meta": {
+          "icon": "fa-solid:screwdriver-wrench",
+          "title": "نگهداری و تعمیرات"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 115,
+            "name": "DefPmMotors",
+            "path": "motors",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "موتورها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «موتورها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-maintenance-motors",
+                    "props": {
+                      "widget": {
+                        "title": "موتورها",
+                        "modal": {
+                          "title": "جزئیات — موتورها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-maintenance-motors",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند موتورها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 116,
+            "name": "DefPmMachinery",
+            "path": "machinery",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "ماشین آلات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «ماشین آلات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-maintenance-machinery",
+                    "props": {
+                      "widget": {
+                        "title": "ماشین آلات",
+                        "modal": {
+                          "title": "جزئیات — ماشین آلات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-maintenance-machinery",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند ماشین آلات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 117,
+        "name": "DefinitionsProduction",
+        "path": "production",
+        "meta": {
+          "icon": "fa-solid:industry",
+          "title": "تولید"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 118,
+            "name": "DefProdCrushers",
+            "path": "crushers",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "سنگ شکن ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «سنگ شکن ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-crushers",
+                    "props": {
+                      "widget": {
+                        "title": "سنگ شکن ها",
+                        "modal": {
+                          "title": "جزئیات — سنگ شکن ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-crushers",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند سنگ شکن ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 119,
+            "name": "DefProdBodyPrep",
+            "path": "body-prep",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "تهیه بدنه"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «تهیه بدنه»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-body-prep",
+                    "props": {
+                      "widget": {
+                        "title": "تهیه بدنه",
+                        "modal": {
+                          "title": "جزئیات — تهیه بدنه"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-body-prep",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند تهیه بدنه"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 120,
+            "name": "DefProdPresses",
+            "path": "presses",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "پرس ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «پرس ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-presses",
+                    "props": {
+                      "widget": {
+                        "title": "پرس ها",
+                        "modal": {
+                          "title": "جزئیات — پرس ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-presses",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند پرس ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 121,
+            "name": "DefProdGlazePrep",
+            "path": "glaze-prep",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "لعابسازی"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «لعابسازی»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-glaze-prep",
+                    "props": {
+                      "widget": {
+                        "title": "لعابسازی",
+                        "modal": {
+                          "title": "جزئیات — لعابسازی"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-glaze-prep",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند لعابسازی"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 122,
+            "name": "DefProdPrinters",
+            "path": "printers",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "چاپ ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «چاپ ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-printers",
+                    "props": {
+                      "widget": {
+                        "title": "چاپ ها",
+                        "modal": {
+                          "title": "جزئیات — چاپ ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-printers",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند چاپ ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 123,
+            "name": "DefProdKilns",
+            "path": "kilns",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "کوره ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «کوره ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-kilns",
+                    "props": {
+                      "widget": {
+                        "title": "کوره ها",
+                        "modal": {
+                          "title": "جزئیات — کوره ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-kilns",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند کوره ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 124,
+            "name": "DefProdChamfers",
+            "path": "chamfers",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "چمفر ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «چمفر ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-chamfers",
+                    "props": {
+                      "widget": {
+                        "title": "چمفر ها",
+                        "modal": {
+                          "title": "جزئیات — چمفر ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-chamfers",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند چمفر ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 125,
+            "name": "DefProdPackagings",
+            "path": "packagings",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "بسته بندی ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «بسته بندی ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-packagings",
+                    "props": {
+                      "widget": {
+                        "title": "بسته بندی ها",
+                        "modal": {
+                          "title": "جزئیات — بسته بندی ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-packagings",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند بسته بندی ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 126,
+            "name": "DefProdWasteCauses",
+            "path": "waste-causes",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "علت ضایعات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «علت ضایعات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-waste-causes",
+                    "props": {
+                      "widget": {
+                        "title": "علت ضایعات",
+                        "modal": {
+                          "title": "جزئیات — علت ضایعات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-waste-causes",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند علت ضایعات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 127,
+            "name": "DefProdWasteTypes",
+            "path": "waste-types",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "نوع ضایعات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «نوع ضایعات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-waste-types",
+                    "props": {
+                      "widget": {
+                        "title": "نوع ضایعات",
+                        "modal": {
+                          "title": "جزئیات — نوع ضایعات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-waste-types",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند نوع ضایعات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 128,
+            "name": "DefProdStopCauses",
+            "path": "stop-causes",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "علت توقفات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «علت توقفات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-stop-causes",
+                    "props": {
+                      "widget": {
+                        "title": "علت توقفات",
+                        "modal": {
+                          "title": "جزئیات — علت توقفات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-stop-causes",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند علت توقفات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 129,
+            "name": "DefProdStopTypes",
+            "path": "stop-types",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "نوع توقفات"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «نوع توقفات»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-stop-types",
+                    "props": {
+                      "widget": {
+                        "title": "نوع توقفات",
+                        "modal": {
+                          "title": "جزئیات — نوع توقفات"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-stop-types",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند نوع توقفات"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 130,
+            "name": "DefProdQualityDropCauses",
+            "path": "quality-drop-causes",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "علت افت کیفیت"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «علت افت کیفیت»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-quality-drop-causes",
+                    "props": {
+                      "widget": {
+                        "title": "علت افت کیفیت",
+                        "modal": {
+                          "title": "جزئیات — علت افت کیفیت"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-quality-drop-causes",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند علت افت کیفیت"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 131,
+            "name": "DefProdMaterialStore",
+            "path": "material-store",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "انبار مواد"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «انبار مواد»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-material-store",
+                    "props": {
+                      "widget": {
+                        "title": "انبار مواد",
+                        "modal": {
+                          "title": "جزئیات — انبار مواد"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-material-store",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند انبار مواد"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 132,
+            "name": "DefProdWaterUsage",
+            "path": "water-usage",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "آب مصرفی"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «آب مصرفی»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-water-usage",
+                    "props": {
+                      "widget": {
+                        "title": "آب مصرفی",
+                        "modal": {
+                          "title": "جزئیات — آب مصرفی"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-water-usage",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند آب مصرفی"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 133,
+            "name": "DefProdFormulaReasons",
+            "path": "formula-reasons",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "دلایل طراحی فرمول"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «دلایل طراحی فرمول»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-formula-reasons",
+                    "props": {
+                      "widget": {
+                        "title": "دلایل طراحی فرمول",
+                        "modal": {
+                          "title": "جزئیات — دلایل طراحی فرمول"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-formula-reasons",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند دلایل طراحی فرمول"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 134,
+            "name": "DefProdPunchTypes",
+            "path": "punch-types",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "انواع پانچ"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «انواع پانچ»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-punch-types",
+                    "props": {
+                      "widget": {
+                        "title": "انواع پانچ",
+                        "modal": {
+                          "title": "جزئیات — انواع پانچ"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-punch-types",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند انواع پانچ"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 135,
+            "name": "DefProdCartonBrands",
+            "path": "carton-brands",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "برند های کارتن"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «برند های کارتن»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-carton-brands",
+                    "props": {
+                      "widget": {
+                        "title": "برند های کارتن",
+                        "modal": {
+                          "title": "جزئیات — برند های کارتن"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-carton-brands",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند برند های کارتن"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 136,
+            "name": "DefProdShifts",
+            "path": "shifts",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "شیفت ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «شیفت ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-shifts",
+                    "props": {
+                      "widget": {
+                        "title": "شیفت ها",
+                        "modal": {
+                          "title": "جزئیات — شیفت ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-shifts",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند شیفت ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 137,
+            "name": "DefProdSizes",
+            "path": "sizes",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "سایزها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «سایزها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-sizes",
+                    "props": {
+                      "widget": {
+                        "title": "سایزها",
+                        "modal": {
+                          "title": "جزئیات — سایزها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-sizes",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند سایزها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 138,
+            "name": "DefProdFactoryUnits",
+            "path": "factory-units",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "واحدهای کارخانه"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «واحدهای کارخانه»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-factory-units",
+                    "props": {
+                      "widget": {
+                        "title": "واحدهای کارخانه",
+                        "modal": {
+                          "title": "جزئیات — واحدهای کارخانه"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-production-factory-units",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند واحدهای کارخانه"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 139,
+        "name": "DefinitionsGeneral",
+        "path": "general",
+        "meta": {
+          "icon": "fa-solid:layer-group",
+          "title": "عمومی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 140,
+            "name": "DefGenCountries",
+            "path": "countries",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "کشورها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «کشورها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-general-countries",
+                    "props": {
+                      "widget": {
+                        "title": "کشورها",
+                        "modal": {
+                          "title": "جزئیات — کشورها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-general-countries",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند کشورها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 141,
+            "name": "DefGenTags",
+            "path": "tags",
+            "meta": {
+              "icon": "fa-solid:list-ul",
+              "title": "تگها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «تگها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-general-tags",
+                    "props": {
+                      "widget": {
+                        "title": "تگها",
+                        "modal": {
+                          "title": "جزئیات — تگها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "definition",
+                    "data": "definitions-general-tags",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند تگها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Settings",
+    "path": "/settings",
+    "meta": {
+      "icon": "fa-solid:gear",
+      "title": "تنظیمات"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 143,
+        "name": "SettingsAdmin",
+        "path": "admin",
+        "meta": {
+          "icon": "fa-solid:building-user",
+          "title": "اداری"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 144,
+            "name": "SettingsLeaves",
+            "path": "leaves",
+            "meta": {
+              "icon": "fa-solid:umbrella-beach",
+              "title": "مرخصی ها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «مرخصی ها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-admin-leaves",
+                    "props": {
+                      "widget": {
+                        "title": "مرخصی ها",
+                        "modal": {
+                          "title": "جزئیات — مرخصی ها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-admin-leaves",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند مرخصی ها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 145,
+            "name": "SettingsMissions",
+            "path": "missions",
+            "meta": {
+              "icon": "fa-solid:plane",
+              "title": "ماموریتها"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «ماموریتها»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-admin-missions",
+                    "props": {
+                      "widget": {
+                        "title": "ماموریتها",
+                        "modal": {
+                          "title": "جزئیات — ماموریتها"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-admin-missions",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند ماموریتها"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "id": 146,
+            "name": "SettingsOvertime",
+            "path": "overtime",
+            "meta": {
+              "icon": "fa-solid:business-time",
+              "title": "اضافه کاری"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «اضافه کاری»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-admin-overtime",
+                    "props": {
+                      "widget": {
+                        "title": "اضافه کاری",
+                        "modal": {
+                          "title": "جزئیات — اضافه کاری"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-admin-overtime",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند اضافه کاری"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 147,
+        "name": "SettingsGeneral",
+        "path": "general",
+        "meta": {
+          "icon": "fa-solid:sliders",
+          "title": "عمومی"
+        },
+        "type": "catalog",
+        "children": [
+          {
+            "id": 148,
+            "name": "SettingsPortal",
+            "path": "portal",
+            "meta": {
+              "icon": "fa-solid:wrench",
+              "title": "پیکربندی پورتال"
+            },
+            "page": {
+              "description": "فهرست، جست‌وجو و روند «پیکربندی پورتال»",
+              "layout": {
+                "columns": 2,
+                "gap": 16,
+                "column": [
+                  {
+                    "id": "list-1",
+                    "type": "date-grid",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-general-portal",
+                    "props": {
+                      "widget": {
+                        "title": "پیکربندی پورتال",
+                        "modal": {
+                          "title": "جزئیات — پیکربندی پورتال"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "id": "chart-1",
+                    "type": "date-chart",
+                    "span": 2,
+                    "preset": "setting",
+                    "data": "settings-general-portal",
+                    "syncRangeWith": "list-1",
+                    "props": {
+                      "chart": {
+                        "title": "روند پیکربندی پورتال"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Help",
+    "path": "/help",
+    "meta": {
+      "icon": "fa-solid:life-ring",
+      "title": "راهنما و پشتیبانی"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 150,
+        "name": "HelpCenter",
+        "path": "center",
+        "meta": {
+          "icon": "fa-solid:circle-question",
+          "title": "مرکز راهنما"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «مرکز راهنما»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "document",
+                "data": "help-center",
+                "props": {
+                  "widget": {
+                    "title": "مرکز راهنما",
+                    "modal": {
+                      "title": "جزئیات — مرکز راهنما"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "document",
+                "data": "help-center",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند مرکز راهنما"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 151,
+        "name": "SupportCenter",
+        "path": "support",
+        "meta": {
+          "icon": "fa-solid:headset",
+          "title": "مرکز پشتیبانی"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «مرکز پشتیبانی»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "ticket",
+                "data": "help-support",
+                "props": {
+                  "widget": {
+                    "title": "مرکز پشتیبانی",
+                    "modal": {
+                      "title": "جزئیات — مرکز پشتیبانی"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "ticket",
+                "data": "help-support",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند مرکز پشتیبانی"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Account",
+    "path": "/account",
+    "meta": {
+      "icon": "fa-solid:user",
+      "title": "کاربری"
+    },
+    "type": "catalog",
+    "children": [
+      {
+        "id": 153,
+        "name": "AccountChangePassword",
+        "path": "change-password",
+        "meta": {
+          "icon": "fa-solid:key",
+          "title": "تغییر رمز"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «تغییر رمز»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "user-activity",
+                "data": "account-change-password",
+                "props": {
+                  "widget": {
+                    "title": "تغییر رمز",
+                    "modal": {
+                      "title": "جزئیات — تغییر رمز"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "user-activity",
+                "data": "account-change-password",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند تغییر رمز"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 154,
+        "name": "AccountUi",
+        "path": "ui",
+        "meta": {
+          "icon": "fa-solid:palette",
+          "title": "رابط کاربری"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «رابط کاربری»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "user-activity",
+                "data": "account-ui",
+                "props": {
+                  "widget": {
+                    "title": "رابط کاربری",
+                    "modal": {
+                      "title": "جزئیات — رابط کاربری"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "user-activity",
+                "data": "account-ui",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند رابط کاربری"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 155,
+        "name": "AccountProfile",
+        "path": "profile",
+        "meta": {
+          "icon": "fa-solid:id-card",
+          "title": "اطلاعات کاربری"
+        },
+        "page": {
+          "description": "فهرست، جست‌وجو و روند «اطلاعات کاربری»",
+          "layout": {
+            "columns": 2,
+            "gap": 16,
+            "column": [
+              {
+                "id": "list-1",
+                "type": "date-grid",
+                "span": 2,
+                "preset": "user-activity",
+                "data": "account-profile",
+                "props": {
+                  "widget": {
+                    "title": "اطلاعات کاربری",
+                    "modal": {
+                      "title": "جزئیات — اطلاعات کاربری"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "chart-1",
+                "type": "date-chart",
+                "span": 2,
+                "preset": "user-activity",
+                "data": "account-profile",
+                "syncRangeWith": "list-1",
+                "props": {
+                  "chart": {
+                    "title": "روند اطلاعات کاربری"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": 156,
+        "name": "AccountLogout",
+        "path": "logout",
+        "meta": {
+          "icon": "fa-solid:right-from-bracket",
+          "title": "خروج"
+        },
+        "type": "action",
+        "action": "logout"
+      }
+    ]
+  }
+]

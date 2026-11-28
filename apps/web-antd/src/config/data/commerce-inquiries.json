@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "commerce-inquiries-0001",
+      "code": "IQ-1001",
+      "item": "تالک",
+      "supplier": "حمل‌ونقل آسیا",
+      "price": 892400000,
+      "deliveryDays": 58,
+      "date": "2026-11-05",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0002",
+      "code": "IQ-1012",
+      "item": "گلوله آلومینا",
+      "supplier": "گروه صنعتی کیان",
+      "price": 604000000,
+      "deliveryDays": 5,
+      "date": "2026-09-01",
+      "status": "rejected"
+    },
+    {
+      "id": "commerce-inquiries-0003",
+      "code": "IQ-1016",
+      "item": "سدیم تری‌پلی‌فسفات",
+      "supplier": "فروشگاه کاشی مهر",
+      "price": 235700000,
+      "deliveryDays": 14,
+      "date": "2026-08-24",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0004",
+      "code": "IQ-1027",
+      "item": "پالت چوبی",
+      "supplier": "پخش البرز",
+      "price": 875000000,
+      "deliveryDays": 7,
+      "date": "2026-07-21",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0005",
+      "code": "IQ-1030",
+      "item": "سیلیس",
+      "supplier": "گروه صنعتی کیان",
+      "price": 738700000,
+      "deliveryDays": 28,
+      "date": "2026-07-23",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0006",
+      "code": "IQ-1037",
+      "item": "سیلیس",
+      "supplier": "تجارت سپهر",
+      "price": 629600000,
+      "deliveryDays": 9,
+      "date": "2026-11-05",
+      "status": "rejected"
+    },
+    {
+      "id": "commerce-inquiries-0007",
+      "code": "IQ-1046",
+      "item": "سدیم تری‌پلی‌فسفات",
+      "supplier": "تجارت سپهر",
+      "price": 70500000,
+      "deliveryDays": 54,
+      "date": "2026-10-24",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0008",
+      "code": "IQ-1050",
+      "item": "تالک",
+      "supplier": "معدن سیلیس یزد",
+      "price": 869200000,
+      "deliveryDays": 9,
+      "date": "2026-11-24",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0009",
+      "code": "IQ-1062",
+      "item": "فلدسپات",
+      "supplier": "صنایع خاک چینی",
+      "price": 323900000,
+      "deliveryDays": 18,
+      "date": "2026-11-13",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0010",
+      "code": "IQ-1066",
+      "item": "پالت چوبی",
+      "supplier": "گروه صنعتی کیان",
+      "price": 64900000,
+      "deliveryDays": 24,
+      "date": "2026-08-30",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0011",
+      "code": "IQ-1076",
+      "item": "لعاب پایه",
+      "supplier": "کاشی آریا",
+      "price": 816800000,
+      "deliveryDays": 38,
+      "date": "2026-09-08",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0012",
+      "code": "IQ-1078",
+      "item": "گلوله آلومینا",
+      "supplier": "گروه صنعتی کیان",
+      "price": 877000000,
+      "deliveryDays": 60,
+      "date": "2026-10-10",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0013",
+      "code": "IQ-1086",
+      "item": "خاک بال‌کلی",
+      "supplier": "لعاب گستر",
+      "price": 873100000,
+      "deliveryDays": 15,
+      "date": "2026-10-15",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0014",
+      "code": "IQ-1093",
+      "item": "کارتن بسته‌بندی",
+      "supplier": "صنایع خاک چینی",
+      "price": 23100000,
+      "deliveryDays": 42,
+      "date": "2026-10-06",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0015",
+      "code": "IQ-1098",
+      "item": "تالک",
+      "supplier": "گروه صنعتی کیان",
+      "price": 81600000,
+      "deliveryDays": 31,
+      "date": "2026-10-02",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0016",
+      "code": "IQ-1108",
+      "item": "فلدسپات",
+      "supplier": "کاشی آریا",
+      "price": 55700000,
+      "deliveryDays": 34,
+      "date": "2026-10-15",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0017",
+      "code": "IQ-1115",
+      "item": "پالت چوبی",
+      "supplier": "کاشی آریا",
+      "price": 475900000,
+      "deliveryDays": 51,
+      "date": "2026-09-19",
+      "status": "rejected"
+    },
+    {
+      "id": "commerce-inquiries-0018",
+      "code": "IQ-1124",
+      "item": "سیلیس",
+      "supplier": "پخش البرز",
+      "price": 184500000,
+      "deliveryDays": 53,
+      "date": "2026-11-01",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0019",
+      "code": "IQ-1131",
+      "item": "سیلیس",
+      "supplier": "تجارت سپهر",
+      "price": 742700000,
+      "deliveryDays": 47,
+      "date": "2026-10-06",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0020",
+      "code": "IQ-1133",
+      "item": "سدیم تری‌پلی‌فسفات",
+      "supplier": "معدن سیلیس یزد",
+      "price": 134600000,
+      "deliveryDays": 56,
+      "date": "2026-11-04",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0021",
+      "code": "IQ-1143",
+      "item": "کائولن",
+      "supplier": "سرامیک پارس",
+      "price": 708400000,
+      "deliveryDays": 49,
+      "date": "2026-09-02",
+      "status": "rejected"
+    },
+    {
+      "id": "commerce-inquiries-0022",
+      "code": "IQ-1147",
+      "item": "رنگ دیجیتال",
+      "supplier": "بازرگانی نوین",
+      "price": 406000000,
+      "deliveryDays": 37,
+      "date": "2026-07-24",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0023",
+      "code": "IQ-1154",
+      "item": "تالک",
+      "supplier": "بازرگانی نوین",
+      "price": 826600000,
+      "deliveryDays": 25,
+      "date": "2026-08-21",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0024",
+      "code": "IQ-1165",
+      "item": "فریت",
+      "supplier": "بسته‌بندی ایرانیان",
+      "price": 565800000,
+      "deliveryDays": 20,
+      "date": "2026-07-28",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0025",
+      "code": "IQ-1171",
+      "item": "گلوله آلومینا",
+      "supplier": "پالت‌سازی آذر",
+      "price": 370700000,
+      "deliveryDays": 20,
+      "date": "2026-09-06",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0026",
+      "code": "IQ-1176",
+      "item": "فریت",
+      "supplier": "حمل‌ونقل آسیا",
+      "price": 661900000,
+      "deliveryDays": 14,
+      "date": "2026-06-17",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0027",
+      "code": "IQ-1182",
+      "item": "فریت",
+      "supplier": "حمل‌ونقل آسیا",
+      "price": 881500000,
+      "deliveryDays": 3,
+      "date": "2026-11-05",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0028",
+      "code": "IQ-1190",
+      "item": "تالک",
+      "supplier": "لعاب گستر",
+      "price": 581900000,
+      "deliveryDays": 4,
+      "date": "2026-11-16",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0029",
+      "code": "IQ-1202",
+      "item": "پالت چوبی",
+      "supplier": "سرامیک پارس",
+      "price": 459400000,
+      "deliveryDays": 17,
+      "date": "2026-08-27",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0030",
+      "code": "IQ-1206",
+      "item": "کارتن بسته‌بندی",
+      "supplier": "سرامیک پارس",
+      "price": 567500000,
+      "deliveryDays": 42,
+      "date": "2026-09-28",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0031",
+      "code": "IQ-1214",
+      "item": "رنگ دیجیتال",
+      "supplier": "سرامیک پارس",
+      "price": 376200000,
+      "deliveryDays": 11,
+      "date": "2026-08-17",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0032",
+      "code": "IQ-1222",
+      "item": "پالت چوبی",
+      "supplier": "معدن سیلیس یزد",
+      "price": 714600000,
+      "deliveryDays": 24,
+      "date": "2026-08-05",
+      "status": "rejected"
+    },
+    {
+      "id": "commerce-inquiries-0033",
+      "code": "IQ-1229",
+      "item": "کائولن",
+      "supplier": "لعاب گستر",
+      "price": 563000000,
+      "deliveryDays": 6,
+      "date": "2026-10-09",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0034",
+      "code": "IQ-1234",
+      "item": "رنگ دیجیتال",
+      "supplier": "پخش البرز",
+      "price": 141000000,
+      "deliveryDays": 45,
+      "date": "2026-10-31",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0035",
+      "code": "IQ-1242",
+      "item": "رنگ دیجیتال",
+      "supplier": "تجارت سپهر",
+      "price": 649300000,
+      "deliveryDays": 60,
+      "date": "2026-10-19",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0036",
+      "code": "IQ-1251",
+      "item": "لعاب پایه",
+      "supplier": "تجارت سپهر",
+      "price": 478200000,
+      "deliveryDays": 60,
+      "date": "2026-08-26",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0037",
+      "code": "IQ-1255",
+      "item": "فریت",
+      "supplier": "صنایع خاک چینی",
+      "price": 866500000,
+      "deliveryDays": 42,
+      "date": "2026-08-28",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0038",
+      "code": "IQ-1265",
+      "item": "فلدسپات",
+      "supplier": "مصالح ساختمانی امید",
+      "price": 612500000,
+      "deliveryDays": 18,
+      "date": "2026-08-20",
+      "status": "rejected"
+    },
+    {
+      "id": "commerce-inquiries-0039",
+      "code": "IQ-1268",
+      "item": "فریت",
+      "supplier": "لعاب گستر",
+      "price": 343500000,
+      "deliveryDays": 47,
+      "date": "2026-08-20",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0040",
+      "code": "IQ-1274",
+      "item": "سدیم تری‌پلی‌فسفات",
+      "supplier": "بازرگانی نوین",
+      "price": 281900000,
+      "deliveryDays": 17,
+      "date": "2026-11-24",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0041",
+      "code": "IQ-1281",
+      "item": "کائولن",
+      "supplier": "کاشی آریا",
+      "price": 684900000,
+      "deliveryDays": 28,
+      "date": "2026-09-20",
+      "status": "sent"
+    },
+    {
+      "id": "commerce-inquiries-0042",
+      "code": "IQ-1292",
+      "item": "خاک بال‌کلی",
+      "supplier": "معدن سیلیس یزد",
+      "price": 184000000,
+      "deliveryDays": 9,
+      "date": "2026-10-27",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0043",
+      "code": "IQ-1295",
+      "item": "گلوله آلومینا",
+      "supplier": "سرامیک پارس",
+      "price": 817300000,
+      "deliveryDays": 49,
+      "date": "2026-09-08",
+      "status": "selected"
+    },
+    {
+      "id": "commerce-inquiries-0044",
+      "code": "IQ-1304",
+      "item": "لعاب پایه",
+      "supplier": "پالت‌سازی آذر",
+      "price": 467200000,
+      "deliveryDays": 10,
+      "date": "2026-11-22",
+      "status": "received"
+    },
+    {
+      "id": "commerce-inquiries-0045",
+      "code": "IQ-1311",
+      "item": "خاک بال‌کلی",
+      "supplier": "گروه صنعتی کیان",
+      "price": 855600000,
+      "deliveryDays": 56,
+      "date": "2026-10-22",
+      "status": "received"
+    }
+  ]
+}

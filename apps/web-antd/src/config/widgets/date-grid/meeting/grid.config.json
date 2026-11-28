@@ -1,0 +1,144 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "meeting",
+  "mode": "view",
+  "entity": {
+    "name": "رویداد",
+    "idField": "id",
+    "titleField": "title"
+  },
+  "page": {
+    "title": "رویداد",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "title",
+        "organizer"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "scheduled",
+        "label": "برنامه‌ریزی شده",
+        "color": "info"
+      },
+      {
+        "value": "held",
+        "label": "برگزار شده",
+        "color": "success"
+      },
+      {
+        "value": "cancelled",
+        "label": "لغو شده",
+        "color": "default"
+      }
+    ],
+    "location": [
+      {
+        "value": "اتاق جلسات ۱",
+        "label": "اتاق جلسات ۱"
+      },
+      {
+        "value": "سالن اجتماعات",
+        "label": "سالن اجتماعات"
+      },
+      {
+        "value": "دفتر مدیریت",
+        "label": "دفتر مدیریت"
+      },
+      {
+        "value": "آنلاین",
+        "label": "آنلاین"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "title",
+      "header": "عنوان",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "organizer",
+      "header": "برگزارکننده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "location",
+      "header": "محل",
+      "type": "select",
+      "options": "location",
+      "width": 150
+    },
+    {
+      "field": "participants",
+      "header": "تعداد شرکت‌کننده",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "duration",
+      "header": "مدت (دقیقه)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ جلسه",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-factory-units-0001",
+      "code": "DF-1000",
+      "title": "سنگ شکن",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "مریم صادقی",
+      "date": "2026-01-22",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-factory-units-0002",
+      "code": "DF-1007",
+      "title": "بالمیل",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": false,
+      "creator": "رضا عباسی",
+      "date": "2025-10-05",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-factory-units-0003",
+      "code": "DF-1017",
+      "title": "پرس",
+      "description": "—",
+      "active": true,
+      "creator": "یاسر حسینی",
+      "date": "2025-06-20",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-factory-units-0004",
+      "code": "DF-1027",
+      "title": "کوره",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "شیما حسینی",
+      "date": "2026-10-26",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-factory-units-0005",
+      "code": "DF-1031",
+      "title": "بسته‌بندی",
+      "description": "—",
+      "active": true,
+      "creator": "حسین محمدی",
+      "date": "2026-08-01",
+      "status": "inactive"
+    }
+  ]
+}

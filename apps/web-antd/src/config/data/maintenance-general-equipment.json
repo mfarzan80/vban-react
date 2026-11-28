@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "maintenance-general-equipment-0001",
+      "code": "EQ-1003",
+      "name": "دستگاه چمفر",
+      "unit": "چاپ و لعاب",
+      "maker": "سیتی",
+      "power": 383,
+      "date": "2022-10-04",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0002",
+      "code": "EQ-1008",
+      "name": "لیفتراک ۳",
+      "unit": "پرس و درایر",
+      "maker": "ساکمی",
+      "power": 357,
+      "date": "2025-02-28",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0003",
+      "code": "EQ-1016",
+      "name": "دستگاه چمفر",
+      "unit": "چاپ و لعاب",
+      "maker": "زیمنس",
+      "power": 247,
+      "date": "2025-02-04",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0004",
+      "code": "EQ-1027",
+      "name": "پرس ۲",
+      "unit": "بسته بندی",
+      "maker": "زیمنس",
+      "power": 223,
+      "date": "2026-02-23",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0005",
+      "code": "EQ-1030",
+      "name": "بالمیل ۲",
+      "unit": "انبار محصول",
+      "maker": "زیمنس",
+      "power": 72,
+      "date": "2026-11-27",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0006",
+      "code": "EQ-1037",
+      "name": "کوره رولری ۱",
+      "unit": "اسپری",
+      "maker": "سیتی",
+      "power": 265,
+      "date": "2025-11-05",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0007",
+      "code": "EQ-1046",
+      "name": "کوره رولری ۲",
+      "unit": "بسته بندی",
+      "maker": "سیتی",
+      "power": 158,
+      "date": "2023-12-08",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0008",
+      "code": "EQ-1050",
+      "name": "لیفتراک ۳",
+      "unit": "بالمیل",
+      "maker": "ساکمی",
+      "power": 268,
+      "date": "2025-12-20",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0009",
+      "code": "EQ-1056",
+      "name": "کمپرسور مرکزی",
+      "unit": "چمفر",
+      "maker": "ساکمی",
+      "power": 118,
+      "date": "2025-12-27",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0010",
+      "code": "EQ-1066",
+      "name": "بسته‌بندی اتوماتیک",
+      "unit": "اسپری",
+      "maker": "ساکمی",
+      "power": 383,
+      "date": "2023-12-23",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0011",
+      "code": "EQ-1075",
+      "name": "سنگ‌شکن فکی",
+      "unit": "چاپ و لعاب",
+      "maker": "ماشین‌سازی تبریز",
+      "power": 11,
+      "date": "2026-06-28",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0012",
+      "code": "EQ-1080",
+      "name": "خط چاپ دیجیتال",
+      "unit": "کوره",
+      "maker": "سیستم",
+      "power": 139,
+      "date": "2023-04-15",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0013",
+      "code": "EQ-1088",
+      "name": "تابلو برق اصلی",
+      "unit": "لعاب سازی",
+      "maker": "ماشین‌سازی تبریز",
+      "power": 106,
+      "date": "2021-06-26",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0014",
+      "code": "EQ-1097",
+      "name": "سنگ‌شکن فکی",
+      "unit": "چاپ و لعاب",
+      "maker": "ساکمی",
+      "power": 205,
+      "date": "2025-09-02",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0015",
+      "code": "EQ-1104",
+      "name": "کوره رولری ۱",
+      "unit": "بسته بندی",
+      "maker": "ساکمی",
+      "power": 335,
+      "date": "2026-03-12",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0016",
+      "code": "EQ-1107",
+      "name": "سنگ‌شکن فکی",
+      "unit": "چمفر",
+      "maker": "سیستم",
+      "power": 333,
+      "date": "2025-05-11",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0017",
+      "code": "EQ-1117",
+      "name": "کمپرسور مرکزی",
+      "unit": "بالمیل",
+      "maker": "زیمنس",
+      "power": 139,
+      "date": "2024-12-23",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0018",
+      "code": "EQ-1119",
+      "name": "کوره رولری ۱",
+      "unit": "بسته بندی",
+      "maker": "زیمنس",
+      "power": 366,
+      "date": "2024-12-29",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0019",
+      "code": "EQ-1127",
+      "name": "کوره رولری ۲",
+      "unit": "بسته بندی",
+      "maker": "ساکمی",
+      "power": 265,
+      "date": "2026-10-28",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0020",
+      "code": "EQ-1133",
+      "name": "دستگاه چمفر",
+      "unit": "چاپ و لعاب",
+      "maker": "زیمنس",
+      "power": 176,
+      "date": "2025-02-07",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0021",
+      "code": "EQ-1145",
+      "name": "بسته‌بندی اتوماتیک",
+      "unit": "اسپری",
+      "maker": "سیتی",
+      "power": 90,
+      "date": "2025-06-12",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0022",
+      "code": "EQ-1147",
+      "name": "کوره رولری ۱",
+      "unit": "بسته بندی",
+      "maker": "زیمنس",
+      "power": 248,
+      "date": "2026-03-09",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0023",
+      "code": "EQ-1154",
+      "name": "دستگاه چمفر",
+      "unit": "چمفر",
+      "maker": "ساکمی",
+      "power": 237,
+      "date": "2024-05-16",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0024",
+      "code": "EQ-1162",
+      "name": "اسپری درایر",
+      "unit": "کوره",
+      "maker": "زیمنس",
+      "power": 300,
+      "date": "2025-06-07",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0025",
+      "code": "EQ-1173",
+      "name": "کوره رولری ۲",
+      "unit": "کوره",
+      "maker": "سیستم",
+      "power": 330,
+      "date": "2025-05-25",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0026",
+      "code": "EQ-1179",
+      "name": "بالمیل ۲",
+      "unit": "پرس و درایر",
+      "maker": "سیستم",
+      "power": 287,
+      "date": "2025-04-09",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0027",
+      "code": "EQ-1183",
+      "name": "کوره رولری ۲",
+      "unit": "چمفر",
+      "maker": "زیمنس",
+      "power": 74,
+      "date": "2026-03-10",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0028",
+      "code": "EQ-1191",
+      "name": "خط چاپ دیجیتال",
+      "unit": "اسپری",
+      "maker": "زیمنس",
+      "power": 213,
+      "date": "2024-02-16",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0029",
+      "code": "EQ-1201",
+      "name": "بالمیل ۲",
+      "unit": "کوره",
+      "maker": "ماشین‌سازی تبریز",
+      "power": 70,
+      "date": "2025-10-06",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0030",
+      "code": "EQ-1206",
+      "name": "دستگاه چمفر",
+      "unit": "چاپ و لعاب",
+      "maker": "سیستم",
+      "power": 322,
+      "date": "2025-09-29",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0031",
+      "code": "EQ-1212",
+      "name": "دستگاه چمفر",
+      "unit": "بسته بندی",
+      "maker": "سیستم",
+      "power": 141,
+      "date": "2026-05-20",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0032",
+      "code": "EQ-1217",
+      "name": "کوره رولری ۲",
+      "unit": "چمفر",
+      "maker": "زیمنس",
+      "power": 79,
+      "date": "2025-08-23",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0033",
+      "code": "EQ-1228",
+      "name": "درایر عمودی",
+      "unit": "اسپری",
+      "maker": "سیتی",
+      "power": 344,
+      "date": "2025-11-03",
+      "status": "repair"
+    },
+    {
+      "id": "maintenance-general-equipment-0034",
+      "code": "EQ-1235",
+      "name": "پرس ۱",
+      "unit": "بالمیل",
+      "maker": "سیتی",
+      "power": 266,
+      "date": "2026-04-17",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0035",
+      "code": "EQ-1240",
+      "name": "کوره رولری ۲",
+      "unit": "سنگ شکن",
+      "maker": "سیستم",
+      "power": 309,
+      "date": "2022-08-11",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0036",
+      "code": "EQ-1250",
+      "name": "تابلو برق اصلی",
+      "unit": "کوره",
+      "maker": "سیستم",
+      "power": 252,
+      "date": "2026-03-19",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0037",
+      "code": "EQ-1255",
+      "name": "سنگ‌شکن فکی",
+      "unit": "پرس و درایر",
+      "maker": "ساکمی",
+      "power": 225,
+      "date": "2021-12-16",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0038",
+      "code": "EQ-1259",
+      "name": "خط چاپ دیجیتال",
+      "unit": "پرس و درایر",
+      "maker": "ماشین‌سازی تبریز",
+      "power": 74,
+      "date": "2024-05-23",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0039",
+      "code": "EQ-1267",
+      "name": "دستگاه چمفر",
+      "unit": "چاپ و لعاب",
+      "maker": "ماشین‌سازی تبریز",
+      "power": 246,
+      "date": "2026-11-08",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0040",
+      "code": "EQ-1274",
+      "name": "اسپری درایر",
+      "unit": "پرس و درایر",
+      "maker": "سیستم",
+      "power": 131,
+      "date": "2023-12-22",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0041",
+      "code": "EQ-1283",
+      "name": "تابلو برق اصلی",
+      "unit": "بسته بندی",
+      "maker": "سیتی",
+      "power": 52,
+      "date": "2026-07-02",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0042",
+      "code": "EQ-1292",
+      "name": "خط چاپ دیجیتال",
+      "unit": "کوره",
+      "maker": "ماشین‌سازی تبریز",
+      "power": 331,
+      "date": "2026-07-19",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0043",
+      "code": "EQ-1294",
+      "name": "بسته‌بندی اتوماتیک",
+      "unit": "پرس و درایر",
+      "maker": "ماشین‌سازی تبریز",
+      "power": 392,
+      "date": "2024-10-06",
+      "status": "active"
+    },
+    {
+      "id": "maintenance-general-equipment-0044",
+      "code": "EQ-1303",
+      "name": "سنگ‌شکن فکی",
+      "unit": "چمفر",
+      "maker": "زیمنس",
+      "power": 88,
+      "date": "2026-08-16",
+      "status": "inactive"
+    },
+    {
+      "id": "maintenance-general-equipment-0045",
+      "code": "EQ-1310",
+      "name": "تابلو برق اصلی",
+      "unit": "بسته بندی",
+      "maker": "سیستم",
+      "power": 162,
+      "date": "2026-09-10",
+      "status": "active"
+    }
+  ]
+}

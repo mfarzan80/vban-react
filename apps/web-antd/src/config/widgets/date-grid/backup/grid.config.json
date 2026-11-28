@@ -1,0 +1,129 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "backup",
+  "mode": "view",
+  "entity": {
+    "name": "نسخه پشتیبان",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "نسخه پشتیبان",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "name"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "success",
+        "label": "موفق",
+        "color": "success"
+      },
+      {
+        "value": "failed",
+        "label": "ناموفق",
+        "color": "error"
+      },
+      {
+        "value": "running",
+        "label": "در حال اجرا",
+        "color": "info"
+      }
+    ],
+    "kind": [
+      {
+        "value": "کامل",
+        "label": "کامل"
+      },
+      {
+        "value": "افزایشی",
+        "label": "افزایشی"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "name",
+      "header": "فایل",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "kind",
+      "header": "نوع",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "size",
+      "header": "حجم (MB)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "duration",
+      "header": "مدت (دقیقه)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-chamfers-0001",
+      "code": "DF-1002",
+      "title": "چمفر ۱",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "نرگس موسوی",
+      "date": "2025-10-29",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-production-chamfers-0002",
+      "code": "DF-1013",
+      "title": "چمفر ۲",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "مجید صادقی",
+      "date": "2026-07-10",
+      "status": "inactive"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "system-log",
+  "mode": "view",
+  "entity": {
+    "name": "رویداد سامانه",
+    "idField": "id",
+    "titleField": "user"
+  },
+  "page": {
+    "title": "رویداد سامانه",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "user",
+        "ip"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "info",
+        "label": "اطلاع",
+        "color": "info"
+      },
+      {
+        "value": "warning",
+        "label": "هشدار",
+        "color": "warning"
+      },
+      {
+        "value": "error",
+        "label": "خطا",
+        "color": "error"
+      }
+    ],
+    "action": [
+      {
+        "value": "ورود",
+        "label": "ورود"
+      },
+      {
+        "value": "خروج",
+        "label": "خروج"
+      },
+      {
+        "value": "ایجاد",
+        "label": "ایجاد"
+      },
+      {
+        "value": "ویرایش",
+        "label": "ویرایش"
+      },
+      {
+        "value": "حذف",
+        "label": "حذف"
+      },
+      {
+        "value": "خطا",
+        "label": "خطا"
+      }
+    ],
+    "module": [
+      {
+        "value": "اداری",
+        "label": "اداری"
+      },
+      {
+        "value": "فروش",
+        "label": "فروش"
+      },
+      {
+        "value": "تولید",
+        "label": "تولید"
+      },
+      {
+        "value": "انبار",
+        "label": "انبار"
+      },
+      {
+        "value": "مالی",
+        "label": "مالی"
+      },
+      {
+        "value": "نگهداری",
+        "label": "نگهداری"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "user",
+      "header": "کاربر",
+      "type": "text",
+      "minWidth": 150,
+      "width": 150
+    },
+    {
+      "field": "action",
+      "header": "عملیات",
+      "type": "select",
+      "options": "action",
+      "width": 150
+    },
+    {
+      "field": "module",
+      "header": "بخش",
+      "type": "select",
+      "options": "module",
+      "width": 150
+    },
+    {
+      "field": "ip",
+      "header": "IP",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "زمان",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

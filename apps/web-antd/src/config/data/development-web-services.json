@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "development-web-services-0001",
+      "code": "WS-1001",
+      "name": "بانک",
+      "endpoint": "/api/v1/tax",
+      "calls": 2960,
+      "latency": 902,
+      "date": "2026-11-27",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0002",
+      "code": "WS-1013",
+      "name": "سامانه مودیان",
+      "endpoint": "/api/v1/attendance",
+      "calls": 1625,
+      "latency": 732,
+      "date": "2026-11-20",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0003",
+      "code": "WS-1017",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/bank",
+      "calls": 2580,
+      "latency": 1094,
+      "date": "2026-11-26",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0004",
+      "code": "WS-1022",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 347,
+      "latency": 819,
+      "date": "2026-11-22",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0005",
+      "code": "WS-1032",
+      "name": "حضور و غیاب",
+      "endpoint": "/api/v1/bank",
+      "calls": 998,
+      "latency": 72,
+      "date": "2026-11-15",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0006",
+      "code": "WS-1038",
+      "name": "بانک",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 2813,
+      "latency": 1341,
+      "date": "2026-11-21",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0007",
+      "code": "WS-1044",
+      "name": "پیامک",
+      "endpoint": "/api/v1/sms",
+      "calls": 3731,
+      "latency": 463,
+      "date": "2026-11-11",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0008",
+      "code": "WS-1055",
+      "name": "باسکول",
+      "endpoint": "/api/v1/scale",
+      "calls": 1618,
+      "latency": 123,
+      "date": "2026-11-18",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0009",
+      "code": "WS-1059",
+      "name": "پیامک",
+      "endpoint": "/api/v1/attendance",
+      "calls": 154,
+      "latency": 161,
+      "date": "2026-11-26",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0010",
+      "code": "WS-1068",
+      "name": "بانک",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 2278,
+      "latency": 443,
+      "date": "2026-11-15",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0011",
+      "code": "WS-1076",
+      "name": "حضور و غیاب",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 887,
+      "latency": 103,
+      "date": "2026-11-10",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0012",
+      "code": "WS-1082",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/sms",
+      "calls": 4935,
+      "latency": 1194,
+      "date": "2026-11-19",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0013",
+      "code": "WS-1085",
+      "name": "بانک",
+      "endpoint": "/api/v1/tax",
+      "calls": 354,
+      "latency": 456,
+      "date": "2026-11-09",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0014",
+      "code": "WS-1091",
+      "name": "حضور و غیاب",
+      "endpoint": "/api/v1/sms",
+      "calls": 3852,
+      "latency": 454,
+      "date": "2026-11-15",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0015",
+      "code": "WS-1102",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/attendance",
+      "calls": 1762,
+      "latency": 129,
+      "date": "2026-11-24",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0016",
+      "code": "WS-1109",
+      "name": "حضور و غیاب",
+      "endpoint": "/api/v1/tax",
+      "calls": 1138,
+      "latency": 290,
+      "date": "2026-11-11",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0017",
+      "code": "WS-1115",
+      "name": "پیامک",
+      "endpoint": "/api/v1/bank",
+      "calls": 4093,
+      "latency": 53,
+      "date": "2026-11-18",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0018",
+      "code": "WS-1125",
+      "name": "بانک",
+      "endpoint": "/api/v1/sms",
+      "calls": 2837,
+      "latency": 1156,
+      "date": "2026-11-17",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0019",
+      "code": "WS-1128",
+      "name": "حضور و غیاب",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 4193,
+      "latency": 1428,
+      "date": "2026-11-04",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0020",
+      "code": "WS-1137",
+      "name": "پیامک",
+      "endpoint": "/api/v1/attendance",
+      "calls": 525,
+      "latency": 1037,
+      "date": "2026-11-15",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0021",
+      "code": "WS-1146",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/tax",
+      "calls": 4663,
+      "latency": 334,
+      "date": "2026-11-07",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0022",
+      "code": "WS-1153",
+      "name": "باسکول",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 577,
+      "latency": 1322,
+      "date": "2026-11-15",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0023",
+      "code": "WS-1155",
+      "name": "سامانه مودیان",
+      "endpoint": "/api/v1/tax",
+      "calls": 1039,
+      "latency": 584,
+      "date": "2026-11-22",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0024",
+      "code": "WS-1165",
+      "name": "بانک",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 878,
+      "latency": 1326,
+      "date": "2026-11-14",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0025",
+      "code": "WS-1173",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/attendance",
+      "calls": 2218,
+      "latency": 1112,
+      "date": "2026-11-09",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0026",
+      "code": "WS-1181",
+      "name": "باسکول",
+      "endpoint": "/api/v1/sms",
+      "calls": 1511,
+      "latency": 1082,
+      "date": "2026-11-06",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0027",
+      "code": "WS-1186",
+      "name": "بانک",
+      "endpoint": "/api/v1/scale",
+      "calls": 1853,
+      "latency": 1078,
+      "date": "2026-11-18",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0028",
+      "code": "WS-1189",
+      "name": "سامانه مودیان",
+      "endpoint": "/api/v1/bank",
+      "calls": 1442,
+      "latency": 1405,
+      "date": "2026-11-07",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0029",
+      "code": "WS-1197",
+      "name": "باسکول",
+      "endpoint": "/api/v1/sms",
+      "calls": 660,
+      "latency": 512,
+      "date": "2026-11-25",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0030",
+      "code": "WS-1206",
+      "name": "پیامک",
+      "endpoint": "/api/v1/tax",
+      "calls": 4927,
+      "latency": 317,
+      "date": "2026-11-18",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0031",
+      "code": "WS-1214",
+      "name": "سامانه مودیان",
+      "endpoint": "/api/v1/tax",
+      "calls": 2658,
+      "latency": 1365,
+      "date": "2026-11-25",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0032",
+      "code": "WS-1222",
+      "name": "بانک",
+      "endpoint": "/api/v1/sms",
+      "calls": 4160,
+      "latency": 135,
+      "date": "2026-11-17",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0033",
+      "code": "WS-1225",
+      "name": "بانک",
+      "endpoint": "/api/v1/scale",
+      "calls": 2736,
+      "latency": 966,
+      "date": "2026-11-26",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0034",
+      "code": "WS-1237",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/sms",
+      "calls": 3753,
+      "latency": 1357,
+      "date": "2026-11-24",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0035",
+      "code": "WS-1241",
+      "name": "سامانه مودیان",
+      "endpoint": "/api/v1/inquiry",
+      "calls": 3248,
+      "latency": 762,
+      "date": "2026-11-01",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0036",
+      "code": "WS-1251",
+      "name": "باسکول",
+      "endpoint": "/api/v1/sms",
+      "calls": 1345,
+      "latency": 818,
+      "date": "2026-11-26",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0037",
+      "code": "WS-1254",
+      "name": "باسکول",
+      "endpoint": "/api/v1/bank",
+      "calls": 3862,
+      "latency": 1311,
+      "date": "2026-11-28",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0038",
+      "code": "WS-1264",
+      "name": "بانک",
+      "endpoint": "/api/v1/attendance",
+      "calls": 317,
+      "latency": 612,
+      "date": "2026-11-15",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0039",
+      "code": "WS-1266",
+      "name": "بانک",
+      "endpoint": "/api/v1/tax",
+      "calls": 195,
+      "latency": 1106,
+      "date": "2026-11-10",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0040",
+      "code": "WS-1277",
+      "name": "بانک",
+      "endpoint": "/api/v1/attendance",
+      "calls": 3024,
+      "latency": 317,
+      "date": "2026-11-20",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0041",
+      "code": "WS-1284",
+      "name": "بانک",
+      "endpoint": "/api/v1/bank",
+      "calls": 1186,
+      "latency": 1465,
+      "date": "2026-11-21",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0042",
+      "code": "WS-1291",
+      "name": "پیامک",
+      "endpoint": "/api/v1/attendance",
+      "calls": 3022,
+      "latency": 448,
+      "date": "2026-11-17",
+      "status": "slow"
+    },
+    {
+      "id": "development-web-services-0043",
+      "code": "WS-1300",
+      "name": "پیامک",
+      "endpoint": "/api/v1/attendance",
+      "calls": 2540,
+      "latency": 1229,
+      "date": "2026-11-17",
+      "status": "up"
+    },
+    {
+      "id": "development-web-services-0044",
+      "code": "WS-1306",
+      "name": "باسکول",
+      "endpoint": "/api/v1/sms",
+      "calls": 2625,
+      "latency": 824,
+      "date": "2026-11-09",
+      "status": "down"
+    },
+    {
+      "id": "development-web-services-0045",
+      "code": "WS-1309",
+      "name": "استعلام کد ملی",
+      "endpoint": "/api/v1/bank",
+      "calls": 3805,
+      "latency": 1325,
+      "date": "2026-11-18",
+      "status": "up"
+    }
+  ]
+}

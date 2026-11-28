@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-sizes-0001",
+      "code": "DF-1001",
+      "title": "۳۰×۳۰",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "مینا عباسی",
+      "date": "2025-07-16",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-sizes-0002",
+      "code": "DF-1008",
+      "title": "۳۰×۶۰",
+      "description": "—",
+      "active": false,
+      "creator": "سارا زمانی",
+      "date": "2025-11-11",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-production-sizes-0003",
+      "code": "DF-1018",
+      "title": "۶۰×۶۰",
+      "description": "استفاده در فرم‌ها",
+      "active": false,
+      "creator": "مجید کاظمی",
+      "date": "2026-03-23",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-production-sizes-0004",
+      "code": "DF-1023",
+      "title": "۶۰×۱۲۰",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "نرگس شریفی",
+      "date": "2026-02-22",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-sizes-0005",
+      "code": "DF-1033",
+      "title": "۸۰×۸۰",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": false,
+      "creator": "حسین زمانی",
+      "date": "2025-07-27",
+      "status": "active"
+    }
+  ]
+}

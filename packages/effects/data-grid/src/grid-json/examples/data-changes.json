@@ -1,0 +1,42 @@
+{
+  "$schema": "./schemas/data-changes.schema.json",
+  "added": [
+    {
+      "after": "p-0002",
+      "row": {
+        "id": "new-0001",
+        "name": "کیف لپ‌تاپ چرم مشهد مشکی",
+        "sku": "ACC-7777",
+        "category": "لوازم جانبی",
+        "brand": "چرم مشهد",
+        "price": 2450000,
+        "salePrice": null,
+        "stock": 12,
+        "status": "draft",
+        "rating": 0,
+        "tags": ["جدید"],
+        "createdAt": "2026-11-13",
+        "featured": false,
+        "description": "",
+        "variants": []
+      }
+    }
+  ],
+  "updated": [
+    {
+      "id": "p-0001",
+      "fields": {
+        "price": { "from": 1970000, "to": 2100000 },
+        "status": { "from": "published", "to": "archived" }
+      }
+    },
+    {
+      "id": "p-0003",
+      "fields": {
+        "stock": { "from": 7, "to": 40 }
+      }
+    }
+  ],
+  "removed": [{ "id": "p-0005" }],
+  "moved": [{ "id": "p-0007", "after": null }]
+}

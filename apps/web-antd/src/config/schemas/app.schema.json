@@ -1,0 +1,58 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "App configuration (header, panel, preferences)",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "preferences": {
+      "description": "Overrides for Vben preferences (app, theme, header, sidebar, tabbar, breadcrumb, footer, copyright, logo, navigation, widget, ...). Saved user preferences in the browser take precedence; clear them to see changes.",
+      "type": "object"
+    },
+    "header": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "userDropdown": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "description": { "type": "string" },
+            "tagText": { "type": "string" },
+            "menus": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": ["text"],
+                "properties": {
+                  "text": { "type": "string", "minLength": 1 },
+                  "icon": { "type": "string", "pattern": "^fa-(solid|regular|light|thin|duotone|brands):[a-z0-9-]+$" },
+                  "path": { "type": "string", "pattern": "^/" },
+                  "href": { "type": "string", "pattern": "^https?://" }
+                }
+              }
+            }
+          }
+        },
+        "notifications": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "title", "message", "date"],
+            "properties": {
+              "id": { "type": ["number", "string"] },
+              "title": { "type": "string" },
+              "message": { "type": "string" },
+              "date": { "type": "string" },
+              "avatar": { "type": "string" },
+              "isRead": { "type": "boolean" },
+              "link": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

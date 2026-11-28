@@ -1,0 +1,183 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "product",
+  "mode": "view",
+  "entity": {
+    "name": "محصول",
+    "idField": "id",
+    "titleField": "name"
+  },
+  "page": {
+    "title": "محصول",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "name"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "active",
+        "label": "در حال تولید",
+        "color": "success"
+      },
+      {
+        "value": "discontinued",
+        "label": "توقف تولید",
+        "color": "default"
+      }
+    ],
+    "size": [
+      {
+        "value": "۳۰×۳۰",
+        "label": "۳۰×۳۰"
+      },
+      {
+        "value": "۳۰×۶۰",
+        "label": "۳۰×۶۰"
+      },
+      {
+        "value": "۶۰×۶۰",
+        "label": "۶۰×۶۰"
+      },
+      {
+        "value": "۶۰×۱۲۰",
+        "label": "۶۰×۱۲۰"
+      },
+      {
+        "value": "۸۰×۸۰",
+        "label": "۸۰×۸۰"
+      },
+      {
+        "value": "۲۵×۴۰",
+        "label": "۲۵×۴۰"
+      }
+    ],
+    "grade": [
+      {
+        "value": "درجه یک",
+        "label": "درجه یک"
+      },
+      {
+        "value": "درجه دو",
+        "label": "درجه دو"
+      },
+      {
+        "value": "درجه سه",
+        "label": "درجه سه"
+      }
+    ],
+    "glaze": [
+      {
+        "value": "براق",
+        "label": "براق"
+      },
+      {
+        "value": "مات",
+        "label": "مات"
+      },
+      {
+        "value": "ساتن",
+        "label": "ساتن"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "name",
+      "header": "محصول",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 180
+    },
+    {
+      "field": "size",
+      "header": "سایز",
+      "type": "select",
+      "options": "size",
+      "width": 150
+    },
+    {
+      "field": "grade",
+      "header": "درجه",
+      "type": "select",
+      "options": "grade",
+      "width": 150
+    },
+    {
+      "field": "glaze",
+      "header": "لعاب",
+      "type": "select",
+      "options": "glaze",
+      "width": 150
+    },
+    {
+      "field": "price",
+      "header": "قیمت هر متر",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "stock",
+      "header": "موجودی (م²)",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ تعریف",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

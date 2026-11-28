@@ -1,0 +1,193 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "maintenance-request",
+  "mode": "view",
+  "entity": {
+    "name": "درخواست تعمیر",
+    "idField": "id",
+    "titleField": "equipment"
+  },
+  "page": {
+    "title": "درخواست تعمیر",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "equipment",
+        "problem",
+        "requester"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "open",
+        "label": "جدید",
+        "color": "warning"
+      },
+      {
+        "value": "assigned",
+        "label": "ارجاع شده",
+        "color": "info"
+      },
+      {
+        "value": "done",
+        "label": "انجام شده",
+        "color": "success"
+      },
+      {
+        "value": "rejected",
+        "label": "رد شده",
+        "color": "error"
+      }
+    ],
+    "priority": [
+      {
+        "value": "کم",
+        "label": "کم"
+      },
+      {
+        "value": "متوسط",
+        "label": "متوسط"
+      },
+      {
+        "value": "زیاد",
+        "label": "زیاد"
+      },
+      {
+        "value": "فوری",
+        "label": "فوری"
+      }
+    ],
+    "dept": [
+      {
+        "value": "تولید",
+        "label": "تولید"
+      },
+      {
+        "value": "فنی",
+        "label": "فنی"
+      },
+      {
+        "value": "اداری",
+        "label": "اداری"
+      },
+      {
+        "value": "فروش",
+        "label": "فروش"
+      },
+      {
+        "value": "بازرگانی",
+        "label": "بازرگانی"
+      },
+      {
+        "value": "مالی",
+        "label": "مالی"
+      },
+      {
+        "value": "آزمایشگاه",
+        "label": "آزمایشگاه"
+      },
+      {
+        "value": "انبار",
+        "label": "انبار"
+      },
+      {
+        "value": "کنترل کیفیت",
+        "label": "کنترل کیفیت"
+      },
+      {
+        "value": "نگهبانی",
+        "label": "نگهبانی"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "equipment",
+      "header": "تجهیز",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "problem",
+      "header": "شرح خرابی",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "priority",
+      "header": "اولویت",
+      "type": "select",
+      "options": "priority",
+      "width": 150
+    },
+    {
+      "field": "requester",
+      "header": "درخواست‌کننده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "dept",
+      "header": "واحد",
+      "type": "select",
+      "options": "dept",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

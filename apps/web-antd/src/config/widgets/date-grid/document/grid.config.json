@@ -1,0 +1,143 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "document",
+  "mode": "view",
+  "entity": {
+    "name": "سند",
+    "idField": "id",
+    "titleField": "title"
+  },
+  "page": {
+    "title": "سند",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "title",
+        "author",
+        "version"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "draft",
+        "label": "پیش‌نویس",
+        "color": "default"
+      },
+      {
+        "value": "published",
+        "label": "منتشر شده",
+        "color": "success"
+      },
+      {
+        "value": "archived",
+        "label": "بایگانی",
+        "color": "warning"
+      }
+    ],
+    "category": [
+      {
+        "value": "کاتالوگ",
+        "label": "کاتالوگ"
+      },
+      {
+        "value": "دستورالعمل",
+        "label": "دستورالعمل"
+      },
+      {
+        "value": "نقشه",
+        "label": "نقشه"
+      },
+      {
+        "value": "گواهی",
+        "label": "گواهی"
+      },
+      {
+        "value": "راهنما",
+        "label": "راهنما"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "title",
+      "header": "عنوان",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "category",
+      "header": "دسته",
+      "type": "select",
+      "options": "category",
+      "width": 150
+    },
+    {
+      "field": "author",
+      "header": "تهیه‌کننده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "version",
+      "header": "نسخه",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "pm-plan",
+  "mode": "view",
+  "entity": {
+    "name": "برنامه نگهداری",
+    "idField": "id",
+    "titleField": "equipment"
+  },
+  "page": {
+    "title": "برنامه نگهداری",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "equipment",
+        "task",
+        "responsible"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "planned",
+        "label": "برنامه‌ریزی شده",
+        "color": "default"
+      },
+      {
+        "value": "done",
+        "label": "انجام شده",
+        "color": "success"
+      },
+      {
+        "value": "overdue",
+        "label": "معوق",
+        "color": "error"
+      }
+    ],
+    "period": [
+      {
+        "value": "روزانه",
+        "label": "روزانه"
+      },
+      {
+        "value": "هفتگی",
+        "label": "هفتگی"
+      },
+      {
+        "value": "ماهانه",
+        "label": "ماهانه"
+      },
+      {
+        "value": "فصلی",
+        "label": "فصلی"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "equipment",
+      "header": "تجهیز",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "task",
+      "header": "فعالیت",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "period",
+      "header": "دوره",
+      "type": "select",
+      "options": "period",
+      "width": 150
+    },
+    {
+      "field": "responsible",
+      "header": "مسئول",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ اجرا",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

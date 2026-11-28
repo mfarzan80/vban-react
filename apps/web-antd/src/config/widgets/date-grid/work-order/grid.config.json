@@ -1,0 +1,132 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "work-order",
+  "mode": "view",
+  "entity": {
+    "name": "دستور کار",
+    "idField": "id",
+    "titleField": "equipment"
+  },
+  "page": {
+    "title": "دستور کار",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "equipment",
+        "task",
+        "technician"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "open",
+        "label": "باز",
+        "color": "warning"
+      },
+      {
+        "value": "running",
+        "label": "در حال انجام",
+        "color": "info"
+      },
+      {
+        "value": "done",
+        "label": "بسته شده",
+        "color": "success"
+      },
+      {
+        "value": "cancelled",
+        "label": "لغو",
+        "color": "default"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "equipment",
+      "header": "تجهیز",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "task",
+      "header": "شرح کار",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "technician",
+      "header": "تکنسین",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "hours",
+      "header": "نفر-ساعت",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "cost",
+      "header": "هزینه",
+      "type": "currency",
+      "suffix": "ریال",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

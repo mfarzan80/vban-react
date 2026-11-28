@@ -1,0 +1,44 @@
+{
+  "rows": [
+    {
+      "id": "definitions-hr-military-status-0001",
+      "code": "DF-1004",
+      "title": "پایان خدمت",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "کاوه حسینی",
+      "date": "2026-03-19",
+      "status": "inactive"
+    },
+    {
+      "id": "definitions-hr-military-status-0002",
+      "code": "DF-1009",
+      "title": "معافیت دائم",
+      "description": "مطابق دستورالعمل",
+      "active": true,
+      "creator": "مهدی سلطانی",
+      "date": "2025-10-21",
+      "status": "active"
+    },
+    {
+      "id": "definitions-hr-military-status-0003",
+      "code": "DF-1019",
+      "title": "معافیت تحصیلی",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": false,
+      "creator": "سعید طاهری",
+      "date": "2026-07-01",
+      "status": "active"
+    },
+    {
+      "id": "definitions-hr-military-status-0004",
+      "code": "DF-1022",
+      "title": "مشمول",
+      "description": "استفاده در فرم‌ها",
+      "active": true,
+      "creator": "فاطمه صادقی",
+      "date": "2025-12-21",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "stock-move",
+  "mode": "view",
+  "entity": {
+    "name": "حواله انبار",
+    "idField": "id",
+    "titleField": "item"
+  },
+  "page": {
+    "title": "حواله انبار",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "item",
+        "person"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "registered",
+        "label": "ثبت شده",
+        "color": "default"
+      },
+      {
+        "value": "approved",
+        "label": "تأیید شده",
+        "color": "success"
+      },
+      {
+        "value": "rejected",
+        "label": "برگشتی",
+        "color": "error"
+      }
+    ],
+    "kind": [
+      {
+        "value": "in",
+        "label": "ورود"
+      },
+      {
+        "value": "out",
+        "label": "خروج"
+      },
+      {
+        "value": "transfer",
+        "label": "انتقال"
+      },
+      {
+        "value": "release",
+        "label": "ترخیص"
+      }
+    ],
+    "unit": [
+      {
+        "value": "تن",
+        "label": "تن"
+      },
+      {
+        "value": "کیلوگرم",
+        "label": "کیلوگرم"
+      },
+      {
+        "value": "عدد",
+        "label": "عدد"
+      },
+      {
+        "value": "مترمربع",
+        "label": "مترمربع"
+      },
+      {
+        "value": "کارتن",
+        "label": "کارتن"
+      }
+    ],
+    "warehouse": [
+      {
+        "value": "انبار مرکزی",
+        "label": "انبار مرکزی"
+      },
+      {
+        "value": "انبار مواد",
+        "label": "انبار مواد"
+      },
+      {
+        "value": "انبار محصول",
+        "label": "انبار محصول"
+      },
+      {
+        "value": "انبار قطعات",
+        "label": "انبار قطعات"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "item",
+      "header": "کالا",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 170
+    },
+    {
+      "field": "kind",
+      "header": "نوع",
+      "type": "select",
+      "options": "kind",
+      "width": 150
+    },
+    {
+      "field": "quantity",
+      "header": "مقدار",
+      "type": "number",
+      "width": 150
+    },
+    {
+      "field": "unit",
+      "header": "واحد",
+      "type": "select",
+      "options": "unit",
+      "width": 150
+    },
+    {
+      "field": "warehouse",
+      "header": "انبار",
+      "type": "select",
+      "options": "warehouse",
+      "width": 150
+    },
+    {
+      "field": "person",
+      "header": "تحویل‌گیرنده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

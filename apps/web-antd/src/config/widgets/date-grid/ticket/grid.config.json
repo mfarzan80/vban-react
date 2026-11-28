@@ -1,0 +1,157 @@
+{
+  "$schema": "../../../../../../../packages/effects/data-grid/src/grid-json/schemas/grid-config.schema.json",
+  "id": "ticket",
+  "mode": "view",
+  "entity": {
+    "name": "تیکت",
+    "idField": "id",
+    "titleField": "subject"
+  },
+  "page": {
+    "title": "تیکت",
+    "primaryAction": {
+      "visible": false,
+      "label": "افزودن"
+    }
+  },
+  "features": {
+    "search": {
+      "enabled": true,
+      "placeholder": "جست‌وجو…",
+      "fields": [
+        "code",
+        "subject",
+        "requester"
+      ]
+    },
+    "statusTabs": {
+      "enabled": true,
+      "field": "status",
+      "options": "status"
+    },
+    "pagination": {
+      "enabled": true,
+      "pageSizes": [
+        10,
+        25,
+        50
+      ]
+    },
+    "grouping": false,
+    "pivot": false,
+    "cellSelection": false,
+    "rangeStats": false,
+    "shortcuts": false
+  },
+  "options": {
+    "status": [
+      {
+        "value": "open",
+        "label": "باز",
+        "color": "warning"
+      },
+      {
+        "value": "answered",
+        "label": "پاسخ داده شده",
+        "color": "info"
+      },
+      {
+        "value": "closed",
+        "label": "بسته شده",
+        "color": "success"
+      }
+    ],
+    "category": [
+      {
+        "value": "نرم‌افزار",
+        "label": "نرم‌افزار"
+      },
+      {
+        "value": "سخت‌افزار",
+        "label": "سخت‌افزار"
+      },
+      {
+        "value": "شبکه",
+        "label": "شبکه"
+      },
+      {
+        "value": "دسترسی",
+        "label": "دسترسی"
+      }
+    ],
+    "priority": [
+      {
+        "value": "کم",
+        "label": "کم"
+      },
+      {
+        "value": "متوسط",
+        "label": "متوسط"
+      },
+      {
+        "value": "زیاد",
+        "label": "زیاد"
+      },
+      {
+        "value": "فوری",
+        "label": "فوری"
+      }
+    ]
+  },
+  "columns": [
+    {
+      "field": "code",
+      "header": "کد",
+      "type": "text",
+      "width": 120
+    },
+    {
+      "field": "subject",
+      "header": "موضوع",
+      "type": "text",
+      "flex": 2,
+      "minWidth": 200
+    },
+    {
+      "field": "requester",
+      "header": "درخواست‌کننده",
+      "type": "text",
+      "width": 150
+    },
+    {
+      "field": "category",
+      "header": "دسته",
+      "type": "select",
+      "options": "category",
+      "width": 150
+    },
+    {
+      "field": "priority",
+      "header": "اولویت",
+      "type": "select",
+      "options": "priority",
+      "width": 150
+    },
+    {
+      "field": "date",
+      "header": "تاریخ ثبت",
+      "type": "date",
+      "width": 140
+    },
+    {
+      "field": "status",
+      "header": "وضعیت",
+      "type": "select",
+      "options": "status",
+      "renderer": "label",
+      "width": 130
+    }
+  ],
+  "newRow": {
+    "defaults": {}
+  },
+  "duplicate": {
+    "titleSuffix": " (کپی)",
+    "regenerateUnique": []
+  }
+}

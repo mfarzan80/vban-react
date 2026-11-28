@@ -1,0 +1,34 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-presses-0001",
+      "code": "DF-1000",
+      "title": "پرس ۱",
+      "description": "—",
+      "active": true,
+      "creator": "جواد یزدانی",
+      "date": "2026-05-29",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-presses-0002",
+      "code": "DF-1011",
+      "title": "پرس ۲",
+      "description": "تعریف پایه سامانه",
+      "active": true,
+      "creator": "زهرا موسوی",
+      "date": "2026-03-20",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-presses-0003",
+      "code": "DF-1015",
+      "title": "پرس ۳",
+      "description": "مطابق دستورالعمل",
+      "active": true,
+      "creator": "زهرا فرهادی",
+      "date": "2026-04-18",
+      "status": "inactive"
+    }
+  ]
+}

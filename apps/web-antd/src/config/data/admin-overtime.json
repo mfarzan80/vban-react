@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "admin-overtime-0001",
+      "code": "OT-1001",
+      "employee": "فاطمه یزدانی",
+      "dept": "نگهبانی",
+      "hours": 7,
+      "reason": "جایگزینی همکار",
+      "date": "2026-10-15",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0002",
+      "code": "OT-1013",
+      "employee": "مجید احمدی",
+      "dept": "بازرگانی",
+      "hours": 15,
+      "reason": "جایگزینی همکار",
+      "date": "2026-11-11",
+      "status": "pending"
+    },
+    {
+      "id": "admin-overtime-0003",
+      "code": "OT-1017",
+      "employee": "امیر سلطانی",
+      "dept": "بازرگانی",
+      "hours": 31,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-07-27",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0004",
+      "code": "OT-1024",
+      "employee": "شیما نوری",
+      "dept": "کنترل کیفیت",
+      "hours": 31,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-07-02",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0005",
+      "code": "OT-1031",
+      "employee": "علی یزدانی",
+      "dept": "کنترل کیفیت",
+      "hours": 39,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-10-22",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-overtime-0006",
+      "code": "OT-1036",
+      "employee": "بهاره رضایی",
+      "dept": "انبار",
+      "hours": 27,
+      "reason": "انبارگردانی",
+      "date": "2026-06-14",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0007",
+      "code": "OT-1042",
+      "employee": "لیلا شریفی",
+      "dept": "تولید",
+      "hours": 14,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-09-08",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0008",
+      "code": "OT-1051",
+      "employee": "امیر موسوی",
+      "dept": "فروش",
+      "hours": 31,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-06-26",
+      "status": "pending"
+    },
+    {
+      "id": "admin-overtime-0009",
+      "code": "OT-1061",
+      "employee": "مینا کریمی",
+      "dept": "نگهبانی",
+      "hours": 37,
+      "reason": "جایگزینی همکار",
+      "date": "2026-08-12",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0010",
+      "code": "OT-1063",
+      "employee": "نرگس عباسی",
+      "dept": "نگهبانی",
+      "hours": 33,
+      "reason": "انبارگردانی",
+      "date": "2026-08-13",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-overtime-0011",
+      "code": "OT-1076",
+      "employee": "مریم موسوی",
+      "dept": "فروش",
+      "hours": 11,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-10-12",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0012",
+      "code": "OT-1079",
+      "employee": "بهاره فرهادی",
+      "dept": "فنی",
+      "hours": 20,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-08-10",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-overtime-0013",
+      "code": "OT-1087",
+      "employee": "بهاره شریفی",
+      "dept": "مالی",
+      "hours": 26,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-09-24",
+      "status": "pending"
+    },
+    {
+      "id": "admin-overtime-0014",
+      "code": "OT-1097",
+      "employee": "زهرا حسینی",
+      "dept": "آزمایشگاه",
+      "hours": 19,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-08-15",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0015",
+      "code": "OT-1103",
+      "employee": "محمد کاظمی",
+      "dept": "فروش",
+      "hours": 24,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-09-06",
+      "status": "review"
+    },
+    {
+      "id": "admin-overtime-0016",
+      "code": "OT-1108",
+      "employee": "مریم اکبری",
+      "dept": "اداری",
+      "hours": 1,
+      "reason": "جایگزینی همکار",
+      "date": "2026-10-24",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-overtime-0017",
+      "code": "OT-1115",
+      "employee": "جواد قاسمی",
+      "dept": "مالی",
+      "hours": 39,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-08-17",
+      "status": "pending"
+    },
+    {
+      "id": "admin-overtime-0018",
+      "code": "OT-1124",
+      "employee": "علی رحیمی",
+      "dept": "تولید",
+      "hours": 5,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-09-15",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-overtime-0019",
+      "code": "OT-1132",
+      "employee": "علی احمدی",
+      "dept": "فروش",
+      "hours": 16,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-10-10",
+      "status": "review"
+    },
+    {
+      "id": "admin-overtime-0020",
+      "code": "OT-1137",
+      "employee": "مینا قاسمی",
+      "dept": "بازرگانی",
+      "hours": 34,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-09-04",
+      "status": "pending"
+    },
+    {
+      "id": "admin-overtime-0021",
+      "code": "OT-1141",
+      "employee": "مهدی سلطانی",
+      "dept": "مالی",
+      "hours": 39,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-11-13",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0022",
+      "code": "OT-1152",
+      "employee": "الهام محمدی",
+      "dept": "اداری",
+      "hours": 5,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-08-20",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0023",
+      "code": "OT-1154",
+      "employee": "رضا فرهادی",
+      "dept": "فنی",
+      "hours": 1,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-11-09",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0024",
+      "code": "OT-1162",
+      "employee": "مجید رضایی",
+      "dept": "بازرگانی",
+      "hours": 8,
+      "reason": "جایگزینی همکار",
+      "date": "2026-07-08",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0025",
+      "code": "OT-1168",
+      "employee": "الهام شریفی",
+      "dept": "فنی",
+      "hours": 19,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-07-20",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0026",
+      "code": "OT-1181",
+      "employee": "سارا جعفری",
+      "dept": "فروش",
+      "hours": 33,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-11-20",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0027",
+      "code": "OT-1184",
+      "employee": "حسین طاهری",
+      "dept": "انبار",
+      "hours": 6,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-07-25",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0028",
+      "code": "OT-1192",
+      "employee": "بهاره زمانی",
+      "dept": "فروش",
+      "hours": 20,
+      "reason": "جایگزینی همکار",
+      "date": "2026-10-23",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0029",
+      "code": "OT-1196",
+      "employee": "امیر جعفری",
+      "dept": "کنترل کیفیت",
+      "hours": 36,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-10-16",
+      "status": "review"
+    },
+    {
+      "id": "admin-overtime-0030",
+      "code": "OT-1204",
+      "employee": "امیر عباسی",
+      "dept": "فنی",
+      "hours": 40,
+      "reason": "انبارگردانی",
+      "date": "2026-08-15",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-overtime-0031",
+      "code": "OT-1211",
+      "employee": "الهام جعفری",
+      "dept": "فروش",
+      "hours": 22,
+      "reason": "انبارگردانی",
+      "date": "2026-08-14",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0032",
+      "code": "OT-1221",
+      "employee": "نرگس حسینی",
+      "dept": "فروش",
+      "hours": 10,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-09-11",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0033",
+      "code": "OT-1230",
+      "employee": "جواد موسوی",
+      "dept": "اداری",
+      "hours": 29,
+      "reason": "انبارگردانی",
+      "date": "2026-11-03",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0034",
+      "code": "OT-1237",
+      "employee": "سارا شریفی",
+      "dept": "کنترل کیفیت",
+      "hours": 28,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-10-16",
+      "status": "review"
+    },
+    {
+      "id": "admin-overtime-0035",
+      "code": "OT-1240",
+      "employee": "زهرا جعفری",
+      "dept": "فنی",
+      "hours": 30,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-11-27",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0036",
+      "code": "OT-1251",
+      "employee": "یاسر عباسی",
+      "dept": "نگهبانی",
+      "hours": 5,
+      "reason": "راه‌اندازی خط",
+      "date": "2026-10-25",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0037",
+      "code": "OT-1254",
+      "employee": "رضا سلطانی",
+      "dept": "اداری",
+      "hours": 2,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-11-01",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0038",
+      "code": "OT-1262",
+      "employee": "محمد شریفی",
+      "dept": "اداری",
+      "hours": 19,
+      "reason": "انبارگردانی",
+      "date": "2026-08-08",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0039",
+      "code": "OT-1266",
+      "employee": "سارا جعفری",
+      "dept": "فنی",
+      "hours": 29,
+      "reason": "تعمیرات اضطراری",
+      "date": "2026-11-16",
+      "status": "review"
+    },
+    {
+      "id": "admin-overtime-0040",
+      "code": "OT-1274",
+      "employee": "جواد محمدی",
+      "dept": "آزمایشگاه",
+      "hours": 33,
+      "reason": "انبارگردانی",
+      "date": "2026-10-26",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0041",
+      "code": "OT-1281",
+      "employee": "زهرا اکبری",
+      "dept": "نگهبانی",
+      "hours": 16,
+      "reason": "جایگزینی همکار",
+      "date": "2026-11-26",
+      "status": "pending"
+    },
+    {
+      "id": "admin-overtime-0042",
+      "code": "OT-1291",
+      "employee": "حمید سلطانی",
+      "dept": "انبار",
+      "hours": 10,
+      "reason": "تکمیل سفارش فوری",
+      "date": "2026-08-18",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0043",
+      "code": "OT-1297",
+      "employee": "سعید صادقی",
+      "dept": "فروش",
+      "hours": 32,
+      "reason": "جایگزینی همکار",
+      "date": "2026-09-28",
+      "status": "pending"
+    },
+    {
+      "id": "admin-overtime-0044",
+      "code": "OT-1301",
+      "employee": "الهام رحیمی",
+      "dept": "مالی",
+      "hours": 22,
+      "reason": "جایگزینی همکار",
+      "date": "2026-10-01",
+      "status": "approved"
+    },
+    {
+      "id": "admin-overtime-0045",
+      "code": "OT-1312",
+      "employee": "زهرا فرهادی",
+      "dept": "آزمایشگاه",
+      "hours": 30,
+      "reason": "جایگزینی همکار",
+      "date": "2026-08-17",
+      "status": "approved"
+    }
+  ]
+}

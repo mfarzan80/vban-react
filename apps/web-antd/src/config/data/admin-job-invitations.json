@@ -1,0 +1,454 @@
+{
+  "rows": [
+    {
+      "id": "admin-job-invitations-0001",
+      "code": "RC-1004",
+      "candidate": "بهاره اکبری",
+      "position": "کارشناس کیفیت",
+      "dept": "تولید",
+      "source": "آگهی",
+      "date": "2026-09-07",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0002",
+      "code": "RC-1012",
+      "candidate": "سعید رضایی",
+      "position": "اپراتور تولید",
+      "dept": "مالی",
+      "source": "دانشگاه",
+      "date": "2026-11-02",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0003",
+      "code": "RC-1018",
+      "candidate": "محمد جعفری",
+      "position": "اپراتور تولید",
+      "dept": "آزمایشگاه",
+      "source": "دانشگاه",
+      "date": "2026-08-13",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0004",
+      "code": "RC-1023",
+      "candidate": "سارا کریمی",
+      "position": "کارشناس فروش",
+      "dept": "تولید",
+      "source": "سایت کاریابی",
+      "date": "2026-11-02",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0005",
+      "code": "RC-1034",
+      "candidate": "رضا قاسمی",
+      "position": "راننده لیفتراک",
+      "dept": "نگهبانی",
+      "source": "سایت کاریابی",
+      "date": "2026-08-24",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0006",
+      "code": "RC-1038",
+      "candidate": "زهرا اکبری",
+      "position": "مسئول خرید",
+      "dept": "انبار",
+      "source": "معرفی همکار",
+      "date": "2026-11-02",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0007",
+      "code": "RC-1046",
+      "candidate": "لیلا فرهادی",
+      "position": "راننده لیفتراک",
+      "dept": "فروش",
+      "source": "دانشگاه",
+      "date": "2026-08-21",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0008",
+      "code": "RC-1053",
+      "candidate": "کاوه جعفری",
+      "position": "اپراتور تولید",
+      "dept": "تولید",
+      "source": "آگهی",
+      "date": "2026-09-05",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0009",
+      "code": "RC-1056",
+      "candidate": "حسین رضایی",
+      "position": "تکنسین مکانیک",
+      "dept": "کنترل کیفیت",
+      "source": "سایت کاریابی",
+      "date": "2026-11-19",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0010",
+      "code": "RC-1063",
+      "candidate": "یاسر فرهادی",
+      "position": "کارشناس آزمایشگاه",
+      "dept": "کنترل کیفیت",
+      "source": "سایت کاریابی",
+      "date": "2026-11-04",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0011",
+      "code": "RC-1071",
+      "candidate": "مریم یزدانی",
+      "position": "تکنسین برق",
+      "dept": "مالی",
+      "source": "سایت کاریابی",
+      "date": "2026-09-26",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0012",
+      "code": "RC-1080",
+      "candidate": "شیما احمدی",
+      "position": "تکنسین مکانیک",
+      "dept": "آزمایشگاه",
+      "source": "معرفی همکار",
+      "date": "2026-09-25",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0013",
+      "code": "RC-1090",
+      "candidate": "لیلا اکبری",
+      "position": "اپراتور تولید",
+      "dept": "فنی",
+      "source": "آگهی",
+      "date": "2026-08-25",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0014",
+      "code": "RC-1093",
+      "candidate": "سعید محمدی",
+      "position": "انباردار",
+      "dept": "اداری",
+      "source": "معرفی همکار",
+      "date": "2026-11-02",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0015",
+      "code": "RC-1104",
+      "candidate": "حسین کریمی",
+      "position": "نگهبان",
+      "dept": "آزمایشگاه",
+      "source": "سایت کاریابی",
+      "date": "2026-09-21",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-job-invitations-0016",
+      "code": "RC-1110",
+      "candidate": "الهام جعفری",
+      "position": "اپراتور تولید",
+      "dept": "نگهبانی",
+      "source": "دانشگاه",
+      "date": "2026-10-10",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0017",
+      "code": "RC-1112",
+      "candidate": "علی موسوی",
+      "position": "راننده لیفتراک",
+      "dept": "نگهبانی",
+      "source": "معرفی همکار",
+      "date": "2026-09-21",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0018",
+      "code": "RC-1123",
+      "candidate": "کاوه رحیمی",
+      "position": "راننده لیفتراک",
+      "dept": "انبار",
+      "source": "آگهی",
+      "date": "2026-09-03",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0019",
+      "code": "RC-1132",
+      "candidate": "فاطمه حسینی",
+      "position": "کارشناس فروش",
+      "dept": "فروش",
+      "source": "سایت کاریابی",
+      "date": "2026-11-26",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0020",
+      "code": "RC-1138",
+      "candidate": "فاطمه محمدی",
+      "position": "کارشناس کیفیت",
+      "dept": "تولید",
+      "source": "دانشگاه",
+      "date": "2026-11-10",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0021",
+      "code": "RC-1141",
+      "candidate": "سارا موسوی",
+      "position": "تکنسین مکانیک",
+      "dept": "نگهبانی",
+      "source": "آگهی",
+      "date": "2026-10-17",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0022",
+      "code": "RC-1149",
+      "candidate": "مهدی کاظمی",
+      "position": "کارشناس کیفیت",
+      "dept": "تولید",
+      "source": "سایت کاریابی",
+      "date": "2026-10-26",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0023",
+      "code": "RC-1160",
+      "candidate": "محمد عباسی",
+      "position": "تکنسین مکانیک",
+      "dept": "فروش",
+      "source": "آگهی",
+      "date": "2026-10-10",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0024",
+      "code": "RC-1165",
+      "candidate": "حمید احمدی",
+      "position": "سرشیفت",
+      "dept": "نگهبانی",
+      "source": "آگهی",
+      "date": "2026-11-20",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0025",
+      "code": "RC-1169",
+      "candidate": "مهدی رحیمی",
+      "position": "تکنسین مکانیک",
+      "dept": "کنترل کیفیت",
+      "source": "سایت کاریابی",
+      "date": "2026-10-02",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-job-invitations-0026",
+      "code": "RC-1177",
+      "candidate": "رضا فرهادی",
+      "position": "نگهبان",
+      "dept": "کنترل کیفیت",
+      "source": "معرفی همکار",
+      "date": "2026-07-05",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0027",
+      "code": "RC-1187",
+      "candidate": "محمد کاظمی",
+      "position": "کارشناس آزمایشگاه",
+      "dept": "تولید",
+      "source": "دانشگاه",
+      "date": "2026-07-22",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0028",
+      "code": "RC-1195",
+      "candidate": "فاطمه کریمی",
+      "position": "راننده لیفتراک",
+      "dept": "فروش",
+      "source": "آگهی",
+      "date": "2026-11-19",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0029",
+      "code": "RC-1199",
+      "candidate": "نازنین رحیمی",
+      "position": "راننده لیفتراک",
+      "dept": "نگهبانی",
+      "source": "معرفی همکار",
+      "date": "2026-10-31",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0030",
+      "code": "RC-1204",
+      "candidate": "مهدی شریفی",
+      "position": "تکنسین مکانیک",
+      "dept": "تولید",
+      "source": "آگهی",
+      "date": "2026-10-26",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0031",
+      "code": "RC-1213",
+      "candidate": "مینا حسینی",
+      "position": "نگهبان",
+      "dept": "کنترل کیفیت",
+      "source": "آگهی",
+      "date": "2026-10-23",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0032",
+      "code": "RC-1219",
+      "candidate": "نازنین سلطانی",
+      "position": "سرشیفت",
+      "dept": "نگهبانی",
+      "source": "دانشگاه",
+      "date": "2026-06-30",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0033",
+      "code": "RC-1226",
+      "candidate": "امیر سلطانی",
+      "position": "راننده لیفتراک",
+      "dept": "کنترل کیفیت",
+      "source": "دانشگاه",
+      "date": "2026-08-15",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0034",
+      "code": "RC-1233",
+      "candidate": "فاطمه محمدی",
+      "position": "نگهبان",
+      "dept": "فنی",
+      "source": "سایت کاریابی",
+      "date": "2026-09-06",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0035",
+      "code": "RC-1244",
+      "candidate": "شیما فرهادی",
+      "position": "کارشناس فروش",
+      "dept": "انبار",
+      "source": "آگهی",
+      "date": "2026-10-25",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0036",
+      "code": "RC-1249",
+      "candidate": "حمید اکبری",
+      "position": "کارشناس کیفیت",
+      "dept": "تولید",
+      "source": "سایت کاریابی",
+      "date": "2026-08-24",
+      "status": "interviewed"
+    },
+    {
+      "id": "admin-job-invitations-0037",
+      "code": "RC-1258",
+      "candidate": "علی احمدی",
+      "position": "راننده لیفتراک",
+      "dept": "بازرگانی",
+      "source": "سایت کاریابی",
+      "date": "2026-10-13",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0038",
+      "code": "RC-1260",
+      "candidate": "مینا شریفی",
+      "position": "کارشناس کیفیت",
+      "dept": "فنی",
+      "source": "معرفی همکار",
+      "date": "2026-07-31",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0039",
+      "code": "RC-1269",
+      "candidate": "مجید احمدی",
+      "position": "کارشناس کیفیت",
+      "dept": "کنترل کیفیت",
+      "source": "سایت کاریابی",
+      "date": "2026-10-13",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0040",
+      "code": "RC-1274",
+      "candidate": "حسین صادقی",
+      "position": "انباردار",
+      "dept": "انبار",
+      "source": "معرفی همکار",
+      "date": "2026-11-20",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0041",
+      "code": "RC-1285",
+      "candidate": "مینا جعفری",
+      "position": "اپراتور تولید",
+      "dept": "بازرگانی",
+      "source": "معرفی همکار",
+      "date": "2026-10-31",
+      "status": "hired"
+    },
+    {
+      "id": "admin-job-invitations-0042",
+      "code": "RC-1293",
+      "candidate": "پرویز کریمی",
+      "position": "کارشناس فروش",
+      "dept": "فنی",
+      "source": "سایت کاریابی",
+      "date": "2026-08-19",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0043",
+      "code": "RC-1296",
+      "candidate": "علی سلطانی",
+      "position": "تکنسین مکانیک",
+      "dept": "نگهبانی",
+      "source": "سایت کاریابی",
+      "date": "2026-11-16",
+      "status": "rejected"
+    },
+    {
+      "id": "admin-job-invitations-0044",
+      "code": "RC-1302",
+      "candidate": "لیلا محمدی",
+      "position": "سرشیفت",
+      "dept": "آزمایشگاه",
+      "source": "دانشگاه",
+      "date": "2026-10-08",
+      "status": "invited"
+    },
+    {
+      "id": "admin-job-invitations-0045",
+      "code": "RC-1310",
+      "candidate": "کاوه رحیمی",
+      "position": "اپراتور تولید",
+      "dept": "انبار",
+      "source": "معرفی همکار",
+      "date": "2026-08-22",
+      "status": "interviewed"
+    }
+  ]
+}

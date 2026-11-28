@@ -1,0 +1,124 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Date grid widget",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "gridSettings",
+    "rangePicker",
+    "modal"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "gridSettings": {
+      "type": "object"
+    },
+    "rangePicker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "label",
+        "placeholder",
+        "format",
+        "size",
+        "allowClear",
+        "initialRange"
+      ],
+      "properties": {
+        "field": {
+          "$ref": "#/definitions/text"
+        },
+        "label": {
+          "$ref": "#/definitions/text"
+        },
+        "placeholder": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "format": {
+          "$ref": "#/definitions/text"
+        },
+        "size": {
+          "enum": [
+            "small",
+            "middle",
+            "large"
+          ]
+        },
+        "allowClear": {
+          "type": "boolean"
+        },
+        "initialRange": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      }
+    },
+    "modal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "width",
+        "closeText",
+        "columns",
+        "emptyText",
+        "fields"
+      ],
+      "properties": {
+        "title": {
+          "$ref": "#/definitions/text"
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "closeText": {
+          "$ref": "#/definitions/text"
+        },
+        "columns": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "emptyText": {
+          "type": "string"
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/text"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "definitions": {
+    "text": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}

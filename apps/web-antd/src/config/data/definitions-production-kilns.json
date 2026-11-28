@@ -1,0 +1,24 @@
+{
+  "rows": [
+    {
+      "id": "definitions-production-kilns-0001",
+      "code": "DF-1006",
+      "title": "کوره ۱",
+      "description": "قابل استفاده در گزارش‌ها",
+      "active": true,
+      "creator": "حسین کریمی",
+      "date": "2026-06-15",
+      "status": "active"
+    },
+    {
+      "id": "definitions-production-kilns-0002",
+      "code": "DF-1009",
+      "title": "کوره ۲",
+      "description": "—",
+      "active": true,
+      "creator": "جواد صادقی",
+      "date": "2025-12-28",
+      "status": "inactive"
+    }
+  ]
+}
