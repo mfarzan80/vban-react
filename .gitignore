@@ -11,3 +11,6 @@ coverage
 *.tsbuildinfo
 .claude/
 /apps/web-antd/vendor/fontawesome-pro/
+
+*.cmd
+*.ps1
