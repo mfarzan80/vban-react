@@ -48,6 +48,12 @@ import { useEditableGrid } from './useEditableGrid';
 import { applyChangesDocument, toChangesDocument, type RejectedChange } from './config/changesDocument';
 import { applyUserSettings, initialViewState } from './config/applySettings';
 import { icons } from '../../icons';
+import { setupDataGrid } from './setup';
+
+// Keep registration attached to the rendered grid: barrel-only side effects can
+// be removed when production builds follow this package's named exports.
+setupDataGrid();
+
 const IconClose = icons['close-circle-bold'];
 const IconRefresh = icons['refresh-bold'];
 

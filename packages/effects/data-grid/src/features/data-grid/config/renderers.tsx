@@ -59,7 +59,7 @@ function Found({ p, text }: { p: P; text: string }) {
   if (!p.api || !p.node || !p.column || !text) return <>{text}</>;
   let parts: { value: string; match?: boolean; activeMatch?: boolean }[] = [];
   try {
-    parts = p.api.findGetParts({ value: text, node: p.node, column: p.column });
+    parts = p.api.findGetParts({ value: text, node: p.node, column: p.column }) ?? [];
   } catch {
     return <>{text}</>;
   }

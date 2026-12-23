@@ -40,7 +40,7 @@ export function GridToolbar(p: GridToolbarProps) {
       {p.primaryAction}
       {p.showExport && (
         <Dropdown menu={{ items: p.exportItems, onClick: p.onExport }} trigger={['click']} placement="bottomLeft">
-          <Button type="text" className="mnl-toolbar__btn" icon={<IconExport />}>
+          <Button type="text" className="mnl-toolbar__btn" icon={<IconExport />} >
             <span className="mnl-toolbar__btn-text">خروجی</span>
           </Button>
         </Dropdown>

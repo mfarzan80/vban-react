@@ -1,0 +1,108 @@
+{
+  "globalDate": {
+    "userId": "1",
+    "userName": "admin",
+    "userTitle": "مدیر",
+    "token": "eyJhbG",
+    "today": "2024-06-19",
+    "panelTitle": "پنل مدیریت کارخانه",
+    "panelSubTitle": "پنل مدیریت کارخانه",
+    "userAccess": "super-admin,admin,manager,operator"
+  },
+  "body": {
+    "config": {
+      "darkMode": false,
+      "language": "fa",
+      "font": "IRANSansWeb",
+      "fontSize": 14,
+      "direction": "rtl",
+      "dev-comment": "کلیه پارامتر های پنل سفارشی سازی. رنگ . تم  تم ساید بار . تنظیماتی که داخل هدر  با کلیک روی چرخدنده باز میشود"
+    },
+
+    "header": {
+      "visible": true,
+      "fixed": true,
+      "height": 60,
+      "responsiveMode": {
+        "sm": "hidden",
+        "md": "fixed"
+      },
+      "layout": {
+        "right": {
+          "width": 300,
+          "gap": 10
+        },
+        "center": {
+          "width": 300,
+          "gap": 10
+        },
+        "left": {
+          "width": 300,
+          "gap": 10
+        }
+      }
+    },
+    "sidebar": {
+      "visible": true,
+      "fixed": true,
+      "width": 220,
+      "align": "right",
+      "collapsedWidth": 60
+    },
+    "footer": {
+      "visible": true,
+      "fixed": false,
+      "height": 40
+    },
+    "bottomBar": {
+      "visible": true,
+      "fixed": false,
+      "height": 40
+    }
+  },
+  "pages": [
+    {
+      "id": 1,
+      "name": "داشبورد",
+      "path": "/dashboard/technical",
+      "icon": "fa-solid:chart-line",
+      "description": "صفحه داشبورد کارخانه",
+      "enable": true,
+      "access": ["super-admin", "admin", "manager", "operator"],
+      "layout": [
+        {
+          "id": "layout-1",
+          "classes": "gap-5",
+          "gap": 5
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "داشبورد",
+      "path": "/dashboard/technical",
+      "icon": "fa-solid:chart-line",
+      "description": "صفحه داشبورد کارخانه",
+      "enable": true,
+      "access": ["super-admin", "admin", "manager", "operator"],
+      "layout": [
+        {
+          "id": "layout-1",
+          "classes": "gap-5",
+          "gap": 5
+        }
+      ]
+    }
+  ],
+  "widgets": [
+    {
+      "id": "widget-f3e1c6ef-8fe6-4693-a850-8b4d33f5025d",
+      "type": "button-list",
+      "data": {
+        "type": "api",
+        "url": "/api/widgets/date-grid?page=1"
+      },
+      "location": ["header.left" , "page1.column-1"]
+    }
+  ]
+}

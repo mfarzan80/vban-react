@@ -1,5 +1,3 @@
-import './features/data-grid/setup';
-
 export { buildGrid } from './features/data-grid/config/build';
 export type { BuiltGrid } from './features/data-grid/config/build';
 export { resolveFeatures } from './features/data-grid/config/presets';

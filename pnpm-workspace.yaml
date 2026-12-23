@@ -1,0 +1,8 @@
+packages:
+  - apps/*
+  - internal/*
+  - packages/*
+  - packages/@core/*
+  - packages/@core/base/*
+  - packages/@core/ui-kit/*
+  - packages/effects/*

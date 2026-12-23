@@ -1,0 +1,150 @@
+{
+  "globalDate": {
+    "userId": "1",
+    "userName": "admin",
+    "userTitle": "مدیر",
+    "token": "eyJhbG",
+    "today": "2024-06-19",
+    "panelTitle": "پنل مدیریت کارخانه",
+    "panelSubTitle": "پنل مدیریت کارخانه",
+    "userAccess": "super-admin,admin,manager,operator"
+  },
+  "body": {
+    "config": {
+      "darkMode": false,
+      "language": "fa",
+      "font": "IRANSansWeb",
+      "fontSize": 14,
+      "direction": "rtl",
+      "dev-comment": "کلیه پارامتر های پنل سفارشی سازی. رنگ . تم  تم ساید بار . تنظیماتی که داخل هدر  با کلیک روی چرخدنده باز میشود"
+    },
+
+    "header": {
+      "visible": true,
+      "fixed": true,
+      "height": 60,
+      "responsiveMode": {
+        "sm": "hidden",
+        "md": "fixed"
+      },
+      "right": [
+        {
+          "id": "7ee3c6ef-8fe6-4693-a850-8b4d33f5025d",
+          "type": "user-profile",
+
+          "config": {
+            "showAvatar": true,
+            "showName": true,
+            "showTitle": true,
+            "showDescription": true
+          }
+        }
+      ],
+      "center": [
+        {
+          "id": "f3e1c6ef-8fe6-4693-a850-8b4d33f5025d",
+          "type": "button-list",
+          "data": {
+            "type": "api",
+            "url": "/api/widgets/date-grid"
+          },
+
+          "config": {}
+        }
+      ],
+      "left": [
+        {
+          "id": "widget-f3e1c6ef-8fe6-4693-a850-8b4d33f5025d",
+          "type": "button-list",
+          "data": {
+            "type": "api",
+            "url": "/api/widgets/date-grid?page=1"
+          },
+
+          "config": {}
+        }
+      ]
+    },
+    "sidebar": {
+      "visible": true,
+      "fixed": true,
+      "width": 220,
+      "align": "right",
+      "collapsedWidth": 60
+    },
+    "footer": {
+      "visible": true,
+      "fixed": false,
+      "height": 40
+    },
+    "bottomBar": {
+      "visible": true,
+      "fixed": false,
+      "height": 40
+    }
+  },
+  "pages": [
+    {
+      "id": 1,
+      "name": "داشبورد",
+      "path": "/dashboard/technical",
+      "icon": "fa-solid:chart-line",
+      "description": "صفحه داشبورد کارخانه",
+      "enable": true,
+      "access": ["super-admin", "admin", "manager", "operator"],
+      "layout": {
+        "column-1": {
+          "width": 8,
+          "widgets": [
+            {
+              "id": "widget-1",
+              "type": "chart",
+              "data": {
+                "type": "api",
+                "url": "/api/widgets/chart-data"
+              },
+              "config": {
+                "title": "نمودار تولید",
+                "chartType": "line"
+              }
+            }
+          ]
+        },
+        "column-2": {
+          "width": 4,
+          "widgets": [
+            {
+              "id": "widget-2",
+              "type": "table",
+              "data": {
+                "type": "api",
+                "url": "/api/widgets/table-data"
+              },
+              "config": {
+                "title": "جدول تولید",
+                "columns": ["نام محصول", "تعداد تولید", "وضعیت"],
+                "pagination": true,
+                "pageSize": 10,
+                "sortable": true,
+
+                "filterable": true,
+                "rowActions": [
+                  {
+                    "label": "ویرایش",
+                    "action": "edit",
+                    "icon": "fa-solid:edit"
+                  },
+                  {
+                    "label": "حذف",
+                    "action": "delete",
+                    "icon": "fa-solid:trash"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
